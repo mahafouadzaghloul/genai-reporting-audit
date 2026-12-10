@@ -1,0 +1,1149 @@
+{
+ "rec": "397",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1743380/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "488",
+     "where": "Table 1 sample distribution",
+     "quote": "Total | 488 | 384 | 97 | 7 | 273 | 215"
+    }
+   ],
+   "software": "SPSS version 20; SmartPLS 4.0",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.862"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.897"
+      },
+      {
+       "code": "PE5",
+       "wording": null,
+       "loading": "0.848"
+      },
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.874"
+      }
+     ],
+     "alpha": "0.922",
+     "cr": "0.941",
+     "rho_a": null,
+     "ave": "0.761",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.869"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.850"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.849"
+      }
+     ],
+     "alpha": "0.886",
+     "cr": "0.921",
+     "rho_a": null,
+     "ave": "0.744",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.843"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.879"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.858"
+      },
+      {
+       "code": "SI4",
+       "wording": null,
+       "loading": "0.816"
+      }
+     ],
+     "alpha": "0.871",
+     "cr": "0.912",
+     "rho_a": null,
+     "ave": "0.721",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.735"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.781"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.710"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.765"
+      }
+     ],
+     "alpha": "0.745",
+     "cr": "0.835",
+     "rho_a": null,
+     "ave": "0.560",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived attainment value",
+     "abbr": "AV",
+     "items": [
+      {
+       "code": "AV1",
+       "wording": null,
+       "loading": "0.862"
+      },
+      {
+       "code": "AV2",
+       "wording": null,
+       "loading": "0.836"
+      },
+      {
+       "code": "AV3",
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": "AV4",
+       "wording": null,
+       "loading": "0.752"
+      }
+     ],
+     "alpha": "0.856",
+     "cr": "0.903",
+     "rho_a": null,
+     "ave": "0.701",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived intrinsic value",
+     "abbr": "IV",
+     "items": [
+      {
+       "code": "IV1",
+       "wording": null,
+       "loading": "0.863"
+      },
+      {
+       "code": "IV2",
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": "IV3",
+       "wording": null,
+       "loading": "0.863"
+      }
+     ],
+     "alpha": "0.822",
+     "cr": "0.894",
+     "rho_a": null,
+     "ave": "0.737",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived utility value",
+     "abbr": "UV",
+     "items": [
+      {
+       "code": "UV1",
+       "wording": null,
+       "loading": "0.879"
+      },
+      {
+       "code": "UV2",
+       "wording": null,
+       "loading": "0.843"
+      },
+      {
+       "code": "UV3",
+       "wording": null,
+       "loading": "0.882"
+      },
+      {
+       "code": "UV4",
+       "wording": null,
+       "loading": "0.833"
+      }
+     ],
+     "alpha": "0.882",
+     "cr": "0.919",
+     "rho_a": null,
+     "ave": "0.739",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived cost",
+     "abbr": "PC",
+     "items": [
+      {
+       "code": "PC1",
+       "wording": null,
+       "loading": "0.887"
+      },
+      {
+       "code": "PC2",
+       "wording": null,
+       "loading": "0.787"
+      },
+      {
+       "code": "PC3",
+       "wording": null,
+       "loading": "0.750"
+      }
+     ],
+     "alpha": "0.767",
+     "cr": "0.851",
+     "rho_a": null,
+     "ave": "0.656",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived knowledge of AI",
+     "abbr": "PKA",
+     "items": [
+      {
+       "code": "PKA1",
+       "wording": null,
+       "loading": "0.720"
+      },
+      {
+       "code": "PKA2",
+       "wording": null,
+       "loading": "0.791"
+      },
+      {
+       "code": "PKA3",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "PKA4",
+       "wording": null,
+       "loading": "0.814"
+      },
+      {
+       "code": "PKA5",
+       "wording": null,
+       "loading": "0.837"
+      }
+     ],
+     "alpha": "0.858",
+     "cr": "0.897",
+     "rho_a": null,
+     "ave": "0.637",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Perceived privacy concerns",
+     "abbr": "PPC",
+     "items": [
+      {
+       "code": "PPC1",
+       "wording": null,
+       "loading": "0.867"
+      },
+      {
+       "code": "PPC2",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "PPC3",
+       "wording": null,
+       "loading": "0.915"
+      },
+      {
+       "code": "PPC4",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.898",
+     "cr": "0.929",
+     "rho_a": null,
+     "ave": "0.768",
+     "where": "Table 4 (DOM table 3)"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.898"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.897"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "BI4",
+       "wording": null,
+       "loading": "0.816"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.926",
+     "rho_a": null,
+     "ave": "0.759",
+     "where": "Table 4 (DOM table 3)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 2 (DOM table 1)",
+    "labels": [
+     "PE",
+     "EE",
+     "SI",
+     "FC",
+     "AV",
+     "IV",
+     "UV",
+     "PC",
+     "PPC",
+     "PKA",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "0.873",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.648",
+      "0.862",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.392",
+      "0.423",
+      "0.849",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.507",
+      "0.516",
+      "0.64",
+      "0.748",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.697",
+      "0.549",
+      "0.608",
+      "0.603",
+      "0.837",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.595",
+      "0.433",
+      "0.426",
+      "0.454",
+      "0.661",
+      "0.858",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.745",
+      "0.577",
+      "0.359",
+      "0.478",
+      "0.674",
+      "0.714",
+      "0.86",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.183",
+      "0.139",
+      "0.249",
+      "0.247",
+      "0.182",
+      "0.184",
+      "0.223",
+      "0.81",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.347",
+      "0.353",
+      "0.325",
+      "0.409",
+      "0.43",
+      "0.367",
+      "0.396",
+      "0.177",
+      "0.876",
+      "",
+      ""
+     ],
+     [
+      "0.685",
+      "0.567",
+      "0.495",
+      "0.564",
+      "0.741",
+      "0.588",
+      "0.68",
+      "0.151",
+      "0.528",
+      "0.798",
+      ""
+     ],
+     [
+      "0.685",
+      "0.497",
+      "0.424",
+      "0.509",
+      "0.685",
+      "0.625",
+      "0.707",
+      "0.176",
+      "0.386",
+      "0.775",
+      "0.871"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As shown in Table 2, all constructs met the Fornell-Larcker criterion."
+   },
+   "htmt": {
+    "where": "Table 3 (DOM table 2; printed as upper triangle)",
+    "labels": [
+     "PE",
+     "EE",
+     "SI",
+     "FC",
+     "AV",
+     "IV",
+     "UV",
+     "PC",
+     "PPC",
+     "PKA",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "",
+      "0.712",
+      "0.434",
+      "0.576",
+      "0.78",
+      "0.681",
+      "0.825",
+      "0.187",
+      "0.38",
+      "0.764",
+      "0.753"
+     ],
+     [
+      "",
+      "",
+      "0.48",
+      "0.603",
+      "0.626",
+      "0.506",
+      "0.645",
+      "0.156",
+      "0.392",
+      "0.65",
+      "0.552"
+     ],
+     [
+      "",
+      "",
+      "",
+      "0.806",
+      "0.703",
+      "0.497",
+      "0.406",
+      "0.267",
+      "0.365",
+      "0.571",
+      "0.475"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "0.74",
+      "0.546",
+      "0.558",
+      "0.285",
+      "0.485",
+      "0.685",
+      "0.594"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.781",
+      "0.774",
+      "0.194",
+      "0.489",
+      "0.855",
+      "0.779"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.833",
+      "0.192",
+      "0.424",
+      "0.687",
+      "0.725"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.235",
+      "0.444",
+      "0.769",
+      "0.795"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.175",
+      "0.166",
+      "0.181"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.61",
+      "0.428"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.874"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "claim": "All HTMT values ranged from 0.156 (PC–EE) to 0.874 (PKA–BI), remaining below the ≤0.90 threshold."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H01: PE -> AV",
+     "beta": "0.542",
+     "se": null,
+     "t": "15.826",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H02: EE -> UV",
+     "beta": "0.450",
+     "se": null,
+     "t": "9.880",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H03: SI -> AV",
+     "beta": "0.395",
+     "se": null,
+     "t": "12.432",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H04: SI -> IV",
+     "beta": "0.426",
+     "se": null,
+     "t": "10.712",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H05: SI -> PC",
+     "beta": "0.153",
+     "se": null,
+     "t": "2.242",
+     "p": "0.025",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H06: FC -> UV",
+     "beta": "0.247",
+     "se": null,
+     "t": "5.880",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H07: FC -> PC",
+     "beta": "0.151",
+     "se": null,
+     "t": "2.161",
+     "p": "0.032",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H08: AV -> PKA",
+     "beta": "0.512",
+     "se": null,
+     "t": "12.146",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H09: IV -> PKA",
+     "beta": "0.022",
+     "se": null,
+     "t": "0.496",
+     "p": "0.620",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H10: UV -> PKA",
+     "beta": "0.319",
+     "se": null,
+     "t": "6.913",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H11: UV -> PPC",
+     "beta": "0.375",
+     "se": null,
+     "t": "9.432",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H12: PC -> PPC",
+     "beta": "0.095",
+     "se": null,
+     "t": "2.150",
+     "p": "0.032",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H13: PKA -> BI",
+     "beta": "0.791",
+     "se": null,
+     "t": "27.942",
+     "p": "0.000",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H14: PPC -> BI",
+     "beta": "−0.033",
+     "se": null,
+     "t": "0.918",
+     "p": "0.358",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 6 (DOM 5)"
+    },
+    {
+     "path": "H15: Age × PE -> AV",
+     "beta": "0.137",
+     "se": null,
+     "t": "1.189",
+     "p": "0.235",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H16: Age × EE -> UV",
+     "beta": "−0.025",
+     "se": null,
+     "t": "0.148",
+     "p": "0.882",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H17: Age × SI -> AV",
+     "beta": "0.044",
+     "se": null,
+     "t": "0.447",
+     "p": "0.655",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H18: Age × SI -> IV",
+     "beta": "0.178",
+     "se": null,
+     "t": "1.173",
+     "p": "0.241",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H19: Age × SI -> PC",
+     "beta": "−0.121",
+     "se": null,
+     "t": "0.491",
+     "p": "0.623",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H20: Age × FC -> UV",
+     "beta": "0.043",
+     "se": null,
+     "t": "0.234",
+     "p": "0.815",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H21: Age × FC -> PC",
+     "beta": "−0.020",
+     "se": null,
+     "t": "0.085",
+     "p": "0.932",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H22: Age × AV -> PKA",
+     "beta": "0.020",
+     "se": null,
+     "t": "0.136",
+     "p": "0.892",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H23: Age × IV -> PKA",
+     "beta": "0.049",
+     "se": null,
+     "t": "0.336",
+     "p": "0.737",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H24: Age × UV -> PKA",
+     "beta": "−0.157",
+     "se": null,
+     "t": "0.952",
+     "p": "0.341",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H25: Age × UV -> PPC",
+     "beta": "−0.057",
+     "se": null,
+     "t": "0.282",
+     "p": "0.778",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H26: Age × PC -> PPC",
+     "beta": "0.026",
+     "se": null,
+     "t": "0.190",
+     "p": "0.849",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H27: Age × PKA -> BI",
+     "beta": "−0.064",
+     "se": null,
+     "t": "0.486",
+     "p": "0.627",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H28: Age × PPC -> BI",
+     "beta": "−0.008",
+     "se": null,
+     "t": "0.053",
+     "p": "0.958",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 7 (DOM 6; Age moderation)"
+    },
+    {
+     "path": "H29: Sex × PE -> AV",
+     "beta": "−0.011",
+     "se": null,
+     "t": "0.103",
+     "p": "0.918",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H30: Sex × EE -> UV",
+     "beta": "0.243",
+     "se": null,
+     "t": "2.419",
+     "p": "0.016",
+     "ci": null,
+     "supported": "S",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H31: Sex × SI -> AV",
+     "beta": "0.063",
+     "se": null,
+     "t": "0.75",
+     "p": "0.454",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H32: Sex × SI -> IV",
+     "beta": "0.046",
+     "se": null,
+     "t": "0.456",
+     "p": "0.648",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H33: Sex × SI -> PC",
+     "beta": "0.251",
+     "se": null,
+     "t": "1.512",
+     "p": "0.131",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H34: Sex × FC -> UV",
+     "beta": "0.005",
+     "se": null,
+     "t": "0.058",
+     "p": "0.954",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H35: Sex × FC -> PC",
+     "beta": "−0.26",
+     "se": null,
+     "t": "1.629",
+     "p": "0.103",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H36: Sex × AV -> PKA",
+     "beta": "−0.102",
+     "se": null,
+     "t": "0.931",
+     "p": "0.352",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H37: Sex × IV -> PKA",
+     "beta": "0.037",
+     "se": null,
+     "t": "0.375",
+     "p": "0.707",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H38: Sex × UV -> PKA",
+     "beta": "0.046",
+     "se": null,
+     "t": "0.384",
+     "p": "0.701",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H39: Sex × UV -> PPC",
+     "beta": "−0.089",
+     "se": null,
+     "t": "0.771",
+     "p": "0.441",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H40: Sex × PC -> PPC",
+     "beta": "−0.054",
+     "se": null,
+     "t": "0.506",
+     "p": "0.613",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H41: Sex × PKA -> BI",
+     "beta": "0.021",
+     "se": null,
+     "t": "0.258",
+     "p": "0.796",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    },
+    {
+     "path": "H42: Sex × PPC -> BI",
+     "beta": "−0.034",
+     "se": null,
+     "t": "0.431",
+     "p": "0.667",
+     "ci": null,
+     "supported": "NS",
+     "where": "Table 8 (DOM 7; Sex moderation)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AV",
+     "value": "0.617"
+    },
+    {
+     "construct": "BI",
+     "value": "0.601"
+    },
+    {
+     "construct": "IV",
+     "value": "0.181"
+    },
+    {
+     "construct": "PC",
+     "value": "0.075"
+    },
+    {
+     "construct": "PKA",
+     "value": "0.609"
+    },
+    {
+     "construct": "PPC",
+     "value": "0.166"
+    },
+    {
+     "construct": "UV",
+     "value": "0.377"
+    }
+   ]
+  }
+ ],
+ "notes": "Loadings table lists PE1 twice (PE1 0.874 repeated as 6th PE row) - as printed. Text cites Table numbers offset (says FL Table 2, HTMT Table 3, loadings Table 4). Adjusted R2: AV .616, BI .599, IV .180, PC .071, PKA .607, PPC .162, UV .374. f2 values in Table 5 (e.g. PKA->BI 1.131). Item wordings not printed in tables read. No CMB statistical test found (limitation mentions CMV)."
+}

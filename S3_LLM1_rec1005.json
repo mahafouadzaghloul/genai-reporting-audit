@@ -1,0 +1,632 @@
+{
+ "rec": "1005",
+ "status": "ok",
+ "source": "https://journals.sagepub.com/doi/10.1177/20552076241297237 (html; DOM table text + footnotes)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "955",
+     "where": "abstract / methods",
+     "quote": "Ultimately, 955 completed surveys were collected, with 126 partial responses excluded"
+    }
+   ],
+   "software": "IBM SPSS and AMOS",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman one-factor test (aiming for CMB index below 40%; result value not found)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": "Medical LLM is easy to use",
+       "loading": "0.85"
+      },
+      {
+       "code": "PEOU2",
+       "wording": "Is it easy to understand how medical LLM works and how to use it",
+       "loading": "0.73"
+      },
+      {
+       "code": "PEOU3",
+       "wording": "I can easily use medical LLM to improve diagnostic efficiency",
+       "loading": "0.77"
+      },
+      {
+       "code": "PEOU4",
+       "wording": "The interaction of medical LLM is flexible",
+       "loading": "0.73"
+      },
+      {
+       "code": "PEOU5",
+       "wording": "The information in the medical LLM is concise and clear",
+       "loading": "0.74"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Content quality",
+     "abbr": "CQ",
+     "items": [
+      {
+       "code": "CQ1",
+       "wording": "I can find the information I need at medical LLM",
+       "loading": "0.84"
+      },
+      {
+       "code": "CQ2",
+       "wording": "Medical LLM contains the functional modules I need",
+       "loading": "0.76"
+      },
+      {
+       "code": "CQ3",
+       "wording": "The medical LLM is well organized into logical expressions",
+       "loading": "0.84"
+      },
+      {
+       "code": "CQ4",
+       "wording": "Medical LLM outputs are up to date",
+       "loading": "0.77"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.65",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Technical support",
+     "abbr": "TS",
+     "items": [
+      {
+       "code": "TS1",
+       "wording": "Medical LLM design (e.g., fonts, styles, colors, images) is friendly",
+       "loading": "0.76"
+      },
+      {
+       "code": "TS2",
+       "wording": "There are clear instructions for using medical LLM services",
+       "loading": "0.80"
+      },
+      {
+       "code": "TS3",
+       "wording": "Medical LLM is operating stably",
+       "loading": "0.80"
+      },
+      {
+       "code": "TS4",
+       "wording": "Medical LLM provided me with a personalized page",
+       "loading": "0.78"
+      },
+      {
+       "code": "TS5",
+       "wording": "Medical LLM provides appropriate online assistance and assistance",
+       "loading": "0.74"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "My colleague suggested me to use medical LLM",
+       "loading": "0.79"
+      },
+      {
+       "code": "SI2",
+       "wording": "Medical association recommends the use of medical LLM",
+       "loading": "0.86"
+      },
+      {
+       "code": "SI3",
+       "wording": "Medical LLM accredited by influential and respected physicians",
+       "loading": "0.84"
+      },
+      {
+       "code": "SI4",
+       "wording": "Patients encouraged me to use medical LLM",
+       "loading": "0.83"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Using medical LLM allows me to make a more accurate diagnosis",
+       "loading": "0.79"
+      },
+      {
+       "code": "PU2",
+       "wording": "The use of medical LLM has improved my work efficiency",
+       "loading": "0.78"
+      },
+      {
+       "code": "PU3",
+       "wording": "In general, the medical LLM is helpful",
+       "loading": "0.95"
+      },
+      {
+       "code": "PU4",
+       "wording": "Important and valuable communication in medical LLM interactions",
+       "loading": "0.80"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Perceived satisfaction",
+     "abbr": "PS",
+     "items": [
+      {
+       "code": "PS1",
+       "wording": "I believe it is good to use medical LLM",
+       "loading": "0.83"
+      },
+      {
+       "code": "PS2",
+       "wording": "I have a positive attitude toward the use of medical LLM",
+       "loading": "0.84"
+      },
+      {
+       "code": "PS3",
+       "wording": "I'm not afraid to use medical LLM",
+       "loading": "0.86"
+      },
+      {
+       "code": "PS4",
+       "wording": "I am satisfied with my experience with medical LLM",
+       "loading": "0.86"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Perceived risk",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "PR1",
+       "wording": "I am concerned about the privacy risk of medical LLM",
+       "loading": "0.85"
+      },
+      {
+       "code": "PR2",
+       "wording": "The medical LLM may contain false or misleading information",
+       "loading": "0.87"
+      },
+      {
+       "code": "PR3",
+       "wording": "Medical LLM may have medical ethical risks",
+       "loading": "0.86"
+      },
+      {
+       "code": "PR4",
+       "wording": "Medical LLM could be attacked by bad actors with technical vulnerabilities",
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    },
+    {
+     "name": "Usage behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "UB1",
+       "wording": "I use medical LLM to improve my medical knowledge and skills",
+       "loading": "0.84"
+      },
+      {
+       "code": "UB2",
+       "wording": "I use medical LLM regularly",
+       "loading": "0.87"
+      },
+      {
+       "code": "UB3",
+       "wording": "I recommend medical LLM to my acquaintances",
+       "loading": "0.89"
+      },
+      {
+       "code": "UB4",
+       "wording": "If it is optional, I still prefer to use medical LLM as a support tool",
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.92",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.73",
+     "where": "Table 3 loadings/CR/alpha/AVE; wording Table 1"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1a: PEOU -> PU",
+     "beta": "0.42",
+     "se": null,
+     "t": "11.10",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H1b: PEOU -> PS",
+     "beta": "0.10",
+     "se": null,
+     "t": "2.23",
+     "p": "0.026",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H2a: CQ -> PU",
+     "beta": "0.06",
+     "se": null,
+     "t": "1.42",
+     "p": "0.155",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H2b: CQ -> PS",
+     "beta": "0.46",
+     "se": null,
+     "t": "9.88",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H3a: TS -> PU",
+     "beta": "0.18",
+     "se": null,
+     "t": "4.53",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H3b: TS -> PS",
+     "beta": "0.03",
+     "se": null,
+     "t": "0.67",
+     "p": "0.501",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H4a: SI -> PU",
+     "beta": "0.181",
+     "se": null,
+     "t": "4.909",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H4b: SI -> PS",
+     "beta": "0.00",
+     "se": null,
+     "t": "0.01",
+     "p": "0.989",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H5: PU -> PS",
+     "beta": "0.10",
+     "se": null,
+     "t": "2.36",
+     "p": "0.018",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H6: PU -> UB",
+     "beta": "0.26",
+     "se": null,
+     "t": "8.55",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H7: PS -> UB",
+     "beta": "0.38",
+     "se": null,
+     "t": "11.88",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H8: PR -> PS",
+     "beta": "−0.14",
+     "se": null,
+     "t": "−3.91",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "H9: PR -> UB",
+     "beta": "−0.34",
+     "se": null,
+     "t": "−11.23",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (***p < .001, bootstrapping N = 6000)"
+    },
+    {
+     "path": "MGA Gender: PU -> PS [Male vs Female]",
+     "beta": "0.33 vs 0.56",
+     "se": null,
+     "t": "Z = −2.53",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Gender: PR -> PS [Male vs Female]",
+     "beta": "−0.14 vs −0.04",
+     "se": null,
+     "t": "Z = −1.38",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Gender: PU -> UB [Male vs Female]",
+     "beta": "0.31 vs 0.10",
+     "se": null,
+     "t": "Z = 2.89",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Gender: PR -> UB [Male vs Female]",
+     "beta": "−0.33 vs −0.01",
+     "se": null,
+     "t": "Z = −5.84",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Gender: PS -> UB [Male vs Female]",
+     "beta": "0.30 vs 0.36",
+     "se": null,
+     "t": "Z = −1.21",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Age: PU -> PS [Under 45 years old vs 46 years old and above]",
+     "beta": "0.29 vs 0.66",
+     "se": null,
+     "t": "Z = −4.25",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Age: PR -> PS [Under 45 years old vs 46 years old and above]",
+     "beta": "−0.15 vs 0.02",
+     "se": null,
+     "t": "Z = −2.12",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Age: PU -> UB [Under 45 years old vs 46 years old and above]",
+     "beta": "0.39 vs 0.01",
+     "se": null,
+     "t": "Z = 5.77",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Age: PR -> UB [Under 45 years old vs 46 years old and above]",
+     "beta": "−0.20 vs −0.21",
+     "se": null,
+     "t": "Z = 0.19",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Age: PS -> UB [Under 45 years old vs 46 years old and above]",
+     "beta": "0.34 vs 0.33",
+     "se": null,
+     "t": "Z = 0.19",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Education: PU -> PS [Master degree or below vs Doctoral degree]",
+     "beta": "0.35 vs 0.45",
+     "se": null,
+     "t": "Z = −1.12",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Education: PR -> PS [Master degree or below vs Doctoral degree]",
+     "beta": "−0.26 vs −0.06",
+     "se": null,
+     "t": "Z = −2.99",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Education: PU -> UB [Master degree or below vs Doctoral degree]",
+     "beta": "0.09 vs 0.37",
+     "se": null,
+     "t": "Z = −4.08",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Education: PR -> UB [Master degree or below vs Doctoral degree]",
+     "beta": "−0.38 vs −0.24",
+     "se": null,
+     "t": "Z = −2.66",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Education: PS -> UB [Master degree or below vs Doctoral degree]",
+     "beta": "0.32 vs 0.34",
+     "se": null,
+     "t": "Z = −0.35",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Title: PU -> PS [Intermediate title or below vs Associate professor or above]",
+     "beta": "0.27 vs 0.57",
+     "se": null,
+     "t": "Z = −3.72",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Title: PR -> PS [Intermediate title or below vs Associate professor or above]",
+     "beta": "−0.17 vs −0.09",
+     "se": null,
+     "t": "Z = −1.24",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Title: PU -> UB [Intermediate title or below vs Associate professor or above]",
+     "beta": "0.28 vs 0.31",
+     "se": null,
+     "t": "Z = −0.45",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Title: PR -> UB [Intermediate title or below vs Associate professor or above]",
+     "beta": "−0.29 vs −0.29",
+     "se": null,
+     "t": "Z = 0.09",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    },
+    {
+     "path": "MGA Title: PS -> UB [Intermediate title or below vs Associate professor or above]",
+     "beta": "0.34 vs 0.33",
+     "se": null,
+     "t": "Z = 0.19",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (standardized path coefficients by group; Z of difference)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "PU",
+     "value": "0.440"
+    },
+    {
+     "construct": "PS",
+     "value": "0.421"
+    },
+    {
+     "construct": "UB",
+     "value": "0.553"
+    }
+   ]
+  }
+ ],
+ "notes": "No FL/HTMT matrix printed; text says discriminant validity via 'item cross-loadings with the square root of AVEs' (no table). Harman result value not located. N=955 consistent with Table 2 (623+332). R2 in Table 4 footnote. PEOU alpha 0.87 vs CR 0.88. H1b t=2.23 p=0.026 ok. MGA Table 5: Age groups labelled (1) and (4) though 4 age categories exist. H4a reported with 3 decimals unlike others."
+}

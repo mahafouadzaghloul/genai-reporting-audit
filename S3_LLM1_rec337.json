@@ -1,0 +1,589 @@
+{
+ "rec": "337",
+ "status": "ok",
+ "source": "https://asianonlinejournals.com/index.php/JEELR/article/view/9325/3576 (OJS pdf.js viewer; text layer via viewer API)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "261",
+     "where": "Table 1 caption / method",
+     "quote": "Demographic Characteristics of Participants (N = 261)"
+    },
+    {
+     "value": "254 (df)",
+     "where": "Table 5 note",
+     "quote": "F(6, 254) = 32.26"
+    }
+   ],
+   "software": "Python (version 3.12), pandas, NumPy, SciPy",
+   "method": "regression (OLS multiple linear regression)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Attitude",
+     "abbr": "ATT",
+     "items": [
+      {
+       "code": "ATT1",
+       "wording": "AI-Chatbot supports personalised learning",
+       "loading": null
+      },
+      {
+       "code": "ATT2",
+       "wording": "AI-Chatbot reduces lecturer workload",
+       "loading": null
+      },
+      {
+       "code": "ATT3",
+       "wording": "AI-Chatbot improves teaching quality",
+       "loading": null
+      },
+      {
+       "code": "ATT4",
+       "wording": "AI-Chatbot will replace lecturers",
+       "loading": null
+      },
+      {
+       "code": "ATT5",
+       "wording": "AI-Chatbot fosters creativity in teaching",
+       "loading": null
+      },
+      {
+       "code": "ATT6",
+       "wording": "AI-Chatbot reduces lecturer-student interaction",
+       "loading": null
+      },
+      {
+       "code": "ATT7",
+       "wording": "AI-Chatbot helps detect student learning problems early",
+       "loading": null
+      },
+      {
+       "code": "ATT8",
+       "wording": "AI-Chatbot can improve student academic results",
+       "loading": null
+      },
+      {
+       "code": "ATT9",
+       "wording": "AI-Chatbot supports teaching content creation",
+       "loading": null
+      },
+      {
+       "code": "ATT10",
+       "wording": "AI-Chatbot is necessary for higher education",
+       "loading": null
+      },
+      {
+       "code": "ATT11",
+       "wording": "AI-Chatbot may distort instructional content",
+       "loading": null
+      },
+      {
+       "code": "ATT12",
+       "wording": "AI-Chatbot may compromise personal data privacy",
+       "loading": null
+      },
+      {
+       "code": "ATT13",
+       "wording": "AI-Chatbot is effective in answering student FAQs",
+       "loading": null
+      }
+     ],
+     "alpha": "0.908",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Actual Use Behaviour",
+     "abbr": "USE",
+     "items": [
+      {
+       "code": "USE1",
+       "wording": "AI-Chatbot used for daily teaching activities",
+       "loading": null
+      },
+      {
+       "code": "USE2",
+       "wording": "AI-Chatbot updated in course delivery",
+       "loading": null
+      },
+      {
+       "code": "USE3",
+       "wording": "Monitoring student-AI-Chatbot interactions",
+       "loading": null
+      },
+      {
+       "code": "USE4",
+       "wording": "AI-Chatbot for examination support",
+       "loading": null
+      },
+      {
+       "code": "USE5",
+       "wording": "AI-Chatbot to provide reference materials",
+       "loading": null
+      },
+      {
+       "code": "USE6",
+       "wording": "AI-Chatbot for schedule and notification management",
+       "loading": null
+      },
+      {
+       "code": "USE7",
+       "wording": "AI-Chatbot integrated into LMS",
+       "loading": null
+      },
+      {
+       "code": "USE8",
+       "wording": "AI-Chatbot for out-of-class student support",
+       "loading": null
+      },
+      {
+       "code": "USE9",
+       "wording": "AI-Chatbot for student assessment and grading",
+       "loading": null
+      }
+     ],
+     "alpha": "0.930",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "increases student engagement in class",
+       "loading": null
+      },
+      {
+       "code": "PE2",
+       "wording": "Improves student self-directed learning",
+       "loading": null
+      },
+      {
+       "code": "PE3",
+       "wording": "saves time in teaching",
+       "loading": null
+      },
+      {
+       "code": "PE4",
+       "wording": "increases student satisfaction",
+       "loading": null
+      },
+      {
+       "code": "PE5",
+       "wording": "improves the quality of feedback to students",
+       "loading": null
+      },
+      {
+       "code": "PE6",
+       "wording": "Timely detection of student learning issues",
+       "loading": null
+      },
+      {
+       "code": "PE7",
+       "wording": "improves student grades",
+       "loading": null
+      },
+      {
+       "code": "PE8",
+       "wording": "increases student learning motivation",
+       "loading": null
+      },
+      {
+       "code": "PE9",
+       "wording": "Optimises instructional content delivery",
+       "loading": null
+      },
+      {
+       "code": "PE10",
+       "wording": "reduces errors in the teaching process",
+       "loading": null
+      }
+     ],
+     "alpha": "0.923",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "has knowledge of AI-Chatbot in teaching",
+       "loading": null
+      },
+      {
+       "code": "EE2",
+       "wording": "has the skills to exploit all AI-Chatbot features",
+       "loading": null
+      },
+      {
+       "code": "EE3",
+       "wording": "can handle AI-Chatbot technical issues independently",
+       "loading": null
+      },
+      {
+       "code": "EE4",
+       "wording": "Comfortable using AI-Chatbot in teaching",
+       "loading": null
+      }
+     ],
+     "alpha": "0.852",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "Financial support from the institution for AI-Chatbot licensing",
+       "loading": null
+      },
+      {
+       "code": "FC2",
+       "wording": "Positive student feedback when using AI-Chatbot",
+       "loading": null
+      },
+      {
+       "code": "FC3",
+       "wording": "Colleague support for AI-Chatbot use",
+       "loading": null
+      },
+      {
+       "code": "FC4",
+       "wording": "No technical difficulties with AI-Chatbot",
+       "loading": null
+      },
+      {
+       "code": "FC5",
+       "wording": "No institutional policy barriers to AI-Chatbot use",
+       "loading": null
+      }
+     ],
+     "alpha": "0.805",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Perceived Barriers",
+     "abbr": "BAR",
+     "items": [
+      {
+       "code": "BAR1",
+       "wording": "AI-Chatbot is inadequate for classroom management",
+       "loading": null
+      },
+      {
+       "code": "BAR2",
+       "wording": "AI-Chatbot is inadequate for student assessment",
+       "loading": null
+      },
+      {
+       "code": "BAR3",
+       "wording": "AI-Chatbot is inadequate for tracking learning progress",
+       "loading": null
+      },
+      {
+       "code": "BAR4",
+       "wording": "AI-Chatbot is inadequate for teacher-student collaboration",
+       "loading": null
+      },
+      {
+       "code": "BAR5",
+       "wording": "AI-Chatbot is inadequate for content accuracy",
+       "loading": null
+      },
+      {
+       "code": "BAR6",
+       "wording": "AI-Chatbot raises academic integrity concerns",
+       "loading": null
+      },
+      {
+       "code": "BAR7",
+       "wording": "AI-Chatbot raises data security concerns",
+       "loading": null
+      },
+      {
+       "code": "BAR8",
+       "wording": "Additional resources needed for effective use",
+       "loading": null
+      }
+     ],
+     "alpha": "0.919",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "Expand AI-Chatbot use across multiple subjects",
+       "loading": null
+      },
+      {
+       "code": "BI2",
+       "wording": "Encourage colleagues to adopt AI-Chatbot",
+       "loading": null
+      },
+      {
+       "code": "BI3",
+       "wording": "Participate in AI-Chatbot training programmes",
+       "loading": null
+      },
+      {
+       "code": "BI4",
+       "wording": "Continuously update knowledge about AI-Chatbot",
+       "loading": null
+      }
+     ],
+     "alpha": "0.903",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    },
+    {
+     "name": "Future Trend Assessment",
+     "abbr": "FT",
+     "items": [
+      {
+       "code": "FT1",
+       "wording": "AI-Chatbot will be an inevitable educational trend",
+       "loading": null
+      },
+      {
+       "code": "FT2",
+       "wording": "AI-Chatbot is necessary for modern learning needs",
+       "loading": null
+      },
+      {
+       "code": "FT3",
+       "wording": "AI-Chatbot promotes innovation in teaching",
+       "loading": null
+      },
+      {
+       "code": "FT4",
+       "wording": "AI-Chatbot will improve its features continuously",
+       "loading": null
+      },
+      {
+       "code": "FT5",
+       "wording": "AI-Chatbot will meet personalised learning requirements",
+       "loading": null
+      },
+      {
+       "code": "FT6",
+       "wording": "AI-Chatbot will support higher-order thinking strategies",
+       "loading": null
+      }
+     ],
+     "alpha": "0.957",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 pp.119-120"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 4 p.121",
+    "labels": [
+     "1. ATT",
+     "2. USE",
+     "3. PE",
+     "4. EE",
+     "5. FC",
+     "6. BAR",
+     "7. BI",
+     "8. FT"
+    ],
+    "matrix": [
+     [
+      "—",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.271***",
+      "—",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.344***",
+      "0.475***",
+      "—",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.256***",
+      "0.451***",
+      "0.510***",
+      "—",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.326***",
+      "0.415***",
+      "0.535***",
+      "0.587***",
+      "—",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.213***",
+      "0.060",
+      "0.150*",
+      "0.195**",
+      "0.238***",
+      "—",
+      "",
+      ""
+     ],
+     [
+      "0.462***",
+      "0.283***",
+      "0.477***",
+      "0.399***",
+      "0.481***",
+      "0.387***",
+      "—",
+      ""
+     ],
+     [
+      "0.403***",
+      "0.299***",
+      "0.531***",
+      "0.373***",
+      "0.507***",
+      "0.273***",
+      "0.780***",
+      "—"
+     ]
+    ],
+    "note": "lower triangle; diagonal '—'"
+   },
+   "paths": [
+    {
+     "path": "Intercept -> BI",
+     "beta": null,
+     "se": "0.246",
+     "t": "2.940",
+     "p": "0.004",
+     "ci": "[0.238, 1.206]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.722)"
+    },
+    {
+     "path": "ATT -> BI",
+     "beta": "0.260",
+     "se": "0.048",
+     "t": "5.001",
+     "p": "< 0.001",
+     "ci": "[0.146, 0.336]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.241)"
+    },
+    {
+     "path": "PE -> BI",
+     "beta": "0.224",
+     "se": "0.064",
+     "t": "3.645",
+     "p": "< 0.001",
+     "ci": "[0.107, 0.357]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.232)"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "0.069",
+     "se": "0.061",
+     "t": "1.105",
+     "p": "0.270",
+     "ci": "[−0.053, 0.187]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.067)"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "0.186",
+     "se": "0.060",
+     "t": "2.916",
+     "p": "0.004",
+     "ci": "[0.057, 0.292]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.174)"
+    },
+    {
+     "path": "BAR -> BI",
+     "beta": "0.241",
+     "se": "0.046",
+     "t": "4.871",
+     "p": "< 0.001",
+     "ci": "[0.135, 0.317]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = 0.226)"
+    },
+    {
+     "path": "USE -> BI",
+     "beta": "−0.017",
+     "se": "0.040",
+     "t": "−0.294",
+     "p": "0.769",
+     "ci": "[−0.091, 0.068]",
+     "supported": null,
+     "where": "Table 5 p.122 (B = −0.012)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.433 (adjusted 0.419)"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 5 text layer scrambled for USE row ('USE | 0.040 | 0.769' then '− 0.012 | − 0.017 | − 0.294 | [−0.091, 0.068]'); assigned B −0.012, SE 0.040, β −0.017, t −0.294, p 0.769 by column logic (verify). Column order B, SE, β, t, p, CI inferred (β header on second line). H6 (BI -> FT) not modelled in regression; only correlation 0.780. Item wordings are short English translations as printed (PE items lack subject). Text: 59 items, 8 constructs; alpha range 0.805-0.957. Hypotheses: H1,H2,H4,H5 supported; H3 rejected."
+}

@@ -1,0 +1,561 @@
+{
+ "rec": "172",
+ "status": "ok",
+ "source": "https://ijournalse.org/index.php/ESJ/article/view/3853/1082 (OJS pdf.js viewer; text layer via viewer API)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "203",
+     "where": "abstract (landing page; per prior evidence)",
+     "quote": "A cross-sectional survey was conducted among 203 logistics practitioners"
+    },
+    {
+     "value": "203",
+     "where": "Table 1 frequencies sum (93+65+21+24)",
+     "quote": "20 - 30 years 93 45.8"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (single factor 38.56%; Table 4) plus procedural remedies",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Anthopo",
+     "abbr": "Anthopo",
+     "items": [],
+     "alpha": "0.755",
+     "cr": "0.856",
+     "rho_a": "0.788",
+     "ave": "0.666",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "Behavior_Intention",
+     "abbr": "Behavior_Intention",
+     "items": [],
+     "alpha": "0.812",
+     "cr": "0.876",
+     "rho_a": "0.818",
+     "ave": "0.639",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "Discomfort",
+     "abbr": "Discomfort",
+     "items": [],
+     "alpha": "0.775",
+     "cr": "0.869",
+     "rho_a": "0.781",
+     "ave": "0.689",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "IntrMotiv",
+     "abbr": "IntrMotiv",
+     "items": [],
+     "alpha": "0.807",
+     "cr": "0.886",
+     "rho_a": "0.810",
+     "ave": "0.722",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "Service Awar",
+     "abbr": "Service Awar",
+     "items": [],
+     "alpha": "0.841",
+     "cr": "0.904",
+     "rho_a": "0.845",
+     "ave": "0.759",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "Trust",
+     "abbr": "Trust",
+     "items": [],
+     "alpha": "0.758",
+     "cr": "0.861",
+     "rho_a": "0.776",
+     "ave": "0.674",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "insecurity",
+     "abbr": "insecurity",
+     "items": [],
+     "alpha": "0.630",
+     "cr": "0.811",
+     "rho_a": "1.235",
+     "ave": "0.689",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    },
+    {
+     "name": "optimism",
+     "abbr": "optimism",
+     "items": [],
+     "alpha": "0.837",
+     "cr": "0.891",
+     "rho_a": "0.845",
+     "ave": "0.672",
+     "where": "Table 3 p.2128 (rho_c in cr)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 5 p.2128",
+    "labels": [
+     "Anthopo",
+     "Behavior_Intention",
+     "Discomfort",
+     "IntrMotiv",
+     "ServiceAwar",
+     "Trust",
+     "insecurity",
+     "optimism"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.773",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.806",
+      "0.442",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.816",
+      "0.876",
+      "0.561",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.498",
+      "0.397",
+      "0.387",
+      "0.258",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.774",
+      "1.096",
+      "0.470",
+      "0.888",
+      "0.517",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.669",
+      "0.478",
+      "0.773",
+      "0.517",
+      "0.228",
+      "0.572",
+      "",
+      ""
+     ],
+     [
+      "0.764",
+      "0.810",
+      "0.615",
+      "0.945",
+      "0.238",
+      "0.854",
+      "0.594",
+      ""
+     ]
+    ],
+    "claim": "Most HTMT values remained below the recommended thresholds of 0.85 and 0.90, although a few values exceeded these thresholds. Therefore, discriminant validity was generally satisfactory, but the results should be interpreted with caution."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "anthropomorphism -> Behavioral Intention",
+     "beta": "0.124",
+     "se": "0.06",
+     "t": "2.07",
+     "p": "0.038",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.123)"
+    },
+    {
+     "path": "Discomfort -> Behavioral Intention",
+     "beta": "-0.037",
+     "se": "0.05",
+     "t": "0.742",
+     "p": "0.458",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean -0.04)"
+    },
+    {
+     "path": "Discomfort -> Trust",
+     "beta": "-0.127",
+     "se": "0.056",
+     "t": "2.281",
+     "p": "0.023",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean -0.12)"
+    },
+    {
+     "path": "insecurity -> Behavioral intention",
+     "beta": "-0.04",
+     "se": "0.056",
+     "t": "0.71",
+     "p": "0.477",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean -0.038)"
+    },
+    {
+     "path": "insecurity -> Trust",
+     "beta": "0.208",
+     "se": "0.071",
+     "t": "2.913",
+     "p": "0.004",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.207)"
+    },
+    {
+     "path": "Intrinsic motivation -> Behavioral intention",
+     "beta": "0.164",
+     "se": "0.062",
+     "t": "2.645",
+     "p": "0.008",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.166)"
+    },
+    {
+     "path": "optimism -> Behavioral intention",
+     "beta": "0.03",
+     "se": "0.057",
+     "t": "0.523",
+     "p": "0.601",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.035)"
+    },
+    {
+     "path": "optimism -> Trust",
+     "beta": "0.604",
+     "se": "0.055",
+     "t": "10.997",
+     "p": "0",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.603)"
+    },
+    {
+     "path": "Service Awareness -> Behavioral intention",
+     "beta": "-0.018",
+     "se": "0.046",
+     "t": "0.384",
+     "p": "0.701",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean -0.015)"
+    },
+    {
+     "path": "Service Awareness -> Trust",
+     "beta": "0.267",
+     "se": "0.048",
+     "t": "5.571",
+     "p": "0",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.264)"
+    },
+    {
+     "path": "Trust -> anthropomorphism",
+     "beta": "0.617",
+     "se": "0.047",
+     "t": "13.117",
+     "p": "0",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.621)"
+    },
+    {
+     "path": "Trust -> Behavioral intention",
+     "beta": "0.693",
+     "se": "0.062",
+     "t": "11.113",
+     "p": "0",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.687)"
+    },
+    {
+     "path": "Trust -> Intrinsic motivation",
+     "beta": "0.708",
+     "se": "0.042",
+     "t": "16.789",
+     "p": "0",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 p.2129 (sample mean 0.71)"
+    },
+    {
+     "path": "indirect: insecurity -> Trust -> anthropomorphism",
+     "beta": "0.128",
+     "se": "0.045",
+     "t": "2.820",
+     "p": "0.005",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.129)"
+    },
+    {
+     "path": "indirect: optimism -> Trust -> anthropomorphism",
+     "beta": "0.373",
+     "se": "0.045",
+     "t": "8.268",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.375)"
+    },
+    {
+     "path": "indirect: Discomfort -> Trust -> anthropomorphism",
+     "beta": "-0.079",
+     "se": "0.035",
+     "t": "2.273",
+     "p": "0.023",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean -0.074)"
+    },
+    {
+     "path": "indirect: ServiceAwar -> Trust -> anthropomorphism",
+     "beta": "0.165",
+     "se": "0.034",
+     "t": "4.856",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.164)"
+    },
+    {
+     "path": "indirect: insecurity -> Trust -> Behavior_Intention",
+     "beta": "0.144",
+     "se": "0.051",
+     "t": "2.816",
+     "p": "0.005",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.142)"
+    },
+    {
+     "path": "indirect: optimism -> Trust -> Behavior_Intention",
+     "beta": "0.419",
+     "se": "0.052",
+     "t": "8.070",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.414)"
+    },
+    {
+     "path": "indirect: Discomfort -> Trust -> Behavior_Intention",
+     "beta": "-0.088",
+     "se": "0.040",
+     "t": "2.218",
+     "p": "0.027",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean -0.083)"
+    },
+    {
+     "path": "indirect: Service Awareness -> Trust -> Behavior_Intention",
+     "beta": "0.185",
+     "se": "0.035",
+     "t": "5.315",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.181)"
+    },
+    {
+     "path": "indirect: Trust -> Intrinsic motivation -> Behavior_Intention",
+     "beta": "0.116",
+     "se": "0.045",
+     "t": "2.560",
+     "p": "0.010",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.118)"
+    },
+    {
+     "path": "indirect: insecurity -> Trust -> Intrinsic motivation",
+     "beta": "0.147",
+     "se": "0.047",
+     "t": "3.137",
+     "p": "0.002",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.145)"
+    },
+    {
+     "path": "indirect: optimism -> Trust -> Intrinsic motivation",
+     "beta": "0.428",
+     "se": "0.055",
+     "t": "7.727",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.429)"
+    },
+    {
+     "path": "indirect: Discomfort -> Trust -> Intrinsic motivation",
+     "beta": "-0.090",
+     "se": "0.039",
+     "t": "2.310",
+     "p": "0.021",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean -0.085)"
+    },
+    {
+     "path": "indirect: Service Awareness -> Trust -> Intrinsic motivation",
+     "beta": "0.189",
+     "se": "0.035",
+     "t": "5.394",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.187)"
+    },
+    {
+     "path": "indirect: Trust -> anthropomorphism -> Behavior_Intention",
+     "beta": "0.077",
+     "se": "0.039",
+     "t": "1.973",
+     "p": "0.049",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.077)"
+    },
+    {
+     "path": "indirect: Discomfort -> Trust -> anthropomorphism -> Behavior_Intention",
+     "beta": "-0.010",
+     "se": "0.007",
+     "t": "1.454",
+     "p": "0.146",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean -0.009)"
+    },
+    {
+     "path": "indirect: ServiceAwar -> Trust -> anthropomorphism -> Behavior_Intention",
+     "beta": "0.020",
+     "se": "0.011",
+     "t": "1.876",
+     "p": "0.061",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.020)"
+    },
+    {
+     "path": "indirect: insecurity -> Trust -> anthropomorphism -> Behavior_Intention",
+     "beta": "0.016",
+     "se": "0.011",
+     "t": "1.420",
+     "p": "0.156",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.016)"
+    },
+    {
+     "path": "indirect: optimism -> Trust -> anthropomorphism -> Behavior_Intention",
+     "beta": "0.046",
+     "se": "0.023",
+     "t": "2.014",
+     "p": "0.044",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.046)"
+    },
+    {
+     "path": "indirect: optimism -> Trust -> Intrinsic motivation -> Behavior_Intention",
+     "beta": "0.070",
+     "se": "0.029",
+     "t": "2.381",
+     "p": "0.017",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.072)"
+    },
+    {
+     "path": "indirect: Discomfort -> Trust -> Intrinsic motivation -> Behavior_Intention",
+     "beta": "-0.015",
+     "se": "0.009",
+     "t": "1.733",
+     "p": "0.083",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean -0.014)"
+    },
+    {
+     "path": "indirect: insecurity -> Trust -> Intrinsic motivation -> Behavior_Intention",
+     "beta": "0.024",
+     "se": "0.011",
+     "t": "2.165",
+     "p": "0.030",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.024)"
+    },
+    {
+     "path": "indirect: ServiceAwar -> Trust -> Intrinsic motivation -> Behavior_Intention",
+     "beta": "0.031",
+     "se": "0.014",
+     "t": "2.260",
+     "p": "0.024",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 p.2129 (sample mean 0.031)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "HTMT table text layer scrambled; rows reconstructed by value counts (lower triangle). HTMT Trust-BI 1.096, IntrMotiv-optimism 0.945. insecurity rho_a 1.235 (>1), alpha 0.630. Text says FL matrix in Table 3 but Table 3 has no matrix. Outer loadings only in Figure 2 (image, not transcribed). Table 2 'Total effects' also reported (e.g., Trust -> Behavior_Intention 0.886, Optimism -> BI 0.565). Table 8 country-specific paths (Oman/Iraq/Saudi) for 4 TR dims -> BI, all ns. Text indirect 'B = -0.10' vs table -0.010. Software not named in pages read. One-tailed test stated. R2 not found in text."
+}

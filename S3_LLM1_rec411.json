@@ -1,0 +1,380 @@
+{
+ "rec": "411",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1813693/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "445",
+     "where": "method",
+     "quote": "a final sample of 445 valid questionnaires was retained for analysis"
+    }
+   ],
+   "software": "WarpPLS (sample size calc only); SEM software not named in text read",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (35.416%) plus procedural remedies",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Confucian values (CV)",
+     "abbr": "CV",
+     "items": [
+      {
+       "code": "CV01",
+       "wording": null,
+       "loading": "0.710"
+      },
+      {
+       "code": "CV02",
+       "wording": null,
+       "loading": "0.759"
+      },
+      {
+       "code": "CV04",
+       "wording": null,
+       "loading": "0.716"
+      },
+      {
+       "code": "CV05",
+       "wording": null,
+       "loading": "0.712"
+      },
+      {
+       "code": "CV06",
+       "wording": null,
+       "loading": "0.745"
+      }
+     ],
+     "alpha": "0.866",
+     "cr": "0.850",
+     "rho_a": null,
+     "ave": "0.531",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    },
+    {
+     "name": "Habit",
+     "abbr": "HAB",
+     "items": [
+      {
+       "code": "HAB01",
+       "wording": null,
+       "loading": "0.815"
+      },
+      {
+       "code": "HAB02",
+       "wording": null,
+       "loading": "0.747"
+      },
+      {
+       "code": "HAB03",
+       "wording": null,
+       "loading": "0.759"
+      }
+     ],
+     "alpha": "0.785",
+     "cr": "0.818",
+     "rho_a": null,
+     "ave": "0.600",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    },
+    {
+     "name": "AI overuse / overall adoption (AO)",
+     "abbr": "AO",
+     "items": [
+      {
+       "code": "AO01",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "AO02",
+       "wording": null,
+       "loading": "0.795"
+      },
+      {
+       "code": "AO03",
+       "wording": null,
+       "loading": "0.802"
+      }
+     ],
+     "alpha": "0.885",
+     "cr": "0.840",
+     "rho_a": null,
+     "ave": "0.636",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU01",
+       "wording": null,
+       "loading": "0.747"
+      },
+      {
+       "code": "PEOU02",
+       "wording": null,
+       "loading": "0.755"
+      },
+      {
+       "code": "PEOU03",
+       "wording": null,
+       "loading": "0.727"
+      }
+     ],
+     "alpha": "0.884",
+     "cr": "0.787",
+     "rho_a": null,
+     "ave": "0.552",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU01",
+       "wording": null,
+       "loading": "0.802"
+      },
+      {
+       "code": "PU02",
+       "wording": null,
+       "loading": "0.785"
+      },
+      {
+       "code": "PU03",
+       "wording": null,
+       "loading": "0.771"
+      },
+      {
+       "code": "PU04",
+       "wording": null,
+       "loading": "0.770"
+      }
+     ],
+     "alpha": "0.871",
+     "cr": "0.863",
+     "rho_a": null,
+     "ave": "0.611",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    },
+    {
+     "name": "Satisfaction",
+     "abbr": "SAT",
+     "items": [
+      {
+       "code": "SAT01",
+       "wording": null,
+       "loading": "0.787"
+      },
+      {
+       "code": "SAT02",
+       "wording": null,
+       "loading": "0.704"
+      },
+      {
+       "code": "SAT03",
+       "wording": null,
+       "loading": "0.752"
+      }
+     ],
+     "alpha": "0.817",
+     "cr": "0.792",
+     "rho_a": null,
+     "ave": "0.560",
+     "where": "Table 2 (DOM table 1; outer VIF in where-items); alpha from pilot text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 3 (DOM table 2)",
+    "labels": [
+     "CV",
+     "HAB",
+     "AO",
+     "PEOU",
+     "PU",
+     "SAT"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.141",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.096",
+      "0.660",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.064",
+      "0.542",
+      "0.896",
+      "",
+      ""
+     ],
+     [
+      "0.055",
+      "0.843",
+      "0.717",
+      "0.540",
+      ""
+     ],
+     [
+      "0.152",
+      "0.617",
+      "0.893",
+      "0.827",
+      "0.692"
+     ]
+    ],
+    "claim": "The values of correlation among constructs were all below 0.85 (see Table 3)."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PU -> SAT",
+     "beta": "0.342",
+     "se": null,
+     "t": "8.713***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 direct"
+    },
+    {
+     "path": "H2: PEOU -> SAT",
+     "beta": "0.364",
+     "se": null,
+     "t": "9.149***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 direct"
+    },
+    {
+     "path": "H3: SAT -> HAB",
+     "beta": "0.405",
+     "se": null,
+     "t": "9.416***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 direct"
+    },
+    {
+     "path": "H4: HAB -> AO",
+     "beta": "0.456",
+     "se": null,
+     "t": "11.134***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 direct"
+    },
+    {
+     "path": "H5: PU -> SAT -> HAB -> AO",
+     "beta": "0.063",
+     "se": null,
+     "t": "4.235***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 mediating"
+    },
+    {
+     "path": "H6: PEOU -> SAT -> HAB -> AO",
+     "beta": "0.067",
+     "se": null,
+     "t": "5.004***",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 mediating"
+    },
+    {
+     "path": "H7: CV x PU -> SAT",
+     "beta": "0.059",
+     "se": null,
+     "t": "1.495*",
+     "p": null,
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 moderating"
+    },
+    {
+     "path": "H8: CV x PEOU -> SAT",
+     "beta": "0.014",
+     "se": null,
+     "t": "0.321",
+     "p": null,
+     "ci": null,
+     "supported": "NO",
+     "where": "Table 4 moderating"
+    },
+    {
+     "path": "H9: CV x SAT -> HAB",
+     "beta": "−0.023",
+     "se": null,
+     "t": "0.482",
+     "p": null,
+     "ci": null,
+     "supported": "NO",
+     "where": "Table 4 moderating"
+    },
+    {
+     "path": "PU -> SAT at High CV (+1 SD)",
+     "beta": "0.401",
+     "se": null,
+     "t": "8.92",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 simple slopes"
+    },
+    {
+     "path": "PU -> SAT at Low CV (−1 SD)",
+     "beta": "0.283",
+     "se": null,
+     "t": "5.64",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 simple slopes"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "SAT",
+     "value": "0.358"
+    },
+    {
+     "construct": "HAB",
+     "value": "0.172"
+    },
+    {
+     "construct": "OA (AO)",
+     "value": "0.208"
+    }
+   ]
+  }
+ ],
+ "notes": "HTMT claim 'all below 0.85' contradicted by printed AO–PEOU 0.896 and AO–SAT 0.893. Alphas given in the reliability paragraph (pilot/instrument stage). CV03 absent (dropped). H7 t 1.495 marked '*' and supported. Outer VIFs in Table 2 (e.g., CV01 1.362). Q2: SAT .190, HAB .098, OA .130; f2 PU->SAT .154, PEOU->SAT .175, SAT->HAB .195, HAB->OA .262. Dependent labelled AO in tables, OA in text."
+}

@@ -1,0 +1,936 @@
+{
+ "rec": "142",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1007/s10639-026-13931-3 (html text + /tables/1-14 pages)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "651",
+     "where": "method",
+     "quote": "the final valid sample comprised 651 fully completed questionnaires"
+    },
+    {
+     "value": "651",
+     "where": "Table 2",
+     "quote": "Total | | 651 | 100.00"
+    }
+   ],
+   "software": "SPSS and IBM AMOS 26",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (first factor 30.395%) and collinearity diagnostics (tolerance/VIF)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Self-Determination Theory (psychological needs)",
+     "abbr": "SDT",
+     "items": [
+      {
+       "code": "SDT1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT4",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT5",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT6",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT7",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT8",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT9",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT10",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT11",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT12",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT13",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT14",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SDT15",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.952",
+     "cr": "0.952",
+     "rho_a": null,
+     "ave": "0.573",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE16",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE17",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE18",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE19",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.880",
+     "rho_a": null,
+     "ave": "0.647",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE20",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE21",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE22",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE23",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.872",
+     "cr": "0.874",
+     "rho_a": null,
+     "ave": "0.634",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI24",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI25",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI26",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.807",
+     "cr": "0.808",
+     "rho_a": null,
+     "ave": "0.584",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC27",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC28",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC29",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC30",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.848",
+     "cr": "0.854",
+     "rho_a": null,
+     "ave": "0.594",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Personal Innovativeness",
+     "abbr": "PI",
+     "items": [
+      {
+       "code": "PI31",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PI32",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PI33",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.824",
+     "cr": "0.828",
+     "rho_a": null,
+     "ave": "0.618",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "GAI Teaching Values",
+     "abbr": "TV",
+     "items": [
+      {
+       "code": "TV34",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "TV35",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "TV36",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "TV37",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.851",
+     "cr": "0.853",
+     "rho_a": null,
+     "ave": "0.593",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "AI Literacy",
+     "abbr": "AL",
+     "items": [
+      {
+       "code": "AL38",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL39",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL40",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL41",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL42",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL43",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL44",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AL45",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.924",
+     "cr": "0.925",
+     "rho_a": null,
+     "ave": "0.606",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Behavioural Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI46",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BI47",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BI48",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.837",
+     "cr": "0.837",
+     "rho_a": null,
+     "ave": "0.631",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    },
+    {
+     "name": "Use Behaviour",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "UB49",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "UB50",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "UB51",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.863",
+     "cr": "0.864",
+     "rho_a": null,
+     "ave": "0.679",
+     "where": "Table 3 (AVE, CR); Table 9 appendix (alpha, item codes)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4",
+    "labels": [
+     "SDT",
+     "PE",
+     "EE",
+     "SI",
+     "FC",
+     "PI",
+     "TV",
+     "AL",
+     "BI",
+     "UB"
+    ],
+    "matrix": [
+     [
+      "0.757",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.206",
+      "0.805",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.186",
+      "0.463",
+      "0.796",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.179",
+      "0.501",
+      "0.502",
+      "0.764",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.213",
+      "0.574",
+      "0.532",
+      "0.487",
+      "0.771",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.131",
+      "0.489",
+      "0.445",
+      "0.577",
+      "0.446",
+      "0.786",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.137",
+      "0.552",
+      "0.509",
+      "0.581",
+      "0.530",
+      "0.529",
+      "0.770",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.205",
+      "0.525",
+      "0.515",
+      "0.564",
+      "0.527",
+      "0.511",
+      "0.507",
+      "0.778",
+      "",
+      ""
+     ],
+     [
+      "0.445",
+      "0.606",
+      "0.588",
+      "0.615",
+      "0.618",
+      "0.585",
+      "0.645",
+      "0.607",
+      "0.794",
+      ""
+     ],
+     [
+      "0.402",
+      "0.348",
+      "0.296",
+      "0.341",
+      "0.436",
+      "0.282",
+      "0.366",
+      "0.383",
+      "0.571",
+      "0.824"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Discriminant validity was ensured, as the square root of AVE for each construct was greater than the highest correlation between that construct and any other construct in the model (Fornell & Larcker, 1981)."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 13 (appendix)",
+    "labels": [
+     "UB",
+     "PE",
+     "EE",
+     "SI",
+     "PI",
+     "FC",
+     "TV",
+     "AL",
+     "BI",
+     "SDT"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.348***",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.296***",
+      "0.463***",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.341***",
+      "0.501***",
+      "0.502***",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.282***",
+      "0.489***",
+      "0.445***",
+      "0.577***",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.436***",
+      "0.574***",
+      "0.532***",
+      "0.487***",
+      "0.446***",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.366***",
+      "0.552***",
+      "0.509***",
+      "0.581***",
+      "0.529***",
+      "0.530***",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.382***",
+      "0.532***",
+      "0.509***",
+      "0.571***",
+      "0.516***",
+      "0.534***",
+      "0.513***",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "0.571***",
+      "0.606***",
+      "0.588***",
+      "0.615***",
+      "0.585***",
+      "0.618***",
+      "0.645***",
+      "0.597***",
+      "1",
+      ""
+     ],
+     [
+      "0.402***",
+      "0.206***",
+      "0.186***",
+      "0.179***",
+      "0.131***",
+      "0.213***",
+      "0.137***",
+      "0.193***",
+      "0.445***",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal 1"
+   },
+   "paths": [
+    {
+     "path": "PE -> BI",
+     "beta": "0.076",
+     "se": "0.032",
+     "t": null,
+     "p": "0.020",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "0.115",
+     "se": "0.039",
+     "t": null,
+     "p": "0.004",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "SI -> BI",
+     "beta": "0.108",
+     "se": "0.053",
+     "t": null,
+     "p": "0.043",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "0.160",
+     "se": "0.042",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "PI -> BI",
+     "beta": "0.194",
+     "se": "0.055",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "TV -> BI",
+     "beta": "0.318",
+     "se": "0.058",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "AL -> BI",
+     "beta": "0.088",
+     "se": "0.035",
+     "t": null,
+     "p": "0.011",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "SDT -> BI",
+     "beta": "0.339",
+     "se": "0.030",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "FC -> UB",
+     "beta": "0.154",
+     "se": "0.067",
+     "t": null,
+     "p": "0.022",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "SDT -> UB",
+     "beta": "0.235",
+     "se": "0.051",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "BI -> UB",
+     "beta": "0.457",
+     "se": "0.078",
+     "t": null,
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: PE -> BI -> UB",
+     "beta": "0.078",
+     "se": "0.020",
+     "t": "3.925",
+     "p": "< 0.001",
+     "ci": "[0.038, 0.120]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: EE -> BI -> UB",
+     "beta": "0.095",
+     "se": "0.022",
+     "t": "4.355",
+     "p": "< 0.001",
+     "ci": "[0.042, 0.125]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: SI -> BI -> UB",
+     "beta": "0.071",
+     "se": "0.015",
+     "t": "4.816",
+     "p": "< 0.001",
+     "ci": "[0.045, 0.102]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: PI -> BI -> UB",
+     "beta": "0.096",
+     "se": "0.016",
+     "t": "6.004",
+     "p": "< 0.001",
+     "ci": "[0.046, 0.110]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: FC -> BI -> UB",
+     "beta": "0.107",
+     "se": "0.019",
+     "t": "5.528",
+     "p": "< 0.001",
+     "ci": "[0.058, 0.136]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: TV -> BI -> UB",
+     "beta": "0.131",
+     "se": "0.026",
+     "t": "5.056",
+     "p": "< 0.001",
+     "ci": "[0.066, 0.168]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: AL -> BI -> UB",
+     "beta": "0.068",
+     "se": "0.014",
+     "t": "4.953",
+     "p": "< 0.001",
+     "ci": "[0.031, 0.087]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "indirect: SDT -> BI -> UB",
+     "beta": "0.270",
+     "se": "0.027",
+     "t": "10.156",
+     "p": "< 0.001",
+     "ci": "[0.163, 0.271]",
+     "supported": null,
+     "where": "Table 6 (z-value in t)"
+    },
+    {
+     "path": "PE × SDT -> BI (moderation)",
+     "beta": "0.161",
+     "se": null,
+     "t": "6.091",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "EE × SDT -> BI (moderation)",
+     "beta": "0.148",
+     "se": null,
+     "t": "4.891",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "SI × SDT -> BI (moderation)",
+     "beta": "0.180",
+     "se": null,
+     "t": "7.121",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "PI × SDT -> BI (moderation)",
+     "beta": "0.218",
+     "se": null,
+     "t": "6.867",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "FC × SDT -> BI (moderation)",
+     "beta": "0.216",
+     "se": null,
+     "t": "7.811",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "TV × SDT -> BI (moderation)",
+     "beta": "0.126",
+     "se": null,
+     "t": "4.281",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "AL × SDT -> BI (moderation)",
+     "beta": "0.158",
+     "se": null,
+     "t": "5.519",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Item wordings not printed (item codes from Table 9 with CITC). Loadings only as range 0.671–0.901. AL row differs between Table 4 and Table 13 (e.g. AL-PE 0.525 vs 0.532; AL-BI 0.607 vs 0.597; Table 4 AL-UB 0.383 vs Table13 0.382). Mediation Table 6: several effects lie outside or at edge of CI (SDT 0.270 CI [0.163,0.271]; PI 0.096 [0.046,0.110]). Table 5 footnote '**p <.001'. Fit: CFA χ²/df 1.679, CFI .963, RMSEA .032; structural χ²/df 1.694. No R2 found in text. Text says SDT sqrtAVE etc. listed."
+}

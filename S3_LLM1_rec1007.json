@@ -1,0 +1,322 @@
+{
+ "rec": "1007",
+ "status": "ok",
+ "source": "https://www.aasmr.org/liss/Vol.11/No.12/Vol.11.No.12.08.pdf (Chrome built-in PDF viewer, visual reading pp.161-164; no text layer accessible)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "225",
+     "where": "abstract",
+     "quote": "225 valid questionnaires were obtained for analysis"
+    },
+    {
+     "value": "220",
+     "where": "3.1 p.161",
+     "quote": "A total of 250 questionnaires were distributed, and 220 valid responses were collected, resulting in an 88% response rate."
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Relative advantage",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA item 1",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "RA item 2",
+       "wording": null,
+       "loading": "0.887"
+      },
+      {
+       "code": "RA item 3",
+       "wording": null,
+       "loading": "0.863"
+      }
+     ],
+     "alpha": "0.870",
+     "cr": "0.911",
+     "rho_a": null,
+     "ave": "0.720",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    },
+    {
+     "name": "Complexity",
+     "abbr": "COMPLEX",
+     "items": [
+      {
+       "code": "COMPLEX item 1",
+       "wording": null,
+       "loading": "0.794"
+      },
+      {
+       "code": "COMPLEX item 2",
+       "wording": null,
+       "loading": "0.776"
+      },
+      {
+       "code": "COMPLEX item 3",
+       "wording": null,
+       "loading": "0.741"
+      }
+     ],
+     "alpha": "0.776",
+     "cr": "0.856",
+     "rho_a": null,
+     "ave": "0.597",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    },
+    {
+     "name": "Computability [compatibility]",
+     "abbr": "COMP",
+     "items": [
+      {
+       "code": "COMP item 1",
+       "wording": null,
+       "loading": "0.811"
+      },
+      {
+       "code": "COMP item 2",
+       "wording": null,
+       "loading": "0.761"
+      },
+      {
+       "code": "COMP item 3",
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.884",
+     "cr": "0.920",
+     "rho_a": null,
+     "ave": "0.742",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    },
+    {
+     "name": "Trialability",
+     "abbr": "TRIAL",
+     "items": [
+      {
+       "code": "TRIAL item 1",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "TRIAL item 2",
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": "TRIAL item 3",
+       "wording": null,
+       "loading": "0.853"
+      }
+     ],
+     "alpha": "0.794",
+     "cr": "0.865",
+     "rho_a": null,
+     "ave": "0.617",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    },
+    {
+     "name": "Generative AI adoption",
+     "abbr": "G-AI",
+     "items": [
+      {
+       "code": "G-AI item 1",
+       "wording": null,
+       "loading": "0.727"
+      },
+      {
+       "code": "G-AI item 2",
+       "wording": null,
+       "loading": "0.775"
+      },
+      {
+       "code": "G-AI item 3",
+       "wording": null,
+       "loading": "0.813"
+      }
+     ],
+     "alpha": "0.895",
+     "cr": "0.919",
+     "rho_a": null,
+     "ave": "0.655",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    },
+    {
+     "name": "Supply chain resilience",
+     "abbr": "SCRES",
+     "items": [
+      {
+       "code": "SCRES item 1",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "SCRES item 2",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "SCRES item 3",
+       "wording": null,
+       "loading": "0.818"
+      },
+      {
+       "code": "SCRES item 4",
+       "wording": null,
+       "loading": "0.856"
+      },
+      {
+       "code": "SCRES item 5",
+       "wording": null,
+       "loading": "0.790"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.915",
+     "rho_a": null,
+     "ave": "0.730",
+     "where": "Table 1 p.162-163 (Item column empty)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 2 p.163 (diagonal cells blacked out, recorded as ■)",
+    "labels": [
+     "Relative advantage",
+     "Complexity",
+     "Computability",
+     "Trialability",
+     "Generative AI adoption",
+     "Supply chain resilience"
+    ],
+    "matrix": [
+     [
+      "■",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.862",
+      "■",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.751",
+      "0.667",
+      "■",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.842",
+      "0.856",
+      "0.767",
+      "■",
+      "",
+      ""
+     ],
+     [
+      "0.862",
+      "0.886",
+      "0.762",
+      "0.705",
+      "■",
+      ""
+     ],
+     [
+      "0.759",
+      "0.699",
+      "0.578",
+      "0.708",
+      "0.725",
+      "■"
+     ]
+    ],
+    "claim": "For discriminant validity to be accepted, the HTMT values should be less than 0.85. As shown in Table 2, all values met this criterion, confirming the presence of discriminant validity"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: RA -> G-AI",
+     "beta": "0.161",
+     "se": "0.049",
+     "t": "3.305",
+     "p": "0.001",
+     "ci": null,
+     "supported": "supported (text)",
+     "where": "Table 3 p.164"
+    },
+    {
+     "path": "H2: COMPLEX -> G-AI",
+     "beta": "0.111",
+     "se": "0.049",
+     "t": "2.26",
+     "p": "0.036",
+     "ci": null,
+     "supported": "supported (text)",
+     "where": "Table 3 p.164"
+    },
+    {
+     "path": "H3: COMP -> G-AI",
+     "beta": "0.342",
+     "se": "0.051",
+     "t": "6.648",
+     "p": "0.000",
+     "ci": null,
+     "supported": "supported (text)",
+     "where": "Table 3 p.164"
+    },
+    {
+     "path": "H4: TRIAL -> G-AI",
+     "beta": "0.133",
+     "se": "0.044",
+     "t": "3.005",
+     "p": "0.003",
+     "ci": null,
+     "supported": "supported (text)",
+     "where": "Table 3 p.164"
+    },
+    {
+     "path": "H5: G-AI -> SCR",
+     "beta": "0.317",
+     "se": "0.040",
+     "t": "7.941",
+     "p": "0.000",
+     "ci": null,
+     "supported": "supported (text)",
+     "where": "Table 3 p.164"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "G-AI adoption",
+     "value": "0.606"
+    },
+    {
+     "construct": "supply chain resilience",
+     "value": "464% (as printed)"
+    }
+   ]
+  }
+ ],
+ "notes": "N inconsistent: abstract 225 valid vs method 220 valid of 250 (88%). HTMT claim '<0.85 all met' contradicted by 0.862 (RA-Complexity), 0.856 (Trial-Complex), 0.862 (G-AI-RA), 0.886 (G-AI-Complex). R2 for SCR printed '464%'. 'Computability' used for compatibility. Complexity hypothesised/found positive. Item column of Table 1 empty (no codes/wording). CR vs loadings: G-AI loadings .727/.775/.813 give CR≈.82 but printed .919; AVE .655 vs mean sq loading ≈.60 — implausible. Software not stated in pages read; CMB not seen in pages 7-10 (pages 1-6, 11-15 not visually read in full)."
+}

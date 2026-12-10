@@ -1,0 +1,1352 @@
+{
+ "rec": "368",
+ "status": "ok",
+ "source": "https://www.nature.com/articles/s41599-026-06796-x (html + /tables/1-10 pages)",
+ "samples": [
+  {
+   "label": "S1 China",
+   "n_statements": [
+    {
+     "value": "233",
+     "where": "Table 2 / method",
+     "quote": "China sample (N = 233)"
+    }
+   ],
+   "software": "SPSS 27; SmartPLS 4.0",
+   "method": "PLS-SEM (PLS-MGA)",
+   "cmb_assessed": true,
+   "cmb_how": "full collinearity VIF < 3.3 (Kock, 2015); item order randomised",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Behavioural intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.894"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.899"
+      }
+     ],
+     "alpha": "0.867",
+     "cr": "0.870",
+     "rho_a": null,
+     "ave": "0.790",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.756"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.768"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.733"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": "0.782",
+     "cr": "0.797",
+     "rho_a": null,
+     "ave": "0.597",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.843"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.851"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.669"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.760"
+      }
+     ],
+     "alpha": "0.790",
+     "cr": "0.810",
+     "rho_a": null,
+     "ave": "0.615",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Organisational technology accessibility",
+     "abbr": "OTA",
+     "items": [
+      {
+       "code": "OTA1",
+       "wording": null,
+       "loading": "0.835"
+      },
+      {
+       "code": "OTA2",
+       "wording": null,
+       "loading": "0.697"
+      },
+      {
+       "code": "OTA3",
+       "wording": null,
+       "loading": "0.852"
+      },
+      {
+       "code": "OTA4",
+       "wording": null,
+       "loading": "0.887"
+      }
+     ],
+     "alpha": "0.845",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.674",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.841"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.834"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.830"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.878"
+      }
+     ],
+     "alpha": "0.868",
+     "cr": "0.875",
+     "rho_a": null,
+     "ave": "0.716",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Resistance bias",
+     "abbr": "RB",
+     "items": [
+      {
+       "code": "RB1",
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": "RB2",
+       "wording": null,
+       "loading": "0.909"
+      },
+      {
+       "code": "RB3",
+       "wording": null,
+       "loading": "0.847"
+      }
+     ],
+     "alpha": "0.818",
+     "cr": "0.834",
+     "rho_a": null,
+     "ave": "0.733",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.911"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.915"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.923"
+      }
+     ],
+     "alpha": "0.905",
+     "cr": "0.905",
+     "rho_a": null,
+     "ave": "0.840",
+     "where": "Table 5 (China)"
+    },
+    {
+     "name": "Trust",
+     "abbr": "TR",
+     "items": [
+      {
+       "code": "TR1",
+       "wording": null,
+       "loading": "0.820"
+      },
+      {
+       "code": "TR2",
+       "wording": null,
+       "loading": "0.853"
+      },
+      {
+       "code": "TR3",
+       "wording": null,
+       "loading": "0.852"
+      },
+      {
+       "code": "TR4",
+       "wording": null,
+       "loading": "0.876"
+      }
+     ],
+     "alpha": "0.875",
+     "cr": "0.893",
+     "rho_a": null,
+     "ave": "0.724",
+     "where": "Table 5 (China)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 6 (top value per cell)",
+    "labels": [
+     "BI",
+     "EE",
+     "FC",
+     "OTA",
+     "PE",
+     "RB",
+     "SI",
+     "TR",
+     "UB",
+     "OTA x PE",
+     "OTA x FC",
+     "OTA x TR",
+     "OTA x RB",
+     "OTA x SI",
+     "OTA x EE"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.520",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.482",
+      "0.802",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.550",
+      "0.701",
+      "0.869",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.734",
+      "0.613",
+      "0.520",
+      "0.555",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.442",
+      "0.123",
+      "0.092",
+      "0.121",
+      "0.308",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.599",
+      "0.55",
+      "0.599",
+      "0.580",
+      "0.577",
+      "0.078",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.391",
+      "0.531",
+      "0.531",
+      "0.491",
+      "0.579",
+      "0.148",
+      "0.588",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.563",
+      "0.402",
+      "0.351",
+      "0.383",
+      "0.307",
+      "0.239",
+      "0.351",
+      "0.158",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.072",
+      "0.073",
+      "0.086",
+      "0.076",
+      "0.211",
+      "0.097",
+      "0.114",
+      "0.079",
+      "0.027",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.089",
+      "0.049",
+      "0.047",
+      "0.095",
+      "0.065",
+      "0.063",
+      "0.082",
+      "0.107",
+      "0.054",
+      "0.429",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.032",
+      "0.023",
+      "0.101",
+      "0.047",
+      "0.074",
+      "0.199",
+      "0.057",
+      "0.126",
+      "0.111",
+      "0.639",
+      "0.440",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.055",
+      "0.051",
+      "0.072",
+      "0.083",
+      "0.091",
+      "0.199",
+      "0.084",
+      "0.196",
+      "0.011",
+      "0.243",
+      "0.010",
+      "0.012",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.099",
+      "0.047",
+      "0.101",
+      "0.063",
+      "0.110",
+      "0.086",
+      "0.074",
+      "0.078",
+      "0.110",
+      "0.634",
+      "0.524",
+      "0.585",
+      "0.122",
+      "",
+      ""
+     ],
+     [
+      "0.009",
+      "0.104",
+      "0.055",
+      "0.064",
+      "0.089",
+      "0.048",
+      "0.020",
+      "0.047",
+      "0.057",
+      "0.639",
+      "0.633",
+      "0.583",
+      "0.074",
+      "0.605",
+      ""
+     ]
+    ],
+    "claim": "all HTMT values were below the recommended threshold of 0.90"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1:PE -> BI",
+     "beta": "0.356",
+     "se": null,
+     "t": "5.033",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.142; VIF 2.097)"
+    },
+    {
+     "path": "H2:EE -> BI",
+     "beta": "0.072",
+     "se": null,
+     "t": "1.001",
+     "p": "0.317",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.006; VIF 2.098)"
+    },
+    {
+     "path": "H3:SI -> BI",
+     "beta": "0.245",
+     "se": null,
+     "t": "3.754",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.078; VIF 1.823)"
+    },
+    {
+     "path": "H4:FC -> BI",
+     "beta": "−0.067",
+     "se": null,
+     "t": "0.811",
+     "p": "0.418",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.004; VIF 2.653)"
+    },
+    {
+     "path": "H5: RB -> BI",
+     "beta": "−0.258",
+     "se": null,
+     "t": "5.208",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.132; VIF 1.213)"
+    },
+    {
+     "path": "H6: Trust -> BI",
+     "beta": "−0.088",
+     "se": null,
+     "t": "1.408",
+     "p": "0.159",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.010; VIF 1.733)"
+    },
+    {
+     "path": "H7a: OTA × PE -> BI",
+     "beta": "0.063",
+     "se": null,
+     "t": "0.826",
+     "p": "0.409",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.004; VIF 2.625)"
+    },
+    {
+     "path": "H7b: OTA × EE -> BI",
+     "beta": "0.031",
+     "se": null,
+     "t": "0.489",
+     "p": "0.625",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.001; VIF 2.553)"
+    },
+    {
+     "path": "H7c: OTA × SI -> BI",
+     "beta": "−0.137",
+     "se": null,
+     "t": "2.345",
+     "p": "0.019",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.025; VIF 2.182)"
+    },
+    {
+     "path": "H7d: OTA × FC -> BI",
+     "beta": "0.038",
+     "se": null,
+     "t": "0.699",
+     "p": "0.484",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.003; VIF 1.961)"
+    },
+    {
+     "path": "H7e: OTA × RB -> BI",
+     "beta": "0.074",
+     "se": null,
+     "t": "1.341",
+     "p": "0.180",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.014; VIF 1.260)"
+    },
+    {
+     "path": "H7f: OTA × Trust -> BI",
+     "beta": "0.066",
+     "se": null,
+     "t": "1.098",
+     "p": "0.272",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.007; VIF 2.159)"
+    },
+    {
+     "path": "H8:BI -> UB",
+     "beta": "0.526",
+     "se": null,
+     "t": "10.792",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (China) (f2 0.381; VIF 1.003)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.572"
+    },
+    {
+     "construct": "UB",
+     "value": "0.276"
+    }
+   ]
+  },
+  {
+   "label": "S2 UK",
+   "n_statements": [
+    {
+     "value": "374",
+     "where": "Table 2 / method",
+     "quote": "UK sample (N = 374)"
+    }
+   ],
+   "software": "SPSS 27; SmartPLS 4.0",
+   "method": "PLS-SEM (PLS-MGA)",
+   "cmb_assessed": true,
+   "cmb_how": "full collinearity VIF < 3.3 (Kock, 2015); item order randomised",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Behavioural intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.895"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.938"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.895",
+     "rho_a": null,
+     "ave": "0.825",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.818"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.868"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.883"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.881",
+     "cr": "0.892",
+     "rho_a": null,
+     "ave": "0.736",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.807"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.556"
+      }
+     ],
+     "alpha": "0.744",
+     "cr": "0.774",
+     "rho_a": null,
+     "ave": "0.573",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Organisational technology accessibility",
+     "abbr": "OTA",
+     "items": [
+      {
+       "code": "OTA1",
+       "wording": null,
+       "loading": "0.801"
+      },
+      {
+       "code": "OTA2",
+       "wording": null,
+       "loading": "0.713"
+      },
+      {
+       "code": "OTA3",
+       "wording": null,
+       "loading": "0.814"
+      },
+      {
+       "code": "OTA4",
+       "wording": null,
+       "loading": "0.841"
+      }
+     ],
+     "alpha": "0.803",
+     "cr": "0.807",
+     "rho_a": null,
+     "ave": "0.630",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.863"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.845"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.871",
+     "cr": "0.872",
+     "rho_a": null,
+     "ave": "0.721",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Resistance bias",
+     "abbr": "RB",
+     "items": [
+      {
+       "code": "RB1",
+       "wording": null,
+       "loading": "0.701"
+      },
+      {
+       "code": "RB2",
+       "wording": null,
+       "loading": "0.898"
+      },
+      {
+       "code": "RB3",
+       "wording": null,
+       "loading": "0.891"
+      }
+     ],
+     "alpha": "0.788",
+     "cr": "0.857",
+     "rho_a": null,
+     "ave": "0.697",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.908"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.916"
+      }
+     ],
+     "alpha": "0.906",
+     "cr": "0.907",
+     "rho_a": null,
+     "ave": "0.842",
+     "where": "Table 5 (UK)"
+    },
+    {
+     "name": "Trust",
+     "abbr": "TR",
+     "items": [
+      {
+       "code": "TR1",
+       "wording": null,
+       "loading": "0.857"
+      },
+      {
+       "code": "TR2",
+       "wording": null,
+       "loading": "0.808"
+      },
+      {
+       "code": "TR3",
+       "wording": null,
+       "loading": "0.898"
+      },
+      {
+       "code": "TR4",
+       "wording": null,
+       "loading": "0.891"
+      }
+     ],
+     "alpha": "0.887",
+     "cr": "0.897",
+     "rho_a": null,
+     "ave": "0.747",
+     "where": "Table 5 (UK)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 6 (bottom value per cell)",
+    "labels": [
+     "BI",
+     "EE",
+     "FC",
+     "OTA",
+     "PE",
+     "RB",
+     "SI",
+     "TR",
+     "UB",
+     "OTA x PE",
+     "OTA x FC",
+     "OTA x TR",
+     "OTA x RB",
+     "OTA x SI",
+     "OTA x EE"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.641",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.685",
+      "0.825",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.634",
+      "0.684",
+      "0.872",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.857",
+      "0.704",
+      "0.704",
+      "0.577",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.637",
+      "0.357",
+      "0.391",
+      "0.399",
+      "0.565",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.662",
+      "0.539",
+      "0.541",
+      "0.486",
+      "0.634",
+      "0.275",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.800",
+      "0.647",
+      "0.699",
+      "0.678",
+      "0.757",
+      "0.412",
+      "0.627",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.713",
+      "0.557",
+      "0.596",
+      "0.512",
+      "0.622",
+      "0.463",
+      "0.505",
+      "0.528",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.206",
+      "0.058",
+      "0.123",
+      "0.146",
+      "0.236",
+      "0.112",
+      "0.087",
+      "0.057",
+      "0.118",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.149",
+      "0.116",
+      "0.258",
+      "0.215",
+      "0.114",
+      "0.118",
+      "0.021",
+      "0.049",
+      "0.137",
+      "0.630",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.078",
+      "0.105",
+      "0.078",
+      "0.123",
+      "0.061",
+      "0.077",
+      "0.050",
+      "0.066",
+      "0.028",
+      "0.749",
+      "0.595",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.129",
+      "0.076",
+      "0.127",
+      "0.164",
+      "0.128",
+      "0.107",
+      "0.031",
+      "0.072",
+      "0.060",
+      "0.552",
+      "0.473",
+      "0.478",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.089",
+      "0.077",
+      "0.045",
+      "0.118",
+      "0.099",
+      "0.024",
+      "0.021",
+      "0.053",
+      "0.004",
+      "0.680",
+      "0.606",
+      "0.685",
+      "0.383",
+      "",
+      ""
+     ],
+     [
+      "0.079",
+      "0.061",
+      "0.135",
+      "0.142",
+      "0.020",
+      "0.095",
+      "0.037",
+      "0.104",
+      "0.058",
+      "0.457",
+      "0.813",
+      "0.610",
+      "0.457",
+      "0.592",
+      ""
+     ]
+    ],
+    "claim": "all HTMT values were below the recommended threshold of 0.90"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1:PE -> BI",
+     "beta": "0.303",
+     "se": null,
+     "t": "6.268",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.115; VIF 2.941)"
+    },
+    {
+     "path": "H2:EE -> BI",
+     "beta": "0.030",
+     "se": null,
+     "t": "0.489",
+     "p": "0.489",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.001; VIF 2.526)"
+    },
+    {
+     "path": "H3:SI -> BI",
+     "beta": "0.164",
+     "se": null,
+     "t": "4.354",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.060; VIF 1.688)"
+    },
+    {
+     "path": "H4:FC -> BI",
+     "beta": "0.039",
+     "se": null,
+     "t": "0.799",
+     "p": "0.425",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.002; VIF 2.796)"
+    },
+    {
+     "path": "H5: RB -> BI",
+     "beta": "-0.224",
+     "se": null,
+     "t": "6.107",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.133; VIF 1.498)"
+    },
+    {
+     "path": "H6: Trust -> BI",
+     "beta": "0.268",
+     "se": null,
+     "t": "5.105",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.114; VIF 2.471)"
+    },
+    {
+     "path": "H7a: OTA × PE -> BI",
+     "beta": "−0.043",
+     "se": null,
+     "t": "0.826",
+     "p": "0.409",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.003; VIF 3.487)"
+    },
+    {
+     "path": "H7b: OTA × EE -> BI",
+     "beta": "0.004",
+     "se": null,
+     "t": "0.077",
+     "p": "0.939",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.000; VIF 3.612)"
+    },
+    {
+     "path": "H7c: OTA × SI -> BI",
+     "beta": "0.031",
+     "se": null,
+     "t": "0.620",
+     "p": "0.535",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.002; VIF 2.384)"
+    },
+    {
+     "path": "H7d: OTA × FC -> BI",
+     "beta": "−0.043",
+     "se": null,
+     "t": "0.833",
+     "p": "0.405",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.003; VIF 3.539)"
+    },
+    {
+     "path": "H7e: OTA × RB -> BI",
+     "beta": "0.041",
+     "se": null,
+     "t": "0.907",
+     "p": "0.365",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.005; VIF 1.646)"
+    },
+    {
+     "path": "H7f: OTA × Trust -> BI",
+     "beta": "0.019",
+     "se": null,
+     "t": "0.344",
+     "p": "0.731",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.001; VIF 2.919)"
+    },
+    {
+     "path": "H8:BI -> UB",
+     "beta": "0.673",
+     "se": null,
+     "t": "22.569",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (UK) (f2 0.837; VIF 1.048)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.728"
+    },
+    {
+     "construct": "UB",
+     "value": "0.469"
+    }
+   ]
+  }
+ ],
+ "notes": "Complete-sample (N=607) measurement values also in Table 5: [('BI', '0.879', '0.881', '0.805', ['0.886', '0.884', '0.922']), ('EE', '0.845', '0.858', '0.681', ['0.801', '0.834', '0.817', '0.848']), ('FC', '0.771', '0.787', '0.597', ['0.822', '0.836', '0.776', '0.641']), ('OTA', '0.82', '0.836', '0.65', ['0.815', '0.712', '0.83', '0.861']), ('PE', '0.868', '0.869', '0.716', ['0.832', '0.855', '0.832', '0.865']), ('RB', '0.719', '0.809', '0.641', ['0.582', '0.891', '0.889']), ('SI', '0.906', '0.907', '0.842', ['0.91', '0.925', '0.919']), ('TR', '0.883', '0.893', '0.74', ['0.848', '0.822', '0.882', '0.886'])]. Q2: China BI 0.494, UB 0.141; UK BI 0.678, UB 0.400. UK H2 p 0.489 equals t 0.489 (suspicious). UK FC4 loading 0.556; Complete RB1 0.582. Table 4 TR SD UK printed '0. 959'. Models controlled for age and gender. MGA Table 10 differences (e.g., Trust->BI −0.356 sig)."
+}

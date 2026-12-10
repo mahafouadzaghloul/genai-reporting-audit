@@ -1,0 +1,1880 @@
+{
+ "rec": "797",
+ "status": "ok",
+ "source": "https://www.tandfonline.com/doi/full/10.1080/17512786.2025.2484622 (html; appendix table popups via Display Table, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "299",
+     "where": "abstract / analytical approach",
+     "quote": "Drawing on a survey of Danish journalists (N = 299)"
+    }
+   ],
+   "software": "STATA",
+   "method": "regression (OLS)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Mobilisation role",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "influence public opinion",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "advocate for social change",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "support national development",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "motivate people to participate in political activity",
+       "loading": null
+      }
+     ],
+     "alpha": "0.74",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Watchdog role",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "monitor and scrutinise political leaders",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "monitor and scrutinise businesses",
+       "loading": null
+      }
+     ],
+     "alpha": "0.77",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Detached observer role",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "be a detached observer",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "report things as they are",
+       "loading": null
+      }
+     ],
+     "alpha": "0.73",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Entertainment role",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "provide entertainment and relaxation",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "provide the kind of news that attracts the largest audience",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "provide advice, orientation, and direction for daily life",
+       "loading": null
+      }
+     ],
+     "alpha": "0.55",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Concerns index",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.83",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (6 items; Appendix 1 rows)"
+    },
+    {
+     "name": "Benefits index",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.86",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (6 items; Appendix 2 rows)"
+    },
+    {
+     "name": "Ethical/operational issues importance index",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.79",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (9 items; Appendix 3 rows)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Mobilisation role -> “cause job cuts in the news industry”",
+     "beta": "0.20*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “cause job cuts in the news industry”",
+     "beta": "−0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “cause job cuts in the news industry”",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “cause job cuts in the news industry”",
+     "beta": "0.17",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “take my job in the future”",
+     "beta": "0.20*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “take my job in the future”",
+     "beta": "−0.13*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “take my job in the future”",
+     "beta": "−0.21*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “take my job in the future”",
+     "beta": "0.29**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “take away specific tasks that I enjoy”",
+     "beta": "0.17",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “take away specific tasks that I enjoy”",
+     "beta": "−0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “take away specific tasks that I enjoy”",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “take away specific tasks that I enjoy”",
+     "beta": "0.28**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “make my job less meaningful”",
+     "beta": "0.18*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “make my job less meaningful”",
+     "beta": "−0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “make my job less meaningful”",
+     "beta": "−0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “make my job less meaningful”",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “make my job more boring”",
+     "beta": "0.19*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “make my job more boring”",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “make my job more boring”",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “make my job more boring”",
+     "beta": "0.15",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “compromise my journalistic integrity”",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “compromise my journalistic integrity”",
+     "beta": "−0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “compromise my journalistic integrity”",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “compromise my journalistic integrity”",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Concerns index score",
+     "beta": "0.17**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Concerns index score",
+     "beta": "−0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Concerns index score",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Concerns index score",
+     "beta": "0.15*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 1 (concerns: 'I worry that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “enhance my creativity”",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “enhance my creativity”",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “enhance my creativity”",
+     "beta": "0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “enhance my creativity”",
+     "beta": "0.20*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “improve my efficiency”",
+     "beta": "0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “improve my efficiency”",
+     "beta": "0.19**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “improve my efficiency”",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “improve my efficiency”",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “enable me to pursue tasks that I enjoy”",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “enable me to pursue tasks that I enjoy”",
+     "beta": "0.15**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “enable me to pursue tasks that I enjoy”",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “enable me to pursue tasks that I enjoy”",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “enhance the accuracy of my output”",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “enhance the accuracy of my output”",
+     "beta": "0.13*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “enhance the accuracy of my output”",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “enhance the accuracy of my output”",
+     "beta": "0.09",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “improve the quality of my output”",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “improve the quality of my output”",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “improve the quality of my output”",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “improve the quality of my output”",
+     "beta": "0.29***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> “help my output reach larger audiences”",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> “help my output reach larger audiences”",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> “help my output reach larger audiences”",
+     "beta": "−0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> “help my output reach larger audiences”",
+     "beta": "0.25**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Benefits index score",
+     "beta": "0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Benefits index score",
+     "beta": "0.11**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Benefits index score",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Benefits index score",
+     "beta": "0.17**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 2 (benefits: 'I believe that generative AI will … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Determining who is accountable for mistakes",
+     "beta": "0.25***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Determining who is accountable for mistakes",
+     "beta": "0.15**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Determining who is accountable for mistakes",
+     "beta": "0.13",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Determining who is accountable for mistakes",
+     "beta": "0.13",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Creating fair data sharing policies between news organisations and tech companies",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Creating fair data sharing policies between news organisations and tech companies",
+     "beta": "0.14**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Creating fair data sharing policies between news organisations and tech companies",
+     "beta": "0.17*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Creating fair data sharing policies between news organisations and tech companies",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Being transparent with the audience about the use of generative AI",
+     "beta": "0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Being transparent with the audience about the use of generative AI",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Being transparent with the audience about the use of generative AI",
+     "beta": "0.23***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Being transparent with the audience about the use of generative AI",
+     "beta": "−0.14*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Fact-checking the output of generative AI",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Fact-checking the output of generative AI",
+     "beta": "0.09**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Fact-checking the output of generative AI",
+     "beta": "0.25***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Fact-checking the output of generative AI",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Training journalists in the use of generative AI",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Training journalists in the use of generative AI",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Training journalists in the use of generative AI",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Training journalists in the use of generative AI",
+     "beta": "0.15*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Creating internal guidelines for the use of generative AI injournalism",
+     "beta": "0.13**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Creating internal guidelines for the use of generative AI injournalism",
+     "beta": "0.12***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Creating internal guidelines for the use of generative AI injournalism",
+     "beta": "0.18***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Creating internal guidelines for the use of generative AI injournalism",
+     "beta": "0.09",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Regulating the use of generative AI in journalism",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Regulating the use of generative AI in journalism",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Regulating the use of generative AI in journalism",
+     "beta": "0.18**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Regulating the use of generative AI in journalism",
+     "beta": "0.00",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Developing in-house generative AI tools rather than relying on external companies",
+     "beta": "0.18*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Developing in-house generative AI tools rather than relying on external companies",
+     "beta": "0.20***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Developing in-house generative AI tools rather than relying on external companies",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Developing in-house generative AI tools rather than relying on external companies",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Ensuring that journalists are involved in developing and implementing generative AI tools within news organisations",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Ensuring that journalists are involved in developing and implementing generative AI tools within news organisations",
+     "beta": "0.20***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Ensuring that journalists are involved in developing and implementing generative AI tools within news organisations",
+     "beta": "0.25***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Ensuring that journalists are involved in developing and implementing generative AI tools within news organisations",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Ethics index score",
+     "beta": "0.11**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Ethics index score",
+     "beta": "0.12***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Ethics index score",
+     "beta": "0.17***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Ethics index score",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 3 (importance of ethical/operational issues); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Overall use",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Overall use",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Overall use",
+     "beta": "−0.19*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Overall use",
+     "beta": "0.56***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Brainstorming story ideas",
+     "beta": "0.21*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Brainstorming story ideas",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Brainstorming story ideas",
+     "beta": "−0.38***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Brainstorming story ideas",
+     "beta": "0.53***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Researching background information on a story",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Researching background information on a story",
+     "beta": "−0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Researching background information on a story",
+     "beta": "−0.20**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Researching background information on a story",
+     "beta": "0.20*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Processing vast amounts of data",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Processing vast amounts of data",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Processing vast amounts of data",
+     "beta": "−0.15",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Processing vast amounts of data",
+     "beta": "0.15",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Translating content from foreign languages",
+     "beta": "−0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Translating content from foreign languages",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Translating content from foreign languages",
+     "beta": "−0.14",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Translating content from foreign languages",
+     "beta": "−0.15",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Brainstorming interview questions",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Brainstorming interview questions",
+     "beta": "−0.12",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Brainstorming interview questions",
+     "beta": "−0.29**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Brainstorming interview questions",
+     "beta": "0.23*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Generating interview transcriptions",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Generating interview transcriptions",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Generating interview transcriptions",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Generating interview transcriptions",
+     "beta": "−0.20",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Generating data visualisations",
+     "beta": "0.16**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Generating data visualisations",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Generating data visualisations",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Generating data visualisations",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Brainstorming potential headlines",
+     "beta": "0.09",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Brainstorming potential headlines",
+     "beta": "−0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Brainstorming potential headlines",
+     "beta": "−0.34**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Brainstorming potential headlines",
+     "beta": "0.59***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Generating text to use in articles",
+     "beta": "0.18*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Generating text to use in articles",
+     "beta": "0.00",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Generating text to use in articles",
+     "beta": "−0.26***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Generating text to use in articles",
+     "beta": "0.22**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Generating or editing illustrations for articles",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Generating or editing illustrations for articles",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Generating or editing illustrations for articles",
+     "beta": "−0.12*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Generating or editing illustrations for articles",
+     "beta": "0.16**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Proofreading text",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Proofreading text",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Proofreading text",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Proofreading text",
+     "beta": "0.17",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Providing feedback to colleagues",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Providing feedback to colleagues",
+     "beta": "0.04",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Providing feedback to colleagues",
+     "beta": "−0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Providing feedback to colleagues",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 4 (use: 'How often do you use generative AI for … '); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Idea generation (brainstorming stories, sources, interview questions)",
+     "beta": "0.16*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Idea generation (brainstorming stories, sources, interview questions)",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Idea generation (brainstorming stories, sources, interview questions)",
+     "beta": "−0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Idea generation (brainstorming stories, sources, interview questions)",
+     "beta": "0.37***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Information analysis (summarising documents, processing data)",
+     "beta": "0.17**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Information analysis (summarising documents, processing data)",
+     "beta": "0.11*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Information analysis (summarising documents, processing data)",
+     "beta": "0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Information analysis (summarising documents, processing data)",
+     "beta": "0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Content creation (generating text and images)",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Content creation (generating text and images)",
+     "beta": "0.12**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Content creation (generating text and images)",
+     "beta": "−0.13",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Content creation (generating text and images)",
+     "beta": "0.14",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Content editing (proofreading, feedback, image editing)",
+     "beta": "0.09",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Content editing (proofreading, feedback, image editing)",
+     "beta": "0.21***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Content editing (proofreading, feedback, image editing)",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Content editing (proofreading, feedback, image editing)",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Reformatting content (news personalisation, reformatting for platforms)",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Reformatting content (news personalisation, reformatting for platforms)",
+     "beta": "0.12*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Reformatting content (news personalisation, reformatting for platforms)",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Reformatting content (news personalisation, reformatting for platforms)",
+     "beta": "0.22**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Mobilisation role -> Optimising content (audience metrics analysis, search engine optimisation)",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Watchdog role -> Optimising content (audience metrics analysis, search engine optimisation)",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Detached observer role -> Optimising content (audience metrics analysis, search engine optimisation)",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    },
+    {
+     "path": "Entertainment role -> Optimising content (audience metrics analysis, search engine optimisation)",
+     "beta": "0.10",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Appendix 5 (imagined potential); OLS coefficient with stars; controls gender, experience, organisation size not shown"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "OLS regressions (one per DV item/index) with four role-conception predictors; only role coefficients printed (controls not shown); no SE, t, p or R2. Entertainment role alpha 0.55 (low). Watchdog and detached observer roles 2-item scales. Role items from EFA with varimax (15 statements; 4 dropped). Appendix 3: some stars inconsistent in magnitude across similar coefficients (e.g., 0.09** for Watchdog vs 0.13 n.s. for Detached) - plausible due to SE differences, not flagged as error. Appendix 2: Mobilisation −0.16 n.s. 'enable me to pursue tasks'. Typo 'injournalism' as printed. Item codes null (not printed)."
+}

@@ -1,0 +1,435 @@
+{
+ "rec": "954",
+ "status": "ok",
+ "source": "https://www.emerald.com/jbim/article/40/10/2013/1302145/ (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1 main study",
+   "n_statements": [
+    {
+     "value": "163",
+     "where": "Survey and data collection",
+     "quote": "Out of 184 responses, 163 passed the quality check question and were deemed usable"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": "procedural remedies only (anonymity, separating items); interaction argument (Evans, 1985)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "GenAI technology use",
+     "abbr": null,
+     "items": [
+      {
+       "code": "GenAI technology use item 1",
+       "wording": "I use GenAI to improve the quality of my sales process",
+       "loading": null
+      },
+      {
+       "code": "GenAI technology use item 2",
+       "wording": "I use GenAI to creatively serve my customers",
+       "loading": null
+      },
+      {
+       "code": "GenAI technology use item 3",
+       "wording": "I use GenAI to identify the most important customers from a list of potential customers",
+       "loading": null
+      },
+      {
+       "code": "GenAI technology use item 4",
+       "wording": "I use GenAI to plan selling activities",
+       "loading": null
+      },
+      {
+       "code": "GenAI technology use item 5",
+       "wording": "I use GenAI to prepare sales calls",
+       "loading": null
+      }
+     ],
+     "alpha": "0.844",
+     "cr": "0.881",
+     "rho_a": null,
+     "ave": "0.52",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    },
+    {
+     "name": "Upper management support",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Upper management support item 1",
+       "wording": "I am continuously encouraged by my immediate supervisor to use our technology tool in my job",
+       "loading": null
+      },
+      {
+       "code": "Upper management support item 2",
+       "wording": "My supervisor supports my use of our sales technology",
+       "loading": null
+      },
+      {
+       "code": "Upper management support item 3",
+       "wording": "My supervisor believes in the benefits of our sales technology",
+       "loading": null
+      }
+     ],
+     "alpha": "0.817",
+     "cr": "0.868",
+     "rho_a": null,
+     "ave": "0.524",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    },
+    {
+     "name": "Technology self-efficacy",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Technology self-efficacy item 1",
+       "wording": "I am very confident in my abilities to use technology",
+       "loading": null
+      },
+      {
+       "code": "Technology self-efficacy item 2",
+       "wording": "I can usually deal with most difficulties I encounter when using technology",
+       "loading": null
+      },
+      {
+       "code": "Technology self-efficacy item 3",
+       "wording": "Using technology is something I enjoy",
+       "loading": null
+      }
+     ],
+     "alpha": "0.826",
+     "cr": "0.877",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    },
+    {
+     "name": "Sales process effectiveness",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Sales process effectiveness item 1",
+       "wording": "Compared to my peers, I have higher closing rates",
+       "loading": null
+      },
+      {
+       "code": "Sales process effectiveness item 2",
+       "wording": "Compared to my peers, I have higher customer retention",
+       "loading": null
+      },
+      {
+       "code": "Sales process effectiveness item 3",
+       "wording": "Compared to my peers, I am able to analyze wins and losses",
+       "loading": null
+      }
+     ],
+     "alpha": "0.808",
+     "cr": "0.862",
+     "rho_a": null,
+     "ave": "0.51",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    },
+    {
+     "name": "Administrative efficiency",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Administrative efficiency item 1",
+       "wording": "Getting the required paperwork done",
+       "loading": null
+      },
+      {
+       "code": "Administrative efficiency item 2",
+       "wording": "Submitting required reports on time",
+       "loading": null
+      },
+      {
+       "code": "Administrative efficiency item 3",
+       "wording": "Addressing my responsibilities promptly",
+       "loading": null
+      }
+     ],
+     "alpha": "0.858",
+     "cr": "0.793",
+     "rho_a": null,
+     "ave": "0.593",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    },
+    {
+     "name": "Salesperson performance",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Salesperson performance item 1",
+       "wording": "Generating sales volume",
+       "loading": null
+      },
+      {
+       "code": "Salesperson performance item 2",
+       "wording": "Increasing market share",
+       "loading": null
+      },
+      {
+       "code": "Salesperson performance item 3",
+       "wording": "New account development",
+       "loading": null
+      },
+      {
+       "code": "Salesperson performance item 4",
+       "wording": "Servicing existing customers",
+       "loading": null
+      }
+     ],
+     "alpha": "0.864",
+     "cr": "0.894",
+     "rho_a": null,
+     "ave": "0.548",
+     "where": "Table 4 items; Table 5 alpha/CR/AVE"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 5",
+    "labels": [
+     "Administrative efficiency",
+     "GenAI use",
+     "Sales performance",
+     "Sales process effectiveness",
+     "Technology self-efficacy",
+     "Upper management support"
+    ],
+    "matrix": [
+     [
+      "1.000",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.484",
+      "1.000",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.260",
+      "0.274",
+      "1.000",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.501",
+      "0.487",
+      "0.246",
+      "1.000",
+      "",
+      ""
+     ],
+     [
+      "0.402",
+      "0.374",
+      "0.212",
+      "0.622",
+      "1.000",
+      ""
+     ],
+     [
+      "0.642",
+      "0.626",
+      "0.343",
+      "0.615",
+      "0.475",
+      "1.000"
+     ]
+    ],
+    "note": "diagonal printed 1.000 (no sqrtAVE); lower triangle as printed"
+   },
+   "paths": [
+    {
+     "path": "H1: Upper management support -> GenAI use",
+     "beta": "0.579",
+     "se": null,
+     "t": "3.461",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H2: Technology self-efficacy -> GenAI use",
+     "beta": "0.099",
+     "se": null,
+     "t": "4.397",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H3: GenAI use -> Sales process effectiveness",
+     "beta": "0.487",
+     "se": null,
+     "t": "3.097",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H4: GenAI use -> Administrative efficiency",
+     "beta": "0.484",
+     "se": null,
+     "t": "2.580",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H5: GenAI use -> Sales performance",
+     "beta": "0.274",
+     "se": null,
+     "t": "2.189",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H2b: moderation of upper management support (TSE -> GenAI use), main effect model",
+     "beta": "0.099",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (R2 0.400)"
+    },
+    {
+     "path": "H2b: moderation of upper management support, interaction effect model",
+     "beta": "0.104",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (R2 0.510)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GenAI use (main effect model)",
+     "value": "0.400"
+    },
+    {
+     "construct": "GenAI use (interaction effect model)",
+     "value": "0.510"
+    }
+   ]
+  },
+  {
+   "label": "S2 pretest",
+   "n_statements": [
+    {
+     "value": "64",
+     "where": "Pretest measure assessment",
+     "quote": "Sixty-four surveys were completed, yielding a 89% response rate."
+    }
+   ],
+   "software": null,
+   "method": "PLS",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "GenAI use",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.878",
+     "cr": "0.878",
+     "rho_a": null,
+     "ave": "0.749",
+     "where": "Table 2 (pretest)"
+    },
+    {
+     "name": "Sales process effectiveness",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.873",
+     "cr": "0.920",
+     "rho_a": null,
+     "ave": "0.749",
+     "where": "Table 2 (pretest)"
+    },
+    {
+     "name": "Administrative efficiency",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.747",
+     "cr": "0.795",
+     "rho_a": null,
+     "ave": "0.578",
+     "where": "Table 2 (pretest)"
+    },
+    {
+     "name": "Sales performance",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.771",
+     "cr": "0.778",
+     "rho_a": null,
+     "ave": "0.537",
+     "where": "Table 2 (pretest)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "GenAI use -> administrative efficiency",
+     "beta": "0.578*",
+     "se": null,
+     "t": null,
+     "p": "*p < 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (pretest)"
+    },
+    {
+     "path": "GenAI use -> sales process effectiveness",
+     "beta": "0.613*",
+     "se": null,
+     "t": null,
+     "p": "*p < 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (pretest)"
+    },
+    {
+     "path": "GenAI use -> sales performance",
+     "beta": "0.406*",
+     "se": null,
+     "t": null,
+     "p": "*p < 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (pretest)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Main-study path coefficients H3-H5 (0.487, 0.484, 0.274) are identical to the bivariate correlations in Table 5. H2 β=0.099 with t=4.397 labelled 'Not supported' — inconsistent. No item loadings, no HTMT/FL (correlation diagonal 1.000). CR < alpha for Administrative efficiency (0.793 vs 0.858) and Upper mgmt support CR .868 vs α .817 fine. Software not named ('partial least squares (PLS)'). Item codes not printed (wording only). 184 responses, 163 usable but 'response rate of 89%' (same 89% as pretest 64/72). Pretest Table 2 included as S2."
+}

@@ -1,0 +1,153 @@
+{
+ "rec": "736",
+ "status": "ok",
+ "source": "https://dm.ageditor.ar/index.php/dm/article/view/1070/1258 (OJS pdf.js viewer; text layer via pdf.js getTextContent)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "118",
+     "where": "Participants",
+     "quote": "A response rate of 45,7 % was achieved, obtaining 118 valid questionnaires"
+    },
+    {
+     "value": "258",
+     "where": "Participants",
+     "quote": "The target population initially consisted of 258 SMEs"
+    }
+   ],
+   "software": "SPSS v.26",
+   "method": "other (Pearson correlations + EFA; no structural model)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Six dimensions (RA, COMPLEX, COMP, TRIAL, ADOPTION, INNOVA)",
+     "abbr": null,
+     "items": [
+      {
+       "code": "INNOVA",
+       "wording": "Expected Innovation (dimension score)",
+       "loading": "0,926"
+      },
+      {
+       "code": "COMPLEX",
+       "wording": "Technological Complexity",
+       "loading": "0,912"
+      },
+      {
+       "code": "TRIAL",
+       "wording": "Probability of Trial",
+       "loading": "0,890"
+      },
+      {
+       "code": "COMP",
+       "wording": "Organisational Compatibility",
+       "loading": "0,886"
+      },
+      {
+       "code": "ADOPTION",
+       "wording": "Intention to Adopt",
+       "loading": "0,885"
+      },
+      {
+       "code": "RA",
+       "wording": "Relative Advantage",
+       "loading": "0,839"
+      }
+     ],
+     "alpha": "> 0,85 (all dimensions; no per-dimension values)",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (single-component EFA loadings of dimension scores; eigenvalue 4,755; 79,24 % variance)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 2 (Pearson; all p-values printed ',000')",
+    "labels": [
+     "ADOPTION IAG",
+     "RA",
+     "COMPLEX",
+     "COMP",
+     "TRIAL",
+     "ADOPTION",
+     "INNOVA"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ",829**",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ",895**",
+      ",843**",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ",892**",
+      ",719**",
+      ",732**",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      ",891**",
+      ",587**",
+      ",755**",
+      ",761**",
+      "1",
+      "",
+      ""
+     ],
+     [
+      ",877**",
+      ",616**",
+      ",764**",
+      ",734**",
+      ",805**",
+      "1",
+      ""
+     ],
+     [
+      ",944**",
+      ",731**",
+      ",779**",
+      ",788**",
+      ",835**",
+      ",802**",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed (SPSS comma decimals); p-value rows all ',000' not stored in matrix"
+   },
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "No structural model/regression: only correlations and an EFA on 6 dimension scores (KMO 0,849; Bartlett χ² 709,802, df 15). Table 2 contains 7 variables: 'ADOPTION IAG' (apparently an overall composite) and the six dimensions incl. 'ADOPTION'; ADOPTION IAG correlations (.83-.94) likely part-whole inflated. Text: complexity correlates +0,895 with adoption ('paradoxical'). Communalities match squared loadings (e.g., .839² ≈ .705). Abstract says 'random convenience sampling' vs method 'non-probabilistic convenience sampling'. Items not reported (20 items); alpha only as '> 0,85'. Decimal commas as printed."
+}

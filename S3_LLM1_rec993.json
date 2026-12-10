@@ -1,0 +1,342 @@
+{
+ "rec": "993",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1981507/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "146",
+     "where": "5.1 Participants",
+     "quote": "The final analytical sample comprised 146 teachers"
+    }
+   ],
+   "software": "R (lavaan; Rosseel, 2012)",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "intrinsic motivation to use GenAI",
+     "abbr": "IMU",
+     "items": [
+      {
+       "code": "IMU1, IMU2,",
+       "wording": null,
+       "loading": "0.851–0.853"
+      }
+     ],
+     "alpha": "0.815",
+     "cr": "0.843",
+     "rho_a": null,
+     "ave": "0.726",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    },
+    {
+     "name": "perceived competence in using GenAI",
+     "abbr": "GAC",
+     "items": [
+      {
+       "code": "GAC2, GAC3, GAC4",
+       "wording": null,
+       "loading": "0.696–0.897"
+      }
+     ],
+     "alpha": "0.814",
+     "cr": "0.839",
+     "rho_a": null,
+     "ave": "0.636",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    },
+    {
+     "name": "autonomy in using GenAI",
+     "abbr": "GAA",
+     "items": [
+      {
+       "code": "GAA1-5",
+       "wording": null,
+       "loading": "0.831–0.928"
+      }
+     ],
+     "alpha": "0.935",
+     "cr": "0.949",
+     "rho_a": null,
+     "ave": "0.755",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    },
+    {
+     "name": "relatedness in using GenAI",
+     "abbr": "GAR",
+     "items": [
+      {
+       "code": "GAR1, GAR4, GAR5",
+       "wording": null,
+       "loading": "0.573–0.886"
+      }
+     ],
+     "alpha": "0.769",
+     "cr": "0.807",
+     "rho_a": null,
+     "ave": "0.588",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    },
+    {
+     "name": "intentions to use GenAI",
+     "abbr": "IUG",
+     "items": [
+      {
+       "code": "IUG1, IUG2, IUG3",
+       "wording": null,
+       "loading": "0.920–0.968"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.958",
+     "rho_a": null,
+     "ave": "0.885",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    },
+    {
+     "name": "engagement in professional development",
+     "abbr": "PDE",
+     "items": [
+      {
+       "code": "PDE1, PDE2",
+       "wording": null,
+       "loading": "0.854–0.908"
+      }
+     ],
+     "alpha": "0.753",
+     "cr": "0.877",
+     "rho_a": null,
+     "ave": "0.781",
+     "where": "Table 2 (items listed jointly; loading is printed range, not per item)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 3",
+    "labels": [
+     "GAC",
+     "GAA",
+     "GAR",
+     "IMU",
+     "PDE",
+     "IUG"
+    ],
+    "matrix": [
+     [
+      "1.000",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.751 [0.627,0.860]",
+      "1.000",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.789 [0.645,0.918]",
+      "0.905 [0.905,0.998]",
+      "1.000",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.711 [0.538,0.861]",
+      "0.703 [0.549,0.842]",
+      "0.674 [0.509,0.831]",
+      "1.000",
+      "",
+      ""
+     ],
+     [
+      "0.490 [0.288,0.861]",
+      "0.714 [0.565,0.861]",
+      "0.702 [0.527,0.877]",
+      "0.631 [0.446,0.820]",
+      "1.000",
+      ""
+     ],
+     [
+      "0.488 [0.334,0.633]",
+      "0.578 [0.452,0.692]",
+      "0.615 [0.485,0.739]",
+      "0.62 [0.481,0.749]",
+      "0.635 [0.509,0.763]",
+      "1.000"
+     ]
+    ],
+    "claim": "14 of the 15 construct pairs had HTMT values below 0.90 ... The exception to the 0.90 threshold was GAA–GAR, with an HTMT value of 0.905 and a 95% confidence interval of [0.905, 0.998]."
+   },
+   "correlations": {
+    "where": "Table 1",
+    "labels": [
+     "GAC",
+     "GAA",
+     "GAR",
+     "IMU",
+     "PDE",
+     "IUG"
+    ],
+    "matrix": [
+     [
+      "1.000",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.648***",
+      "1.000",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.618***",
+      "0.762***",
+      "1.000",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.573***",
+      "0613***",
+      "0.527***",
+      "1.000",
+      "",
+      ""
+     ],
+     [
+      "0.376***",
+      "0.598***",
+      "0.529***",
+      "0.496***",
+      "1.000",
+      ""
+     ],
+     [
+      "0.408***",
+      "0.534***",
+      "0.513***",
+      "0.536***",
+      "0.525***",
+      "1.000"
+     ]
+    ],
+    "note": "diagonal 1.000; *** as printed; Mean/SD: GAC 3.91/0.63, GAA 4.13/0.57, GAR 4.08/0.55, IMU 4.13/0.59, PDE 4.20/0.62, IUG 4.36/0.51"
+   },
+   "paths": [
+    {
+     "path": "GAC -> IMU",
+     "beta": "0.308",
+     "se": "0.139",
+     "t": null,
+     "p": "< 0.05",
+     "ci": "[0.019, 0.563]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "GAA -> IMU",
+     "beta": "0.177",
+     "se": "0.296",
+     "t": null,
+     "p": "0.544",
+     "ci": "[−0.401, 0.759]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "GAR -> IMU",
+     "beta": "0.392",
+     "se": "0.331",
+     "t": null,
+     "p": "0.256",
+     "ci": "[−0.273, 1.025]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "IMU -> PDE",
+     "beta": "0.720",
+     "se": "0.117",
+     "t": null,
+     "p": "<0.001",
+     "ci": "[0.523, 0.981]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "IMU -> IUG",
+     "beta": "0.444",
+     "se": "0.125",
+     "t": null,
+     "p": "<0.001",
+     "ci": "[0.155, 0.645]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "PDE -> IUG",
+     "beta": "0.324",
+     "se": "0.122",
+     "t": null,
+     "p": "<0.05",
+     "ci": "[0.040, 0.518]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "Indirect effect (IMU -> PDE -> IUG)",
+     "beta": "0.233",
+     "se": "0.112",
+     "t": null,
+     "p": "<0.05",
+     "ci": "[0.025, 0.591]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "Total effect (IMU -> IUG)",
+     "beta": "0.677",
+     "se": "0.064",
+     "t": null,
+     "p": "<0.001",
+     "ci": "[0.530, 0.781]",
+     "supported": null,
+     "where": "Table 5"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "IMU",
+     "value": "68.5%"
+    },
+    {
+     "construct": "PDE",
+     "value": "51.9%"
+    },
+    {
+     "construct": "IUG",
+     "value": "50.9%"
+    }
+   ]
+  }
+ ],
+ "notes": "Item loadings reported only as ranges per construct (no per-item values); item lists show dropped items (GAC1, GAR2-3, IMU only 2 items with trailing comma). Correlation IMU-GAA printed '0613***' (missing decimal). HTMT GAA-GAR 0.905 with CI [0.905, 0.998] - lower bound equals estimate (implausible for bootstrap). PDE-GAC HTMT CI [0.288,0.861] upper equals other cells' 0.861 (possible copy error). GAR->IMU CI upper 1.025. No CMB test found. R2 >0.68 for IMU while GAA/GAR paths n.s. Software: R (lavaan inferred from Rosseel 2012 citation)."
+}

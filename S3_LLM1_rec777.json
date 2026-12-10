@@ -1,0 +1,623 @@
+{
+ "rec": "777",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-328X/14/11/1035 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "300",
+     "where": "Method / Table 1",
+     "quote": "this study used a sample of 300"
+    }
+   ],
+   "software": "SPSS 22 and AMOS 21",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "procedural remedies (randomized items etc.) and a single-factor check ('there was no concentration on a single factor')",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "Social Influence 1",
+       "wording": "Your supervisor encourages the use of generative AI systems.",
+       "loading": "0.768"
+      },
+      {
+       "code": "Social Influence 2",
+       "wording": "Your supervisor emphasizes the importance of using generative AI systems.",
+       "loading": "0.779"
+      },
+      {
+       "code": "Social Influence 3",
+       "wording": "Your supervisor expects better performance through the use of generative AI systems.",
+       "loading": "0.791"
+      },
+      {
+       "code": "Social Influence 4",
+       "wording": "Your colleagues encourage the use of generative AI systems.",
+       "loading": "0.871"
+      },
+      {
+       "code": "Social Influence 5",
+       "wording": "Your colleagues have a positive view of using generative AI systems.",
+       "loading": "0.780"
+      },
+      {
+       "code": "Social Influence 6",
+       "wording": "Your colleagues are improving work efficiency by using generative AI systems.",
+       "loading": "0.872"
+      },
+      {
+       "code": "Social Influence 7",
+       "wording": "Competitors have already adopted and are using generative AI systems.",
+       "loading": "0.836"
+      },
+      {
+       "code": "Social Influence 8",
+       "wording": "The use of generative AI systems by competitors influences our company’s adoption decision.",
+       "loading": "0.807"
+      },
+      {
+       "code": "Social Influence 9",
+       "wording": "Competitors are achieving better performance by using generative AI systems.",
+       "loading": "0.876"
+      },
+      {
+       "code": "Social Influence 10",
+       "wording": "There is a high demand for the adoption of generative AI technology in our company’s industry.",
+       "loading": "0.822"
+      }
+     ],
+     "alpha": "0.956",
+     "cr": "0.914",
+     "rho_a": null,
+     "ave": "0.515",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "Performance Expectancy 1",
+       "wording": "Generative AI systems help complete tasks more easily.",
+       "loading": "0.841"
+      },
+      {
+       "code": "Performance Expectancy 2",
+       "wording": "Generative AI systems contribute to improving work performance and efficiency.",
+       "loading": "0.882"
+      },
+      {
+       "code": "Performance Expectancy 3",
+       "wording": "Generative AI systems help automate repetitive tasks.",
+       "loading": "0.777"
+      },
+      {
+       "code": "Performance Expectancy 4",
+       "wording": "Generative AI systems help solve complex problems.",
+       "loading": "0.712"
+      },
+      {
+       "code": "Performance Expectancy 5",
+       "wording": "Generative AI systems help generate new ideas.",
+       "loading": null
+      },
+      {
+       "code": "Performance Expectancy 6",
+       "wording": "Generative AI systems are effective in reducing costs.",
+       "loading": "0.802"
+      },
+      {
+       "code": "Performance Expectancy 7",
+       "wording": "Adopting generative AI systems can secure a competitive advantage for the company.",
+       "loading": "0.769"
+      }
+     ],
+     "alpha": "0.904",
+     "cr": "0.902",
+     "rho_a": null,
+     "ave": "0.606",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "Facilitating Conditions 1",
+       "wording": "Our company provides sufficient technical infrastructure and necessary technical support for generative AI systems.",
+       "loading": "0.905"
+      },
+      {
+       "code": "Facilitating Conditions 2",
+       "wording": "Top management actively supports the adoption and use of generative AI systems.",
+       "loading": "0.859"
+      },
+      {
+       "code": "Facilitating Conditions 3",
+       "wording": "Our company has sufficient financial resources for the adoption of generative AI systems.",
+       "loading": "0.901"
+      },
+      {
+       "code": "Facilitating Conditions 4",
+       "wording": "There is sufficient support from AI experts within the organization for the use of generative AI systems.",
+       "loading": "0.903"
+      },
+      {
+       "code": "Facilitating Conditions 5",
+       "wording": "Our company has sufficient dedicated teams and personnel to drive generative AI systems.",
+       "loading": "0.901"
+      },
+      {
+       "code": "Facilitating Conditions 6",
+       "wording": "Using generative AI systems makes work enjoyable and interesting.",
+       "loading": "0.735"
+      },
+      {
+       "code": "Facilitating Conditions 7",
+       "wording": "Our company provides sufficient training for the use of generative AI systems.",
+       "loading": "0.866"
+      }
+     ],
+     "alpha": "0.955",
+     "cr": "0.900",
+     "rho_a": null,
+     "ave": "0.563",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "Effort Expectancy 1",
+       "wording": "Generative AI systems are easy to use.",
+       "loading": "0.644"
+      },
+      {
+       "code": "Effort Expectancy 2",
+       "wording": "Generative AI systems are easy to learn.",
+       "loading": null
+      },
+      {
+       "code": "Effort Expectancy 3",
+       "wording": "Understanding the features of generative AI systems does not take much time.",
+       "loading": null
+      },
+      {
+       "code": "Effort Expectancy 4",
+       "wording": "Generative AI systems respond quickly to user input.",
+       "loading": "0.830"
+      },
+      {
+       "code": "Effort Expectancy 5",
+       "wording": "Generative AI systems handle various user needs well.",
+       "loading": "0.848"
+      },
+      {
+       "code": "Effort Expectancy 6",
+       "wording": "Generative AI systems interact smoothly with existing systems and software.",
+       "loading": "0.783"
+      },
+      {
+       "code": "Effort Expectancy 7",
+       "wording": "Generative AI systems integrate well with our company’s existing workflows.",
+       "loading": null
+      }
+     ],
+     "alpha": "0.891",
+     "cr": "0.826",
+     "rho_a": null,
+     "ave": "0.546",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "Behavioral Intention 1",
+       "wording": "I am willing to use generative AI systems.",
+       "loading": "0.796"
+      },
+      {
+       "code": "Behavioral Intention 2",
+       "wording": "I intend to use generative AI systems to improve my work.",
+       "loading": "0.864"
+      }
+     ],
+     "alpha": "0.811",
+     "cr": "0.737",
+     "rho_a": null,
+     "ave": "0.585",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    },
+    {
+     "name": "Usage Behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "Usage Behavior 1",
+       "wording": "I personally use generative AI like ChatGPT.",
+       "loading": "0.796"
+      },
+      {
+       "code": "Usage Behavior 2",
+       "wording": "I use generative AI systems to try new ways of working.",
+       "loading": "0.947"
+      }
+     ],
+     "alpha": "0.858",
+     "cr": "0.726",
+     "rho_a": null,
+     "ave": "0.572",
+     "where": "Table 6 (CFA std β as loading; AVE, CCR), EFA tables (alpha), Appendix wording (item order assumed = item number); null loading = item dropped in CFA"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 7 (correlations; DOM table 8)",
+    "labels": [
+     "Performance Expectancy",
+     "Effort Expectancy",
+     "Social Influence",
+     "Facilitating Conditions",
+     "Behavioral Intention",
+     "Usage Behavior"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.614 **",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.392 **",
+      "0.419 **",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.193 **",
+      "0.318 **",
+      "0.725 **",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "0.466 **",
+      "0.500 **",
+      "0.653 **",
+      "0.462 **",
+      "1",
+      ""
+     ],
+     [
+      "0.295 **",
+      "0.375 **",
+      "0.659 **",
+      "0.608 **",
+      "0.704 **",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal 1"
+   },
+   "paths": [
+    {
+     "path": "H1: Performance Expectancy -> Behavioral Intention",
+     "beta": "0.072",
+     "se": "0.094",
+     "t": "1.044",
+     "p": "0.297",
+     "ci": null,
+     "supported": "Rejection",
+     "where": "Table 8 (B unstd 0.098; t = C.R.)"
+    },
+    {
+     "path": "H2: Effort Expectancy -> Behavioral Intention",
+     "beta": "0.174",
+     "se": "0.085",
+     "t": "2.494",
+     "p": "0.013 *",
+     "ci": null,
+     "supported": "Adoption",
+     "where": "Table 8 (B unstd 0.211; t = C.R.)"
+    },
+    {
+     "path": "H3: Social Influence -> Behavioral Intention",
+     "beta": "0.662",
+     "se": "0.102",
+     "t": "7.771",
+     "p": "***",
+     "ci": null,
+     "supported": "Adoption",
+     "where": "Table 8 (B unstd 0.793; t = C.R.)"
+    },
+    {
+     "path": "H4: Facilitating Conditions -> Behavioral Intention",
+     "beta": "0.037",
+     "se": "0.077",
+     "t": "0.516",
+     "p": "0.606",
+     "ci": null,
+     "supported": "Rejection",
+     "where": "Table 8 (B unstd 0.040; t = C.R.)"
+    },
+    {
+     "path": "H5: Behavioral Intention -> Usage Behavior",
+     "beta": "0.863",
+     "se": "0.062",
+     "t": "16.705",
+     "p": "***",
+     "ci": null,
+     "supported": "Adoption",
+     "where": "Table 8 (B unstd 1.035; t = C.R.)"
+    },
+    {
+     "path": "indirect: Performance Expectancy -> BI -> UB",
+     "beta": "0.062",
+     "se": null,
+     "t": null,
+     "p": "0.339",
+     "ci": "[−0.089, 0.171]",
+     "supported": null,
+     "where": "Table 9 mediation"
+    },
+    {
+     "path": "indirect: Effort Expectancy -> BI -> UB",
+     "beta": "0.150",
+     "se": null,
+     "t": null,
+     "p": "0.063",
+     "ci": "[−0.011, 0.277]",
+     "supported": null,
+     "where": "Table 9 mediation"
+    },
+    {
+     "path": "indirect: Social Influence -> BI -> UB",
+     "beta": "0.571",
+     "se": null,
+     "t": null,
+     "p": "0.004 **",
+     "ci": "[0.355, 0.806]",
+     "supported": null,
+     "where": "Table 9 mediation"
+    },
+    {
+     "path": "indirect: Facilitating Conditions -> BI -> UB",
+     "beta": "0.032",
+     "se": null,
+     "t": null,
+     "p": "0.717",
+     "ci": "[−0.145, 0.218]",
+     "supported": null,
+     "where": "Table 9 mediation"
+    },
+    {
+     "path": "[Age 30s and under (n = 150)] PE -> BI",
+     "beta": "0.012",
+     "se": "0.106",
+     "t": "0.120",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.013; C.R. with stars)"
+    },
+    {
+     "path": "[Age 30s and under (n = 150)] EE -> BI",
+     "beta": "0.309",
+     "se": "0.111",
+     "t": "2.886 **",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.319; C.R. with stars)"
+    },
+    {
+     "path": "[Age 30s and under (n = 150)] SI -> BI",
+     "beta": "0.577",
+     "se": "0.109",
+     "t": "4.508 **",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.491; C.R. with stars)"
+    },
+    {
+     "path": "[Age 30s and under (n = 150)] FC -> BI",
+     "beta": "0.095",
+     "se": "0.102",
+     "t": "0.841",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.085; C.R. with stars)"
+    },
+    {
+     "path": "[Age 30s and under (n = 150)] BI -> UB",
+     "beta": "0.869",
+     "se": "0.122",
+     "t": "9.660 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 1.176; C.R. with stars)"
+    },
+    {
+     "path": "[Age 40+ (n = 150)] PE -> BI",
+     "beta": "0.142",
+     "se": "0.151",
+     "t": "1.523",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.230; C.R. with stars)"
+    },
+    {
+     "path": "[Age 40+ (n = 150)] EE -> BI",
+     "beta": "0.065",
+     "se": "0.123",
+     "t": "0.713",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.088; C.R. with stars)"
+    },
+    {
+     "path": "[Age 40+ (n = 150)] SI -> BI",
+     "beta": "0.738",
+     "se": "0.185",
+     "t": "6.362 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 1.177; C.R. with stars)"
+    },
+    {
+     "path": "[Age 40+ (n = 150)] FC -> BI",
+     "beta": "−0.049",
+     "se": "0.114",
+     "t": "−0.551",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B −0.063; C.R. with stars)"
+    },
+    {
+     "path": "[Age 40+ (n = 150)] BI -> UB",
+     "beta": "0.839",
+     "se": "0.069",
+     "t": "13.171 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.914; C.R. with stars)"
+    },
+    {
+     "path": "[Experience less than 5 years (n = 120)] PE -> BI",
+     "beta": "0.009",
+     "se": "0.157",
+     "t": "0.063",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.010; C.R. with stars)"
+    },
+    {
+     "path": "[Experience less than 5 years (n = 120)] EE -> BI",
+     "beta": "0.393",
+     "se": "0.160",
+     "t": "2.715 **",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.434; C.R. with stars)"
+    },
+    {
+     "path": "[Experience less than 5 years (n = 120)] SI -> BI",
+     "beta": "0.297",
+     "se": "0.111",
+     "t": "2.452 *",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.271; C.R. with stars)"
+    },
+    {
+     "path": "[Experience less than 5 years (n = 120)] FC -> BI",
+     "beta": "0.339",
+     "se": "0.113",
+     "t": "3.001 **",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.339; C.R. with stars)"
+    },
+    {
+     "path": "[Experience less than 5 years (n = 120)] BI -> UB",
+     "beta": "0.883",
+     "se": "0.115",
+     "t": "9.607 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 1.103; C.R. with stars)"
+    },
+    {
+     "path": "[Experience 5+ years (n = 180)] PE -> BI",
+     "beta": "0.085",
+     "se": "0.116",
+     "t": "1.130",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.131; C.R. with stars)"
+    },
+    {
+     "path": "[Experience 5+ years (n = 180)] EE -> BI",
+     "beta": "0.071",
+     "se": "0.097",
+     "t": "0.928",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.090; C.R. with stars)"
+    },
+    {
+     "path": "[Experience 5+ years (n = 180)] SI -> BI",
+     "beta": "0.928",
+     "se": "0.167",
+     "t": "7.834 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 1.307; C.R. with stars)"
+    },
+    {
+     "path": "[Experience 5+ years (n = 180)] FC -> BI",
+     "beta": "−0.192",
+     "se": "0.103",
+     "t": "−2.129 *",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B −0.219; C.R. with stars)"
+    },
+    {
+     "path": "[Experience 5+ years (n = 180)] BI -> UB",
+     "beta": "0.849",
+     "se": "0.073",
+     "t": "13.724 ***",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "multigroup table (B 0.999; C.R. with stars)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "AVE/CCR in CFA table look inconsistent with the printed standardized loadings (e.g., SI loadings .768-.876 but AVE .515; FC loadings .735-.905 but AVE .563; UB .947/.796 but AVE .572, CCR .726; BI .864/.796 but AVE .585, CCR .737) - flag for recomputation. EFA Table for BI/UB prints 'df = 465' (copied from 31-item EFA; 4 items -> df 6). FC item 6 ('makes work enjoyable and interesting') is a hedonic item placed under FC. Moderation chi-square difference tables: NFI Delta-1 0.002/0.003. H2 'β = 0.174 (p < 0.05)' text consistent. Mediation: EE indirect CI [−0.011, 0.277] p 0.063. No R2 reported. Alphas from EFA tables (SI .956, FC .955, PE .904, EE .891, BI .811, UB .858). Appendix wording mapped to item numbers by order (assumed). CFA fit χ2(416) = 1021.80, CFI .929, TLI .921, RMSEA .070; structural χ2(420) = 1066.84, CFI .924, RMSEA .072."
+}

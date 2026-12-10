@@ -1,0 +1,590 @@
+{
+ "rec": "159",
+ "status": "ok",
+ "source": "https://ajet.org.au/index.php/AJET/article/view/11301/2307 (OJS pdf.js viewer; text layer read via viewer API)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "287",
+     "where": "Results p.163",
+     "quote": "This data screening process left 287 cases for further analysis"
+    },
+    {
+     "value": "287",
+     "where": "Table 2 caption",
+     "quote": "Convergent validity (n = 287)"
+    }
+   ],
+   "software": "Mplus (version 7)",
+   "method": "CB-SEM (MLR)",
+   "cmb_assessed": true,
+   "cmb_how": "common latent factor; comparison of standardised regression weights with and without CLF (Podsakoff et al., 2003)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Behavioural intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "Given that I had access to ChatGPT, I predict that I would use it for teaching.",
+       "loading": ".952"
+      },
+      {
+       "code": "BI2",
+       "wording": "I plan to use ChatGPT for teaching in the future.",
+       "loading": ".950"
+      },
+      {
+       "code": "BI3",
+       "wording": "I will use ChatGPT for teaching on a regular basis in the future.",
+       "loading": ".881"
+      },
+      {
+       "code": "BI4",
+       "wording": "I will use ChatGPT for teaching frequently in the future.",
+       "loading": ".875"
+      }
+     ],
+     "alpha": ".952",
+     "cr": ".954",
+     "rho_a": null,
+     "ave": ".838",
+     "where": "Table 2 p.164"
+    },
+    {
+     "name": "Attitude",
+     "abbr": "ATT",
+     "items": [
+      {
+       "code": "ATT1",
+       "wording": "ChatGPT makes teaching more interesting.",
+       "loading": ".828"
+      },
+      {
+       "code": "ATT2",
+       "wording": "Teaching with ChatGPT is fun.",
+       "loading": ".806"
+      },
+      {
+       "code": "ATT3",
+       "wording": "Using ChatGPT for teaching is a good idea.",
+       "loading": ".883"
+      },
+      {
+       "code": "ATT4",
+       "wording": "I dislike the idea of using ChatGPT for teaching.",
+       "loading": ".871"
+      }
+     ],
+     "alpha": ".913",
+     "cr": ".910",
+     "rho_a": null,
+     "ave": ".718",
+     "where": "Table 2 p.164 (removed from model)"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "ChatGPT can help me improve the quality of teaching.",
+       "loading": ".889"
+      },
+      {
+       "code": "PU2",
+       "wording": "Using ChatGPT would increase my productivity in teaching.",
+       "loading": ".841"
+      },
+      {
+       "code": "PU3",
+       "wording": "Using ChatGPT would improve my performance in teaching.",
+       "loading": ".912"
+      },
+      {
+       "code": "PU4",
+       "wording": "Using ChatGPT would enhance my effectiveness in teaching.",
+       "loading": ".910"
+      }
+     ],
+     "alpha": ".937",
+     "cr": ".937",
+     "rho_a": null,
+     "ave": ".789",
+     "where": "Table 2 p.164"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "PEU1",
+       "wording": "ChatGPT is easy to operate for me.",
+       "loading": ".723"
+      },
+      {
+       "code": "PEU2",
+       "wording": "I can easily master the skills of using ChatGPT for teaching.",
+       "loading": ".815"
+      },
+      {
+       "code": "PEU3",
+       "wording": "My interaction with ChatGPT is clear and understandable.",
+       "loading": ".819"
+      },
+      {
+       "code": "PEU4",
+       "wording": "I find it easy to get ChatGPT to do what I want it to do.",
+       "loading": ".754"
+      }
+     ],
+     "alpha": ".860",
+     "cr": ".860",
+     "rho_a": null,
+     "ave": ".607",
+     "where": "Table 2 p.164"
+    },
+    {
+     "name": "Risk aversion",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA1",
+       "wording": "I prefer situations that have foreseeable outcomes.",
+       "loading": ".721"
+      },
+      {
+       "code": "RA2",
+       "wording": "Before I make a decision, I like to be absolutely sure how things will turn out.",
+       "loading": ".636"
+      },
+      {
+       "code": "RA3",
+       "wording": "I avoid situations that have uncertain outcomes.",
+       "loading": ".879"
+      }
+     ],
+     "alpha": ".788",
+     "cr": ".793",
+     "rho_a": null,
+     "ave": ".566",
+     "where": "Table 2 p.164-165"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4 p.165 (refined, ATT removed)",
+    "labels": [
+     "BI",
+     "PU",
+     "PEU",
+     "RA"
+    ],
+    "matrix": [
+     [
+      ".915",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".879***",
+      ".888",
+      "",
+      ""
+     ],
+     [
+      ".473***",
+      ".492***",
+      ".779",
+      ""
+     ],
+     [
+      "-.210**",
+      "-.059",
+      ".035",
+      ".752"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "After modification, the square roots of AVEs for all constructs exceeded their inter-construct correlations, supporting the discriminant validity of the refined measurement model (see Table 4)."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PU -> BI",
+     "beta": ".832***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H2: PEU -> BI",
+     "beta": ".068",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H3: PEU -> PU",
+     "beta": ".479***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H4: AA -> PU",
+     "beta": ".188***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H5: AA -> BI",
+     "beta": ".026",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H6: RA -> PU",
+     "beta": "-.063",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H7: RA -> BI",
+     "beta": "-.163***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "H8: AA -> PU -> BI",
+     "beta": ".156***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 p.166"
+    },
+    {
+     "path": "Direct effect (AA -> BI)",
+     "beta": ".026",
+     "se": ".029",
+     "t": null,
+     "p": null,
+     "ci": "[- .028, .081]",
+     "supported": null,
+     "where": "Table 6 p.167"
+    },
+    {
+     "path": "Indirect effect (AA -> PU -> BI)",
+     "beta": ".156***",
+     "se": ".040",
+     "t": null,
+     "p": null,
+     "ci": "[.082, .240]",
+     "supported": null,
+     "where": "Table 6 p.167"
+    },
+    {
+     "path": "Total effect (AA -> BI)",
+     "beta": ".182***",
+     "se": ".046",
+     "t": null,
+     "p": null,
+     "ci": "[.094, .273]",
+     "supported": null,
+     "where": "Table 6 p.167"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "79.8%"
+    }
+   ]
+  },
+  {
+   "label": "S2 (post hoc, teachers with AI-teaching experience)",
+   "n_statements": [
+    {
+     "value": "225",
+     "where": "Appendix B Table B1",
+     "quote": "Convergent validity (n = 225)"
+    }
+   ],
+   "software": "Mplus 7",
+   "method": "CB-SEM (MLR)",
+   "cmb_assessed": true,
+   "cmb_how": "common latent factor; comparison of standardised regression weights with and without CLF (Podsakoff et al., 2003)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Behavioural intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "Given that I had access to ChatGPT, I predict that I would use it for teaching.",
+       "loading": ".938"
+      },
+      {
+       "code": "BI2",
+       "wording": "I plan to use ChatGPT for teaching in the future.",
+       "loading": ".942"
+      },
+      {
+       "code": "BI3",
+       "wording": "I will use ChatGPT for teaching on a regular basis in the future.",
+       "loading": ".872"
+      },
+      {
+       "code": "BI4",
+       "wording": "I will use ChatGPT for teaching frequently in the future.",
+       "loading": ".866"
+      }
+     ],
+     "alpha": ".945",
+     "cr": ".948",
+     "rho_a": null,
+     "ave": ".819",
+     "where": "Table B1 p.178"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "ChatGPT can help me improve the quality of teaching.",
+       "loading": ".875"
+      },
+      {
+       "code": "PU2",
+       "wording": "Using ChatGPT would increase my productivity in teaching.",
+       "loading": ".860"
+      },
+      {
+       "code": "PU3",
+       "wording": "Using ChatGPT would improve my performance in teaching.",
+       "loading": ".898"
+      },
+      {
+       "code": "PU4",
+       "wording": "Using ChatGPT would enhance my effectiveness in teaching.",
+       "loading": ".916"
+      }
+     ],
+     "alpha": ".936",
+     "cr": ".937",
+     "rho_a": null,
+     "ave": ".788",
+     "where": "Table B1 p.178"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "PEU1",
+       "wording": "ChatGPT is easy to operate for me.",
+       "loading": ".695"
+      },
+      {
+       "code": "PEU2",
+       "wording": "I can easily master the skills of using ChatGPT for teaching.",
+       "loading": ".813"
+      },
+      {
+       "code": "PEU3",
+       "wording": "My interaction with ChatGPT is clear and understandable.",
+       "loading": ".830"
+      },
+      {
+       "code": "PEU4",
+       "wording": "I find it easy to get ChatGPT to do what I want it to do.",
+       "loading": ".729"
+      }
+     ],
+     "alpha": ".851",
+     "cr": ".852",
+     "rho_a": null,
+     "ave": ".591",
+     "where": "Table B1 p.178"
+    },
+    {
+     "name": "Risk aversion",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA1",
+       "wording": "I prefer situations that have foreseeable outcomes.",
+       "loading": ".761"
+      },
+      {
+       "code": "RA2",
+       "wording": "Before I make a decision, I like to be absolutely sure how things will turn out.",
+       "loading": ".672"
+      },
+      {
+       "code": "RA3",
+       "wording": "I avoid situations that have uncertain outcomes.",
+       "loading": ".836"
+      }
+     ],
+     "alpha": ".797",
+     "cr": ".802",
+     "rho_a": null,
+     "ave": ".577",
+     "where": "Table B1 p.178"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table B2 p.179",
+    "labels": [
+     "BI",
+     "PU",
+     "PEU",
+     "RA"
+    ],
+    "matrix": [
+     [
+      ".905",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".867***",
+      ".888",
+      "",
+      ""
+     ],
+     [
+      ".536***",
+      ".517***",
+      ".769",
+      ""
+     ],
+     [
+      "-.175*",
+      "-.024",
+      ".078",
+      ".760"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "all constructs’ square root of AVE exceeded their correlations with other constructs, hence discriminant validity was supported (Fornell & Larcker, 1981) (see Table B2)."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PU -> BI",
+     "beta": ".787***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H2: PEU -> BI",
+     "beta": ".138*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H3: PEU -> PU",
+     "beta": ".504***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H4: AA -> PU",
+     "beta": ".141**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H5: AA -> BI",
+     "beta": ".045",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H6: RA -> PU",
+     "beta": "-.054",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table B3 p.179"
+    },
+    {
+     "path": "H7: RA -> BI",
+     "beta": "-.167**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table B3 p.179"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "78.7%"
+    }
+   ]
+  }
+ ],
+ "notes": "S1 has two FL tables: Table 3 (with ATT, failed criterion) stored here: {'where': 'Table 3 p.165 (before ATT removal)', 'labels': ['BI', 'ATT', 'PU', 'PEU', 'RA'], 'matrix': [['.915', '', '', '', ''], ['.929***', '.847', '', '', ''], ['.881***', '.931***', '.888', '', ''], ['.474***', '.538***', '.493***', '.779', ''], ['-.210**', '-.134', '-.060', '.035', '.752']], 'diag_is': 'sqrtAVE', 'claim': 'five concerning values (bold and underlined) were identified: the square root of AVEs for BI, ATT and PU were lower than the inter-construct correlations between BI and ATT and between ATT and PU.'}. Main fornell_larcker = refined Table 4. AA (artificial autonomy) is a single categorical item (6 levels). Paths only standardised estimates with stars; no SE/t/p except mediation table. PDF text layer splits digits in appendix B (e.g. '.93 ¦ 8'); fragments joined. ATT4 reverse-coded per text. S1 fit: measurement χ2(84)=187.563, CFI .962, TLI .953, RMSEA .066, SRMR .036; structural χ2(97)=202.597, CFI .963, RMSEA .062. Mediation CI lower printed '- .028'."
+}

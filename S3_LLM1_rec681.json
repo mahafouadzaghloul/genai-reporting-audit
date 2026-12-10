@@ -1,0 +1,393 @@
+{
+ "rec": "681",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1186/s41239-025-00568-4 (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "193",
+     "where": "Participants",
+     "quote": "This resulted in a final sample size of n = 193"
+    },
+    {
+     "value": "173",
+     "where": "abstract / limitations",
+     "quote": "quantitative survey data (n = 173)"
+    },
+    {
+     "value": "F(9, 143)",
+     "where": "final model df",
+     "quote": "F(9, 143) = 46.52, p < .001, R2 = 0.75"
+    }
+   ],
+   "software": null,
+   "method": "regression (hierarchical multiple regression with interactions)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "Management at my university have indicated that they want educators to use deepfakes in their teaching practices in the near future.",
+       "loading": null
+      },
+      {
+       "code": "PE2",
+       "wording": "I believe deepfakes could be used effectively to create engaging educational content.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "Learning to use deepfake technology in an education context would be easy for me.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "Colleagues whose opinions I value would support the use of deepfakes in education.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "I have the resources necessary to use deepfakes in education.",
+       "loading": null
+      },
+      {
+       "code": "FC2",
+       "wording": "I have the knowledge necessary to use deepfakes in education.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Hedonic Motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": "I would enjoy creating or using deepfake content for educational purposes.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Price Value",
+     "abbr": "PV",
+     "items": [
+      {
+       "code": "PV1",
+       "wording": "I believe that incorporating deepfakes into my teaching will take more time than it’s worth.* (reverse coded)",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Habit",
+     "abbr": "HT",
+     "items": [
+      {
+       "code": "HT1",
+       "wording": "I typically make use of new/innovative technology in my teaching.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    },
+    {
+     "name": "Behavioural Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I would use deepfakes as part of my teaching practice if the option became available to me.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item wording; 0-100 scales)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 1 (df = 158–171)",
+    "labels": [
+     "Intentions",
+     "Performance Expectation",
+     "Effort Expectation",
+     "Social Influence",
+     "Hedonic Motivations",
+     "Price Value",
+     "Habit",
+     "Age",
+     "Gender (female†; male)"
+    ],
+    "matrix": [
+     [
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.59***",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.42***",
+      "0.44***",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.56***",
+      "0.66***",
+      "0.30***",
+      "—",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.83***",
+      "0.55***",
+      "0.53***",
+      "0.50***",
+      "–",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.40***",
+      "0.26***",
+      "0.09",
+      "0.30***",
+      "0.33***",
+      "–",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.28***",
+      "0.17*",
+      "0.44***",
+      "0.14",
+      "0.33***",
+      "–0.01",
+      "–",
+      "",
+      ""
+     ],
+     [
+      "–0.14",
+      "–0.17*",
+      "–0.10",
+      "–0.09",
+      "–0.07",
+      "–0.13",
+      "–0.05",
+      "—",
+      ""
+     ],
+     [
+      "0.03",
+      "0.12",
+      "0.11",
+      "0.04",
+      "0.08",
+      "–0.01",
+      "–0.12",
+      "–0.19*",
+      "–"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal dashes"
+   },
+   "paths": [
+    {
+     "path": "Performance Expectancy -> Behavioural intention",
+     "beta": "0.10",
+     "se": "0.09",
+     "t": "1.74",
+     "p": "0.085",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.15; sr2 0.01)"
+    },
+    {
+     "path": "Effort Expectancy -> Behavioural intention",
+     "beta": "–0.06",
+     "se": "0.06",
+     "t": "–1.22",
+     "p": "0.225",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B –0.07; sr2 < 0.01)"
+    },
+    {
+     "path": "Social Influence -> Behavioural intention",
+     "beta": "0.11",
+     "se": "0.07",
+     "t": "1.92",
+     "p": "0.057",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.14; sr2 0.01)"
+    },
+    {
+     "path": "Hedonic Motivation -> Behavioural intention",
+     "beta": "0.70",
+     "se": "0.06",
+     "t": "11.70",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.69; sr2 0.24)"
+    },
+    {
+     "path": "Price Value -> Behavioural intention",
+     "beta": "–0.05",
+     "se": "0.06",
+     "t": "–0.93",
+     "p": "0.352",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.06; sr2 < 0.01)"
+    },
+    {
+     "path": "Habit -> Behavioural intention",
+     "beta": "0.04",
+     "se": "0.07",
+     "t": "0.82",
+     "p": "0.416",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.06; sr2 < 0.01)"
+    },
+    {
+     "path": "Gender (female†; male) -> Behavioural intention",
+     "beta": "–0.08",
+     "se": "7.26",
+     "t": "1.46",
+     "p": "0.146",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 10.60; sr2 0.01)"
+    },
+    {
+     "path": "Age -> Behavioural intention",
+     "beta": "–0.07",
+     "se": "0.14",
+     "t": "–1.54",
+     "p": "0.126",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B –0.22; sr2 < 0.01)"
+    },
+    {
+     "path": "Gender × Price Value -> Behavioural intention",
+     "beta": "–0.19",
+     "se": "0.10",
+     "t": "–2.08",
+     "p": "0.040",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 final model (B 0.21; sr2 0.01)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Behavioural intention (final model)",
+     "value": "0.75"
+    },
+    {
+     "construct": "adjusted",
+     "value": "0.73"
+    }
+   ]
+  }
+ ],
+ "notes": "Single-item measures mostly (PE 2 items, FC 2 items); no reliability. Sample size inconsistencies: n = 193 (participants), n = 173 (abstract/limitations), F(14, 138)/F(9, 143) imply n = 153 (with 9 predictors), Table 1 df = 158–171. Table 2 sign inconsistencies: Price Value B 0.06 but t –0.93 and β –0.05; Gender B 10.60 but β –0.08; Gender × Price Value B 0.21 but t –2.08 and β –0.19. One PE item ('Management ... want educators to use deepfakes') reads as social influence. Software not found in text."
+}

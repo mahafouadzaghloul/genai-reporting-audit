@@ -1,0 +1,651 @@
+{
+ "rec": "241",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1763406/full (html; DOM table text + text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "240",
+     "where": "method / Table 1",
+     "quote": "a random sampling was employed to select 240 agents"
+    }
+   ],
+   "software": "SmartPLS 4.1.1.5",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "AI attitude",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "I believe that using AI tools such as ChatGPT will improve the quality of my extension work",
+       "loading": "0.775"
+      },
+      {
+       "code": null,
+       "wording": "I believe that AI will make my work with farmers more efficient and effective",
+       "loading": "0.671 (dropped)"
+      },
+      {
+       "code": null,
+       "wording": "I think I will use AI tools in my extension activities in the future",
+       "loading": "0.809"
+      },
+      {
+       "code": null,
+       "wording": "I believe that the increasing use of AI in agricultural advisory services may negatively affect human extension agents (reverse-coded item)",
+       "loading": "0.865"
+      }
+     ],
+     "alpha": "0.752",
+     "cr": "0.857",
+     "rho_a": "0.785",
+     "ave": "0.668",
+     "where": "Table 2 (DOM table 1)"
+    },
+    {
+     "name": "AI Behavioral Intention",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "I intend to regularly use AI-based tools in my work as an extension worker",
+       "loading": "0.922"
+      },
+      {
+       "code": null,
+       "wording": "I plan to increase my knowledge and skills related to AI applications for agricultural extension.",
+       "loading": "0.891"
+      },
+      {
+       "code": null,
+       "wording": "I will recommend the use of AI technologies to farmers and colleagues in the near future",
+       "loading": "0.669 (dropped)"
+      },
+      {
+       "code": null,
+       "wording": "Whenever I have access to AI tools, I will use them to improve the quality of my extension services",
+       "loading": "0.875"
+      }
+     ],
+     "alpha": "0.879",
+     "cr": "0.925",
+     "rho_a": "0.913",
+     "ave": "0,803",
+     "where": "Table 2 (DOM table 1)"
+    },
+    {
+     "name": "AI Perceived Ease of Use",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "Learning to use AI tools such as ChatGPT for extension work is easy for me",
+       "loading": "0.856"
+      },
+      {
+       "code": null,
+       "wording": "I find it simple to interact with AI tools when searching for agricultural information or preparing advisory messages",
+       "loading": "0.884"
+      },
+      {
+       "code": null,
+       "wording": "It would be easy for me to become skilled at using AI tools in my daily extension activities",
+       "loading": "0.697"
+      }
+     ],
+     "alpha": "0.743",
+     "cr": "0.856",
+     "rho_a": "0.763",
+     "ave": "0.666",
+     "where": "Table 2 (DOM table 1)"
+    },
+    {
+     "name": "AI Perceived Usefulness",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "Using AI tools such as ChatGPT helps me provide faster and more accurate advisory services to farmers",
+       "loading": "0.77"
+      },
+      {
+       "code": null,
+       "wording": "AI tools improve the quality and relevance of the agricultural information I deliver",
+       "loading": "0.778"
+      },
+      {
+       "code": null,
+       "wording": "Using AI reduces the time and effort needed to prepare extension messages and training materials",
+       "loading": "0.701"
+      },
+      {
+       "code": null,
+       "wording": "AI tools enhance my ability to find solutions to farmers' problems",
+       "loading": "0.748"
+      },
+      {
+       "code": null,
+       "wording": "Using AI makes me more effective in performing my duties as an extension worker",
+       "loading": "0.734"
+      }
+     ],
+     "alpha": "0.801",
+     "cr": "0.863",
+     "rho_a": "0.803",
+     "ave": "0.558",
+     "where": "Table 2 (DOM table 1)"
+    },
+    {
+     "name": "Pressure",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "I often do not have enough time to prepare for my farmer training sessions or field visits",
+       "loading": "0.863"
+      },
+      {
+       "code": null,
+       "wording": "I do not have sufficient time to complete my extension tasks with the level of quality I would like",
+       "loading": "0.866"
+      },
+      {
+       "code": null,
+       "wording": "I find it difficult to meet the deadlines for submitting my extension reports or activity plans",
+       "loading": "0.895"
+      },
+      {
+       "code": null,
+       "wording": "I am often in a hurry to meet multiple work deadlines related to my extension duties",
+       "loading": "0.882"
+      }
+     ],
+     "alpha": "0.902",
+     "cr": "0.93",
+     "rho_a": "0.967",
+     "ave": "0.768",
+     "where": "Table 2 (DOM table 1)"
+    },
+    {
+     "name": "Workload",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "My workload as an extension worker is too heavy",
+       "loading": "0.933"
+      },
+      {
+       "code": null,
+       "wording": "I feel overloaded with the number of tasks I must accomplish in my extension work",
+       "loading": "0.934"
+      },
+      {
+       "code": null,
+       "wording": "I often feel overburdened by the number of responsibilities in my extension work",
+       "loading": "0.913"
+      },
+      {
+       "code": null,
+       "wording": "The management assigns too many activities and targets for me to achieve within a short time",
+       "loading": "0.769"
+      }
+     ],
+     "alpha": "0.914",
+     "cr": "0.938",
+     "rho_a": "0.944",
+     "ave": "0.792",
+     "where": "Table 2 (DOM table 1)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 3 (DOM table 2)",
+    "labels": [
+     "AI attitude",
+     "AI behavioral intention",
+     "AI perceived ease of use",
+     "AI perceived usefulness",
+     "Performance",
+     "Pressure",
+     "AI use",
+     "Workload"
+    ],
+    "matrix": [
+     [
+      "0.817",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.429",
+      "0.896",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.478",
+      "−0.562",
+      "0.816",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.705",
+      "−0.597",
+      "0.731",
+      "0.747",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.271",
+      "−0.305",
+      "0.514",
+      "0.475",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.541",
+      "−0.757",
+      "0.65",
+      "0.667",
+      "0.378",
+      "0.877",
+      "",
+      ""
+     ],
+     [
+      "0.234",
+      "−0.028",
+      "0.367",
+      "0.303",
+      "0.411",
+      "0.169",
+      "1",
+      ""
+     ],
+     [
+      "0.607",
+      "−0.659",
+      "0.624",
+      "0.69",
+      "0.424",
+      "0.737",
+      "0.165",
+      "0.89"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "This condition was acceptable for all constructs (Table 3)."
+   },
+   "htmt": {
+    "where": "Table 4 (DOM table 3)",
+    "labels": [
+     "AI attitude",
+     "AI behavioral intention",
+     "AI perceived ease of use",
+     "AI perceived usefulness",
+     "Performance",
+     "Pressure",
+     "AI use",
+     "Workload"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.514",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.609",
+      "0.691",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.845",
+      "0.699",
+      "0.841",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.302",
+      "0.318",
+      "0.594",
+      "0.533",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.645",
+      "0.854",
+      "0.788",
+      "0.776",
+      "0.396",
+      "",
+      ""
+     ],
+     [
+      "0.258",
+      "0.037",
+      "0.42",
+      "0.343",
+      "0.411",
+      "0.171",
+      ""
+     ],
+     [
+      "0.729",
+      "0.746",
+      "0.753",
+      "0.815",
+      "0.425",
+      "0.84",
+      "0.163"
+     ]
+    ],
+    "claim": "the HTMT ratios were examined, with most values falling below the recommended threshold of 0.85 (Table 4). Although the correlation between pressure and behavioral intention is relatively high (0.854), the square root of the AVE for both constructs exceeds this value, indicating that discriminant validity is established."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PU -> AT",
+     "beta": "0.764",
+     "se": null,
+     "t": "12.226",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "PU -> PEU",
+     "beta": "0.734",
+     "se": null,
+     "t": "22.617",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "PEU -> AT",
+     "beta": "−0.085",
+     "se": null,
+     "t": "1.171",
+     "p": "0.242",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "AT -> BI",
+     "beta": "−0.429",
+     "se": null,
+     "t": "8.172",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "BI -> GenAI Use",
+     "beta": "0.269",
+     "se": null,
+     "t": "2.915",
+     "p": "0.004",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "Work Pressure -> GenAI Use",
+     "beta": "0.264",
+     "se": null,
+     "t": "3.026",
+     "p": "0.003",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "Workload -> GenAI Use",
+     "beta": "0.148",
+     "se": null,
+     "t": "1.920",
+     "p": "0.044",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "GenAI Use -> Extension Performance",
+     "beta": "0.411",
+     "se": null,
+     "t": "8.229",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "results text (direct effects; Figure 2)"
+    },
+    {
+     "path": "indirect: PU -> PEU -> AT",
+     "beta": "−0.063",
+     "se": "0.055",
+     "t": "1.114",
+     "p": "0.253",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PEU -> AT -> BI",
+     "beta": "0.037",
+     "se": "0.032",
+     "t": "1.104",
+     "p": "0.117",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: Pressure -> AI use -> performance",
+     "beta": "0.108",
+     "se": "0.042",
+     "t": "2.717",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> AT -> BI",
+     "beta": "−0.328",
+     "se": "0.050",
+     "t": "6.581",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: AT -> BI -> AI use",
+     "beta": "−0.15",
+     "se": "0.043",
+     "t": "2.692",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: Workload -> AI use -> performance",
+     "beta": "0.064",
+     "se": "0.033",
+     "t": "1.882",
+     "p": "0.060",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> PEU -> AT -> BI -> AI use",
+     "beta": "0.007",
+     "se": "0.008",
+     "t": "0.988",
+     "p": "0.323",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PEU -> AT -> BI -> AI use",
+     "beta": "0.01",
+     "se": "0.01",
+     "t": "1.011",
+     "p": "0.312",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> AT -> BI -> AI use",
+     "beta": "−0.088",
+     "se": "0.034",
+     "t": "2.576",
+     "p": "0.010",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: AT -> BI -> AI use -> performance",
+     "beta": "−0.045",
+     "se": "0.019",
+     "t": "2.441",
+     "p": "0.015",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> PEU -> AT -> BI",
+     "beta": "0.027",
+     "se": "0.023",
+     "t": "1.141",
+     "p": "0.254",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PEU -> AT -> BI -> AI use -> performance",
+     "beta": "0.004",
+     "se": "0.004",
+     "t": "0.902",
+     "p": "0.322",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: BI -> AI use -> performance",
+     "beta": "0.111",
+     "se": "0.041",
+     "t": "2.681",
+     "p": "0.008",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> AT -> BI -> AI use -> performance",
+     "beta": "−0.038",
+     "se": "0.016",
+     "t": "2.345",
+     "p": "0.019",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 total indirect effects (SD in se)"
+    },
+    {
+     "path": "indirect: PU -> PEU -> AT -> BI -> AI use -> performance",
+     "beta": "0.003",
+     "se": "0.003",
+     "t": "0.970",
+     "p": "0.332",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 total indirect effects (SD in se)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "performance (row 'AI use → performance')",
+     "value": "0.169"
+    },
+    {
+     "construct": "BI (row 'AT → BI')",
+     "value": "0.184"
+    },
+    {
+     "construct": "AT (row 'PEU → AT')",
+     "value": "0.500"
+    },
+    {
+     "construct": "PEU (row 'PU → PEU')",
+     "value": "0.535"
+    },
+    {
+     "construct": "AI use (row 'BI → AI use', ambiguous)",
+     "value": "0.061"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 5 (structural model assessment) rows as printed: 'AI use → performance | 1 | 0.169 | 0.08 | 0.203 | 0.058'; 'AT → BI | 1 | 0.184 | 0.258 | 0.226'; 'BI → AI use | 2.476 | 0.061 | 0.13 | 0.131'; 'Workload → AI use | 2.307 | 0.09'; 'Pressure → AI use | 3.062 | 0.024'; 'PEU → AT | 2.859 | 0.500 | 0.484 | 0.131'; 'PU → AT | 2.859 | 0.514'; 'PU → PEU | 1 | 0.535 | 0.646 | 1.859' (columns VIF, R2, Q2 predict, f2, SRMR; merged cells make R2 vs f2 mapping ambiguous). Dropped items included with '(dropped)' loadings; AVE for BI printed '0,803'. Attitude item 4 reverse-coded. BI correlates negatively with all other constructs in FL table while AT->BI negative. Text vs Table 6: Pressure indirect p 0.005 vs 0.007; AT->BI->Use->Perf −0.047 vs −0.045. Direct paths only in text/figure. AI use and performance single items."
+}

@@ -1,0 +1,459 @@
+{
+ "rec": "803",
+ "status": "ok",
+ "source": "https://f1000research.com/articles/14-258/v1 (html; DOM table text; Figure 2 gif viewed)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "260",
+     "where": "abstract; Table 1 caption",
+     "quote": "Table 1. Demographic profile of the respondents (N =260)."
+    }
+   ],
+   "software": "seminr and plspm packages in RStudio (version 4.3.3)",
+   "method": "PLS-SEM (+ANN)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Attitude Towards ChatGPT",
+     "abbr": "ATC",
+     "items": [
+      {
+       "code": "ATC1",
+       "wording": null,
+       "loading": "0.946"
+      },
+      {
+       "code": "ATC2",
+       "wording": null,
+       "loading": "0.970"
+      },
+      {
+       "code": "ATC3",
+       "wording": null,
+       "loading": "0.978"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.947"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.957"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.933"
+      },
+      {
+       "code": "BI4",
+       "wording": null,
+       "loading": "0.933"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Perceived Ease of Use",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "PEU1",
+       "wording": null,
+       "loading": "0.935"
+      },
+      {
+       "code": "PEU2",
+       "wording": null,
+       "loading": "0.948"
+      },
+      {
+       "code": "PEU3",
+       "wording": null,
+       "loading": "0.887"
+      },
+      {
+       "code": "PEU4",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "PEU5",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "PEU6",
+       "wording": null,
+       "loading": "0.962"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Privacy Issues",
+     "abbr": "PIU",
+     "items": [
+      {
+       "code": "PIU1",
+       "wording": null,
+       "loading": "0.982"
+      },
+      {
+       "code": "PIU2",
+       "wording": null,
+       "loading": "0.977"
+      },
+      {
+       "code": "PIU3",
+       "wording": null,
+       "loading": "0.974"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Perceived Usefulness",
+     "abbr": "PUC",
+     "items": [
+      {
+       "code": "PUC1",
+       "wording": null,
+       "loading": "0.912"
+      },
+      {
+       "code": "PUC2",
+       "wording": null,
+       "loading": "0.910"
+      },
+      {
+       "code": "PUC3",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "PUC4",
+       "wording": null,
+       "loading": "0.894"
+      },
+      {
+       "code": "PUC5",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "PUC6",
+       "wording": null,
+       "loading": "0.895"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Technology Anxiety",
+     "abbr": "TA",
+     "items": [
+      {
+       "code": "TA1",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "TA2",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "TA3",
+       "wording": null,
+       "loading": "0.975"
+      },
+      {
+       "code": "TA4",
+       "wording": null,
+       "loading": "0.973"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Teachers' Trust in ChatGPT",
+     "abbr": "TTC",
+     "items": [
+      {
+       "code": "TTC1",
+       "wording": null,
+       "loading": "0.954"
+      },
+      {
+       "code": "TTC2",
+       "wording": null,
+       "loading": "0.961"
+      },
+      {
+       "code": "TTC3",
+       "wording": null,
+       "loading": "0.965"
+      },
+      {
+       "code": "TTC4",
+       "wording": null,
+       "loading": "0.913"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    },
+    {
+     "name": "Your Colleagues and Your Use of ChatGPT",
+     "abbr": "YCC",
+     "items": [
+      {
+       "code": "YCC1",
+       "wording": null,
+       "loading": "0.939"
+      },
+      {
+       "code": "YCC2",
+       "wording": null,
+       "loading": "0.985"
+      },
+      {
+       "code": "YCC3",
+       "wording": null,
+       "loading": "0.977"
+      },
+      {
+       "code": "YCC4",
+       "wording": null,
+       "loading": "0.983"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (item loadings); alpha/rhoA/rhoC only in Figure 2 plot"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 3",
+    "labels": [
+     "ATC",
+     "BI",
+     "PEU",
+     "PIU",
+     "PUC",
+     "TA",
+     "TTC",
+     "YCC"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.193",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.044",
+      "0.201",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.017",
+      "0.225",
+      "0.058",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.206",
+      "0.296",
+      "0.083",
+      "0.557",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.081",
+      "0.174",
+      "0.257",
+      "0.239",
+      "0.435",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.406",
+      "0.108",
+      "0.302",
+      "0.684",
+      "0.764",
+      "0.226",
+      "",
+      ""
+     ],
+     [
+      "0.443",
+      "0.260",
+      "0.156",
+      "0.166",
+      "0.359",
+      "0.154",
+      "0.484",
+      ""
+     ]
+    ],
+    "claim": "In our analysis, all HTMT values (see Table 3) fell below the threshold of 0.85, confirming that our constructs were empirically distinct from one another."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PUC -> BI",
+     "beta": "0.879",
+     "se": null,
+     "t": "3.959",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Strong positive effect (significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "TA -> BI",
+     "beta": "-0.548",
+     "se": null,
+     "t": "2.402",
+     "p": "0.008",
+     "ci": null,
+     "supported": "Strong negative effect (significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "YCC -> BI",
+     "beta": "0.546",
+     "se": null,
+     "t": "2.228",
+     "p": "0.013",
+     "ci": null,
+     "supported": "Moderate positive effect (significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "PEU -> BI",
+     "beta": "-0.451",
+     "se": null,
+     "t": "1.937",
+     "p": "0.026",
+     "ci": null,
+     "supported": "Moderate negative effect (significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "TTC -> BI",
+     "beta": "-0.262",
+     "se": null,
+     "t": "1.561",
+     "p": "0.059",
+     "ci": null,
+     "supported": "Weak negative effect (not significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "ATC -> BI",
+     "beta": "0.244",
+     "se": null,
+     "t": "1.404",
+     "p": "0.080",
+     "ci": null,
+     "supported": "Weak positive effect (not significant)",
+     "where": "Table 4"
+    },
+    {
+     "path": "PIU -> BI",
+     "beta": "-0.179",
+     "se": null,
+     "t": "0.905",
+     "p": "0.183",
+     "ci": null,
+     "supported": "Weak negative effect (not significant)",
+     "where": "Table 4"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.158"
+    }
+   ]
+  }
+ ],
+ "notes": "Alpha/rhoA/rhoC per construct only shown graphically in Figure 2 (no numbers; image saved img/rec803_fig2.png); text gives ranges alpha 0.953-0.980, rho_c 0.962-0.985, AVE 0.807-0.943. Figure 2 shows RhoA > 1.0 for PEU, TTC, ATC. Indicator loadings 0.878-0.985 also with SD/t/p in Table 2. Paths: p-values appear one-tailed (e.g. t=1.937 p=0.026; t=1.561 p=0.059). 'PUC most potent' β=0.879 yet R2=0.158 with large opposite-sign betas (PEU -0.451, TA -0.548) despite low HTMT — suspicious. Text says TA and PEU negative 'indicating that higher anxiety levels reduce' though H1 PEU expected positive. Q2=0.137; f2 table (part of Table 4/5 DOM) not transcribed. SRMR 0.049. Item wordings not in HTML (45-item survey; only codes)."
+}

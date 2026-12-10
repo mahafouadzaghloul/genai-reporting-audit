@@ -1,0 +1,553 @@
+{
+ "rec": "439",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1186/s12911-026-03404-5 (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "392",
+     "where": "Methods / Table 2",
+     "quote": "A total of 392 samples were finally included"
+    }
+   ],
+   "software": "SmartPLS 4.0 (descriptives IBM SPSS 27)",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.884"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.817"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.896",
+     "rho_a": null,
+     "ave": "0.760",
+     "where": "Table 3"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.886"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.893"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.797"
+      }
+     ],
+     "alpha": "0.892",
+     "cr": "0.896",
+     "rho_a": null,
+     "ave": "0.758",
+     "where": "Table 3"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.875"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.945"
+      }
+     ],
+     "alpha": "0.911",
+     "cr": "0.911",
+     "rho_a": null,
+     "ave": "0.849",
+     "where": "Table 3"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.879"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.832"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.861"
+      }
+     ],
+     "alpha": "0.820",
+     "cr": "0.820",
+     "rho_a": null,
+     "ave": "0.736",
+     "where": "Table 3"
+    },
+    {
+     "name": "Perceived risk",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "PR1",
+       "wording": null,
+       "loading": "0.906"
+      },
+      {
+       "code": "PR2",
+       "wording": null,
+       "loading": "0.823"
+      }
+     ],
+     "alpha": "0.670",
+     "cr": "0.709",
+     "rho_a": null,
+     "ave": "0.748",
+     "where": "Table 3"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.938"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.941"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.890"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.916",
+     "rho_a": null,
+     "ave": "0.852",
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4 (Discriminant validity)",
+    "labels": [
+     "Performance expectancy",
+     "Effort expectancy",
+     "Social influence",
+     "Facilitating conditions",
+     "Perceived risk",
+     "Behavioral intention"
+    ],
+    "matrix": [
+     [
+      "0.872",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.863",
+      "0.870",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.800",
+      "0.748",
+      "0.922",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.794",
+      "0.850",
+      "0.655",
+      "0.858",
+      "",
+      ""
+     ],
+     [
+      "-0.778",
+      "-0.760",
+      "-0.654",
+      "-0.720",
+      "0.865",
+      ""
+     ],
+     [
+      "0.798",
+      "0.754",
+      "0.810",
+      "0.718",
+      "-0.683",
+      "0.923"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Table 4 shows that the square roots of all constructs’ AVE exceeded their correlation coefficients with other constructs [49], and the absolute values of correlations between latent variables were all < 0.9, satisfying disc[riminant validity]"
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Performance expectancy -> Behavioral intention",
+     "beta": "0.225",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2: Effort expectancy -> Behavioral intention",
+     "beta": "0.010",
+     "se": null,
+     "t": null,
+     "p": "0.913",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3: Effort expectancy -> Performance expectancy",
+     "beta": "0.676",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H4: Social influence  -> Behavioral intention",
+     "beta": "0.459",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5: Facilitating conditions -> Behavioral intention",
+     "beta": "0.179",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H6: Facilitating conditions -> Performance expectancy",
+     "beta": "0.219",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H7: Facilitating conditions -> Effort expectancy",
+     "beta": "0.85",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H8: Perceived risk -> Behavioral intention",
+     "beta": "-0.071",
+     "se": null,
+     "t": null,
+     "p": "0.269",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 5"
+    },
+    {
+     "path": "H9: Performance expectancy -> Perceived risk",
+     "beta": "-0.410",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H10: Effort expectancy -> Perceived risk",
+     "beta": "-0.228",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H11: Social influence  -> Perceived risk",
+     "beta": "-0.043",
+     "se": null,
+     "t": null,
+     "p": "0.632",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 5"
+    },
+    {
+     "path": "H12: Facilitating conditions -> Perceived risk",
+     "beta": "-0.172",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: FC -> EE -> BI",
+     "beta": "0.008",
+     "se": null,
+     "t": null,
+     "p": "0.913",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: SI -> PR -> BI",
+     "beta": "0.003",
+     "se": null,
+     "t": null,
+     "p": "0.729",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: EE -> PE -> PR",
+     "beta": "-0.277",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> PE -> PR",
+     "beta": "-0.090",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PE",
+     "beta": "0.575",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PR",
+     "beta": "-0.194",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PE -> PR -> BI",
+     "beta": "0.017",
+     "se": null,
+     "t": null,
+     "p": "0.316",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PE -> PR",
+     "beta": "-0.236",
+     "se": null,
+     "t": null,
+     "p": "p<.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: EE -> PE -> PR -> BI",
+     "beta": "0.020",
+     "se": null,
+     "t": null,
+     "p": "0.315",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> PE -> PR -> BI",
+     "beta": "0.006",
+     "se": null,
+     "t": null,
+     "p": "0.373",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PE -> BI",
+     "beta": "0.130",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> EE -> PR -> BI",
+     "beta": "0.014",
+     "se": null,
+     "t": null,
+     "p": "0.364",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: EE -> PR -> BI",
+     "beta": "0.016",
+     "se": null,
+     "t": null,
+     "p": "0.364",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: EE -> PE -> BI",
+     "beta": "0.152",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> PR -> BI",
+     "beta": "0.012",
+     "se": null,
+     "t": null,
+     "p": "0.333",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: FC -> PE -> BI",
+     "beta": "0.049",
+     "se": null,
+     "t": null,
+     "p": "p<.05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "indirect: PE -> PR -> BI",
+     "beta": "0.029",
+     "se": null,
+     "t": null,
+     "p": "0.319",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Behavioral intention",
+     "value": "0.736"
+    },
+    {
+     "construct": "Perceived risk",
+     "value": "0.644"
+    }
+   ]
+  }
+ ],
+ "notes": "No CMB found in text. Item wordings in Supplementary file 1 (not opened). Text: 'FC→EE→PE→BI, β = 0.130, p = .016'; Table 6 prints p<.05. FL Table 4: PE–EE correlation 0.863 close to sqrtAVE 0.870/0.872; |PR correlations| up to 0.778. R2 from text only. Table 5 shows no t-values/SE."
+}

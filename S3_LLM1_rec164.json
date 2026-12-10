@@ -1,0 +1,342 @@
+{
+ "rec": "164",
+ "status": "ok",
+ "source": "https://www.jite.org/documents/Vol25/JITE-IIPv25Art12Mohamed12996.pdf (Chrome PDF viewer; transcribed from screenshots, img/rec164_*)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "195",
+     "where": "abstract",
+     "quote": "Quantitative data were collected from 195 academics"
+    },
+    {
+     "value": "195",
+     "where": "method p.11 (from prior evidence; not re-screenshotted)",
+     "quote": "With 195 valid responses"
+    }
+   ],
+   "software": "SmartPLS 4.0",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "full collinearity VIF (Kock, 2015); VIF range 1 to 3.326",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Behavioral Intention to Use Generative AI",
+     "abbr": "BI",
+     "items": [],
+     "alpha": "0.894",
+     "cr": "0.934",
+     "rho_a": null,
+     "ave": "0.825",
+     "where": "Table 4 p.14 (image img/rec164_table4.png)"
+    },
+    {
+     "name": "Perceived Ease of Use",
+     "abbr": "PEOU",
+     "items": [],
+     "alpha": "0.707",
+     "cr": "0.836",
+     "rho_a": null,
+     "ave": "0.630",
+     "where": "Table 4 p.14 (image img/rec164_table4.png)"
+    },
+    {
+     "name": "Perceived Usefulness",
+     "abbr": "PU",
+     "items": [],
+     "alpha": "0.833",
+     "cr": "0.882",
+     "rho_a": null,
+     "ave": "0.600",
+     "where": "Table 4 p.14 (image img/rec164_table4.png)"
+    },
+    {
+     "name": "Technophobia",
+     "abbr": "TECH",
+     "items": [],
+     "alpha": "0.773",
+     "cr": "0.851",
+     "rho_a": null,
+     "ave": "0.589",
+     "where": "Table 4 p.14 (image img/rec164_table4.png)"
+    },
+    {
+     "name": "Organization’s Innovative Culture",
+     "abbr": "OIC",
+     "items": [],
+     "alpha": "0.873",
+     "cr": "0.904",
+     "rho_a": null,
+     "ave": "0.654",
+     "where": "Table 4 p.14 (image img/rec164_table4.png)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 6 p.15",
+    "labels": [
+     "Behavioral Intention to Use Generative AI",
+     "Perceived Ease of Use",
+     "Perceived Usefulness",
+     "Technophobia",
+     "Organization’s Innovative Culture"
+    ],
+    "matrix": [
+     [
+      "0.908",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.447",
+      "0.793",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.586",
+      "0.586",
+      "0.775",
+      "",
+      ""
+     ],
+     [
+      "-0.302",
+      "-0.451",
+      "-0.410",
+      "0.768",
+      ""
+     ],
+     [
+      "0.141",
+      "0.322",
+      "0.212",
+      "-0.144",
+      "0.809"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "the square root of the AVE for each construct surpassed its correlations with the remaining constructs, as detailed in Table 6."
+   },
+   "htmt": {
+    "where": "Table 5 p.14",
+    "labels": [
+     "Behavioral intention to use generative AI",
+     "Perceived ease of use",
+     "Perceived usefulness",
+     "Technophobia",
+     "Organization’s innovative culture",
+     "Organization’s innovative culture x perceived ease of use",
+     "Organization’s innovative culture x technophobia",
+     "Organization’s innovative culture x perceived usefulness"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.558",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.665",
+      "0.754",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.345",
+      "0.593",
+      "0.483",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.143",
+      "0.404",
+      "0.235",
+      "0.186",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.181",
+      "0.160",
+      "0.224",
+      "0.059",
+      "0.159",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.182",
+      "0.115",
+      "0.132",
+      "0.083",
+      "0.055",
+      "0.620",
+      "",
+      ""
+     ],
+     [
+      "0.074",
+      "0.096",
+      "0.083",
+      "0.035",
+      "0.037",
+      "0.552",
+      "0.528",
+      ""
+     ]
+    ],
+    "claim": "all HTMT measures are below the recommended cutoff of 0.90"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Technophobia -> Behavioral Intention to Use Generative AI",
+     "beta": "-0.037",
+     "se": null,
+     "t": "0.549",
+     "p": "0.583",
+     "ci": null,
+     "supported": "H1: not supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Technophobia -> Perceived Ease of Use",
+     "beta": "-0.451",
+     "se": null,
+     "t": "8.845",
+     "p": "0.000",
+     "ci": null,
+     "supported": "H2: supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Technophobia -> Perceived Usefulness",
+     "beta": "-0.182",
+     "se": null,
+     "t": "2.764",
+     "p": "0.006",
+     "ci": null,
+     "supported": "H3: supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Perceived Ease of Use -> Perceived usefulness",
+     "beta": "0.504",
+     "se": null,
+     "t": "9.717",
+     "p": "0.000",
+     "ci": null,
+     "supported": "H4: supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Perceived Ease of Use -> Behavioral Intention to Use Generative AI",
+     "beta": "0.126",
+     "se": null,
+     "t": "1.354",
+     "p": "0.176",
+     "ci": null,
+     "supported": "H5: not supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Perceived Usefulness -> Behavioral Intention to Use Generative AI",
+     "beta": "0.497",
+     "se": null,
+     "t": "5.911",
+     "p": "0.000",
+     "ci": null,
+     "supported": "H6: supported",
+     "where": "Table 7 p.16"
+    },
+    {
+     "path": "Technophobia -> Perceived Ease of Use -> Behavioral Intention to Use Generative AI",
+     "beta": "-0.057",
+     "se": null,
+     "t": "1.312",
+     "p": "0.190",
+     "ci": null,
+     "supported": "H7a: not supported",
+     "where": "Table 8 p.17"
+    },
+    {
+     "path": "Technophobia -> Perceived Usefulness -> Behavioral Intention to Use Generative AI",
+     "beta": "-0.091",
+     "se": null,
+     "t": "2.415",
+     "p": "0.016",
+     "ci": null,
+     "supported": "H7b: supported",
+     "where": "Table 8 p.17"
+    },
+    {
+     "path": "Organization’s innovative culture x Perceived Ease of Use -> Behavioral Intention to Use Generative AI",
+     "beta": "-0.072",
+     "se": null,
+     "t": "0.624",
+     "p": "0.533",
+     "ci": null,
+     "supported": "H8a: not supported",
+     "where": "Table 9 p.17"
+    },
+    {
+     "path": "Organization’s innovative culture x Perceived Usefulness -> Behavioral Intention to Use Generative AI",
+     "beta": "0.023",
+     "se": null,
+     "t": "0.251",
+     "p": "0.802",
+     "ci": null,
+     "supported": "H8b: not supported",
+     "where": "Table 9 p.17"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Behavioral intention to use generative AI",
+     "value": "38.9% (adjusted R² = 0.366)"
+    },
+    {
+     "construct": "Perceived Ease of Use",
+     "value": "20.4% (adjusted R² = 0.200)"
+    },
+    {
+     "construct": "Perceived Effectiveness",
+     "value": "0.370 (adjusted R² = 0.364)"
+    }
+   ]
+  }
+ ],
+ "notes": "Construct called 'Perceived usefulness' in tables but 'Perceived Effectiveness' in R2/f2 text, HTMT last column header and path figure. No outer loading table (text: loadings <0.7 deleted). Figure shows PU1-PU5, IC1-IC5, BI1-BI3 indicators. SRMR 0.071, NFI 0.755; Q2 BI 0.084; f2: PE->BI 0.252, PEOU->BI 0.014, Tech->BI 0.002, Tech->PEOU 0.256, Tech->PE 0.042. Text says 'As presented in Table 2' for Cronbach (actually Table 4). 5,000 bootstrap subsamples."
+}

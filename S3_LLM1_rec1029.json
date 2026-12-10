@@ -1,0 +1,474 @@
+{
+ "rec": "1029",
+ "status": "ok",
+ "source": "https://ajse.aiub.edu/index.php/ajse/article/view/797/165 (OJS pdf.js viewer; text layer read in-page)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "350",
+     "where": "abstract / 3.2.4",
+     "quote": "The sample size for this study was 449 and 350 people responded."
+    }
+   ],
+   "software": "SmartPLS 4.0",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Attitude Towards Artificial Intelligence",
+     "abbr": "ATAI",
+     "items": [
+      {
+       "code": "ATAI item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "ATAI item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "ATAI item 3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "ATAI item 4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".870",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 4)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE item 3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".905",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 3)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE item 3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE item 4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".880",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 4)"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI item 3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".869",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 3)"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC item 3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC item 4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".823",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 4)"
+    },
+    {
+     "name": "Hedonic motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HM item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HM item 3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".904",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 3)"
+    },
+    {
+     "name": "Trust",
+     "abbr": "T",
+     "items": [
+      {
+       "code": "T item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "T item 2",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".828",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 2)"
+    },
+    {
+     "name": "Behavioral Intention to Use",
+     "abbr": "BIU",
+     "items": [
+      {
+       "code": "BIU item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BIU item 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BIU item 3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".915",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 3)"
+    },
+    {
+     "name": "Actual Use",
+     "abbr": "AU",
+     "items": [
+      {
+       "code": "AU item 1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "AU item 2",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".932",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (Item No = 2)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 2",
+    "labels": [
+     "ATAI",
+     "AU",
+     "BIU",
+     "EE",
+     "FC",
+     "HM",
+     "PE",
+     "SI",
+     "T"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.73",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.74",
+      "0.9",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.7",
+      "0.6",
+      "0.6",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.72",
+      "0.72",
+      "0.73",
+      "0.72",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.64",
+      "0.6",
+      "0.59",
+      "0.68",
+      "0.62",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.8",
+      "0.78",
+      "0.74",
+      "0.71",
+      "0.71",
+      "0.73",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "0.73",
+      "0.65",
+      "0.68",
+      "0.71",
+      "0.64",
+      "0.64",
+      "0.66",
+      "1",
+      ""
+     ],
+     [
+      "0.72",
+      "0.73",
+      "0.72",
+      "0.72",
+      "0.63",
+      "0.65",
+      "0.73",
+      "0.83",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed (pdf text layer, spacing artefacts like '0 .74' normalised); diagonal 1"
+   },
+   "paths": [
+    {
+     "path": "ATAI -> BIU",
+     "beta": "0.188",
+     "se": null,
+     "t": null,
+     "p": "0.03",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "PE -> BIU",
+     "beta": "0.234",
+     "se": null,
+     "t": null,
+     "p": "0.00",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "EE -> BIU",
+     "beta": "(-0.205)",
+     "se": null,
+     "t": null,
+     "p": "0.01",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "SI -> BIU",
+     "beta": "0.086",
+     "se": null,
+     "t": null,
+     "p": "0.12",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "FC -> BIU",
+     "beta": "0.352",
+     "se": null,
+     "t": null,
+     "p": "0.00",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "HM -> BIU",
+     "beta": "(-0.012)",
+     "se": null,
+     "t": null,
+     "p": "0.86",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "T -> BIU",
+     "beta": "0.278",
+     "se": null,
+     "t": null,
+     "p": "0.00",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    },
+    {
+     "path": "BIU -> AU",
+     "beta": "0.898",
+     "se": null,
+     "t": null,
+     "p": "0.00",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 3 (pdf.js text layer; spacing artefacts removed)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BIU",
+     "value": "0.698"
+    },
+    {
+     "construct": "AU",
+     "value": "0.806"
+    }
+   ]
+  }
+ ],
+ "notes": "Only Cronbach alpha + item counts; no loadings/CR/AVE/HTMT despite 'Reflective Lower Order Measurement Model' in SmartPLS 4. All 8 hypotheses labelled 'Supported' including SI->BIU p=0.12 and HM->BIU (-0.012) p=0.86 and EE->BIU negative (-0.205) — inconsistent. Text-layer had broken spacing (e.g. '0 .74', '0.7 2', '0. 6'); values normalised by removing spaces: please treat correlations as medium confidence (BIU-AU 0.9, EE-AU 0.6, EE-BIU 0.6 printed with 1 decimal). Text misdescribes ATAI as 'Adoption Intention'. Sample-size rule claims 280 needed (28 paths). No CMB."
+}

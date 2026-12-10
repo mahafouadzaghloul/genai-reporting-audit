@@ -1,0 +1,563 @@
+{
+ "rec": "695",
+ "status": "partial",
+ "source": "https://link.springer.com/article/10.1007/s10758-025-09915-w (html; tables/N pages fetched + text); PLS path diagrams Figs 1-2 are images (not transcribed); reliability/HTMT in Supplementary S1 (not opened)",
+ "samples": [
+  {
+   "label": "S1 T1 pre-training",
+   "n_statements": [
+    {
+     "value": "149",
+     "where": "Participants / Table 1",
+     "quote": "149 individuals accepted to participate in the pre-survey"
+    }
+   ],
+   "software": "R seminr (PLS-SEM) (cited)",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test (first factor 29.5%) and Kock full collinearity VIFs 3.5-3.8",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance expectancy (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.93",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Facilitating conditions (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.75",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.463",
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Behavioral intentions (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.86",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Effort expectancy (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.93",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Social influence (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.95",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Hedonic motivation (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.96",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Habit (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.83",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "AIAS (T1)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.82",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "AIAS-4 (T1) -> Behavioral intentions (T1)",
+     "beta": "0.508",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.01",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Habit (T1) -> Behavioral intentions (T1)",
+     "beta": "0.212",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Behavioral intention (T1) -> Use frequency (T1)",
+     "beta": "0.571",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Model 2 (excl. AIAS-4): Habit (T1) -> BI (T1)",
+     "beta": "0.216",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.3"
+    },
+    {
+     "path": "Model 2: Performance expectancy (T1) -> BI (T1)",
+     "beta": "0.479",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.3"
+    },
+    {
+     "path": "Use frequency (T1) -> Use frequency (T2)",
+     "beta": "0.196",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Moderation gender: BI T1 -> BI T2",
+     "beta": "0.004",
+     "se": null,
+     "t": "0.013",
+     "p": null,
+     "ci": "[− 0.151, 0.150]",
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Moderation age: BI T1 -> BI T2",
+     "beta": "− 0.117",
+     "se": null,
+     "t": "− 0.709",
+     "p": null,
+     "ci": "[− 0.297, 0.136]",
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Moderation experience: BI T1 -> BI T2",
+     "beta": "− 0.089",
+     "se": null,
+     "t": "− 0.376",
+     "p": null,
+     "ci": "[− 0.215, 0.178]",
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    },
+    {
+     "path": "Moderation teaching position: BI T1 -> BI T2",
+     "beta": "− 0.006",
+     "se": null,
+     "t": "− 0.002",
+     "p": null,
+     "ci": "[− 0.112, 0.101]",
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI T1 (Model 1)",
+     "value": "0.795"
+    },
+    {
+     "construct": "Use frequency T1",
+     "value": "0.326"
+    },
+    {
+     "construct": "BI T1 (Model 2 excl. AIAS-4)",
+     "value": "0.706"
+    }
+   ]
+  },
+  {
+   "label": "S2 T2 post-training",
+   "n_statements": [
+    {
+     "value": "122",
+     "where": "Participants / Table 1",
+     "quote": "122 in the post-survey"
+    },
+    {
+     "value": "81",
+     "where": "Participants",
+     "quote": "The number of individuals who participated in both surveys amounted to 81"
+    }
+   ],
+   "software": "R seminr (PLS-SEM) (cited)",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test (first factor 29.5%) and Kock full collinearity VIFs 3.5-3.8",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance expectancy (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.87",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Facilitating conditions (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.70",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.371",
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Behavioral intentions (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Effort expectancy (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.92",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Social influence (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.96",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Hedonic motivation (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.92",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "Habit (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.88",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    },
+    {
+     "name": "AIAS (T2)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 (alpha); full reliability in Supplementary Table S1 (not opened)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Behavioral intention (T2) -> Use frequency (T2)",
+     "beta": "0.566",
+     "se": null,
+     "t": null,
+     "p": "≤ 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.2 Model 1 (incl. AIAS-4); remaining path coefficients only in Fig. 1 (image)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI T2 (Model 1)",
+     "value": "0.824"
+    },
+    {
+     "construct": "BI T2 (Model 2 excl. AIAS-4)",
+     "value": "0.795"
+    }
+   ]
+  },
+  {
+   "label": "S3 MMRM pooled T1-T2",
+   "n_statements": [
+    {
+     "value": "149/122",
+     "where": "Table 1",
+     "quote": "n 149 (T1), 122 (T2)"
+    }
+   ],
+   "software": null,
+   "method": "other (linear mixed model for repeated measures)",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "(Intercept) -> Behavioral intentions",
+     "beta": "− 0.043",
+     "se": "0.107",
+     "t": "− 0.402",
+     "p": "0.689",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 133.8)"
+    },
+    {
+     "path": "Time -> Behavioral intentions",
+     "beta": "0.144",
+     "se": "0.132",
+     "t": "1.095",
+     "p": "0.276",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 95.9)"
+    },
+    {
+     "path": "Performance expectancy -> Behavioral intentions",
+     "beta": "0.176",
+     "se": "0.105",
+     "t": "1.678",
+     "p": "0.096",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 138.6)"
+    },
+    {
+     "path": "Facilitating conditions -> Behavioral intentions",
+     "beta": "0.017",
+     "se": "0.128",
+     "t": "0.132",
+     "p": "0.895",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 135.5)"
+    },
+    {
+     "path": "Effort expectancy -> Behavioral intentions",
+     "beta": "0.318",
+     "se": "0.116",
+     "t": "2.744",
+     "p": "0.007**",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 139.7)"
+    },
+    {
+     "path": "Social influence -> Behavioral intentions",
+     "beta": "− 0.000",
+     "se": "0.064",
+     "t": "− 0.005",
+     "p": "0.996",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 142.6)"
+    },
+    {
+     "path": "Hedonic motivation -> Behavioral intentions",
+     "beta": "0.035",
+     "se": "0.082",
+     "t": "0.425",
+     "p": "0.672",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 140.1)"
+    },
+    {
+     "path": "Habit -> Behavioral intentions",
+     "beta": "0.133",
+     "se": "0.094",
+     "t": "1.407",
+     "p": "0.162",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 142.3)"
+    },
+    {
+     "path": "AIAS-4 -> Behavioral intentions",
+     "beta": "0.319",
+     "se": "0.080",
+     "t": "3.975",
+     "p": "< 0.001***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 138.9)"
+    },
+    {
+     "path": "Gender -> Behavioral intentions",
+     "beta": "− 0.112",
+     "se": "0.165",
+     "t": "− 0.677",
+     "p": "0.500",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 89.7)"
+    },
+    {
+     "path": "Age -> Behavioral intentions",
+     "beta": "0.363",
+     "se": "0.124",
+     "t": "2.937",
+     "p": "0.004**",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 81.5)"
+    },
+    {
+     "path": "Currently teaching -> Behavioral intentions",
+     "beta": "− 0.245",
+     "se": "0.192",
+     "t": "− 1.273",
+     "p": "0.207",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 89.2)"
+    },
+    {
+     "path": "Time: Performance expectancy -> Behavioral intentions",
+     "beta": "0.026",
+     "se": "0.157",
+     "t": "0.165",
+     "p": "0.869",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 113.2)"
+    },
+    {
+     "path": "Time: Facilitating conditions -> Behavioral intentions",
+     "beta": "0.068",
+     "se": "0.164",
+     "t": "0.414",
+     "p": "0.680",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 115.0)"
+    },
+    {
+     "path": "Time: Effort expectancy -> Behavioral intentions",
+     "beta": "− 0.372",
+     "se": "0.146",
+     "t": "− 2.547",
+     "p": "0.012*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 102.1)"
+    },
+    {
+     "path": "Time: Social influence -> Behavioral intentions",
+     "beta": "− 0.039",
+     "se": "0.083",
+     "t": "− 0.477",
+     "p": "0.634",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 89.6)"
+    },
+    {
+     "path": "Time: Hedonic motivation -> Behavioral intentions",
+     "beta": "0.158",
+     "se": "0.116",
+     "t": "1.363",
+     "p": "0.176",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 103.1)"
+    },
+    {
+     "path": "Time: Habit -> Behavioral intentions",
+     "beta": "0.185",
+     "se": "0.121",
+     "t": "1.524",
+     "p": "0.131",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 96.4)"
+    },
+    {
+     "path": "Time: AIAS-4 -> Behavioral intentions",
+     "beta": "− 0.157",
+     "se": "0.110",
+     "t": "− 1.431",
+     "p": "0.155",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 MMRM (df 111.9)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Most PLS path coefficients only in Figures 1-2 (images) - only those quoted in text recorded; hence status partial. Supplementary S1 (CR/AVE/HTMT), S4 (f2) not in article. FC AVE 0.463 (T1) and 0.371 (T2) below 0.50 but retained. Text: 'rhoA and rhoC ... (0.650–0.950)'. Full-collinearity VIFs 3.5-3.8 exceed 3.3. Panel n = 81 matched but PLS uses mean replacement for missing. Wilcoxon table: Effort expectancy p 0.001*** (should be ** at p = .001 boundary); AIAS-4 r 0.001 with V 1646. Model 2 f2 printed 'f2 = .0.301'. Copula β = 0.46, p = 0.34."
+}

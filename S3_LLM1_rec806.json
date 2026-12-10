@@ -1,0 +1,324 @@
+{
+ "rec": "806",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1007/s10551-026-06400-x (html text) + /tables/1 + Fig2 full image",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "300",
+     "where": "Sample and Data Collection",
+     "quote": "from 300 managers and executives across UK-based companies"
+    },
+    {
+     "value": "300",
+     "where": "Sample and Data Collection (137+91+72)",
+     "quote": "This approach yielded 137 responses from small firms, 91 from medium-sized firms, and 72 from large firms."
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test, Lindell & Whitney marker variable (managerial tenure), full collinearity (Kock & Lynn, 2012)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Decision Quality",
+     "abbr": "DQ",
+     "items": [
+      {
+       "code": "DQ1",
+       "wording": null,
+       "loading": "0.74"
+      },
+      {
+       "code": "DQ2",
+       "wording": null,
+       "loading": "0.71"
+      },
+      {
+       "code": "DQ4",
+       "wording": null,
+       "loading": "0.76"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.78",
+     "rho_a": null,
+     "ave": "0.54",
+     "where": "Table 1 (tables/1)"
+    },
+    {
+     "name": "Decision Speed",
+     "abbr": "DS",
+     "items": [
+      {
+       "code": "DS1",
+       "wording": null,
+       "loading": "0.83"
+      },
+      {
+       "code": "DS2",
+       "wording": null,
+       "loading": "0.60"
+      },
+      {
+       "code": "DS3",
+       "wording": null,
+       "loading": "0.78"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.77",
+     "rho_a": null,
+     "ave": "0.54",
+     "where": "Table 1 (tables/1)"
+    },
+    {
+     "name": "Generative AI",
+     "abbr": "GAI",
+     "items": [
+      {
+       "code": "GAI2",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "GAI3",
+       "wording": null,
+       "loading": "0.78"
+      },
+      {
+       "code": "GAI4",
+       "wording": null,
+       "loading": "0.77"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.80",
+     "rho_a": null,
+     "ave": "0.58",
+     "where": "Table 1 (tables/1)"
+    },
+    {
+     "name": "Predictive AI",
+     "abbr": "PAI",
+     "items": [
+      {
+       "code": "PAI1",
+       "wording": null,
+       "loading": "0.72"
+      },
+      {
+       "code": "PAI2",
+       "wording": null,
+       "loading": "0.74"
+      },
+      {
+       "code": "PAI3",
+       "wording": null,
+       "loading": "0.74"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.77",
+     "rho_a": null,
+     "ave": "0.53",
+     "where": "Table 1 (tables/1)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 1",
+    "labels": [
+     "DQ",
+     "DS",
+     "GAI",
+     "PAI"
+    ],
+    "matrix": [
+     [
+      "0.74",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.56**",
+      "0.74",
+      "",
+      ""
+     ],
+     [
+      "0.43**",
+      "0.46**",
+      "0.76",
+      ""
+     ],
+     [
+      "0.47**",
+      "0.54**",
+      "0.61**",
+      "0.73"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "the diagonal elements (in italic) represent the square root of AVE"
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 1",
+    "labels": [
+     "DQ",
+     "DS",
+     "GAI",
+     "PAI"
+    ],
+    "matrix": [
+     [
+      "0.74",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.56**",
+      "0.74",
+      "",
+      ""
+     ],
+     [
+      "0.43**",
+      "0.46**",
+      "0.76",
+      ""
+     ],
+     [
+      "0.47**",
+      "0.54**",
+      "0.61**",
+      "0.73"
+     ]
+    ],
+    "note": "same matrix as FL; ** p < 0.01 (two-tailed)"
+   },
+   "paths": [
+    {
+     "path": "H1: AIT -> PAI",
+     "beta": "0.78",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Fig. 2 (image) and text; Fig 2 0.78***"
+    },
+    {
+     "path": "H2: AIT -> GAI",
+     "beta": "0.75",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Fig. 2 (image) and text; Fig 2 0.75***"
+    },
+    {
+     "path": "H3: PAI -> DE",
+     "beta": "0.40",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Fig. 2 (image) and text; Fig 2 0.40***"
+    },
+    {
+     "path": "H4: GAI -> DE",
+     "beta": "0.18",
+     "se": null,
+     "t": null,
+     "p": "< 0.007",
+     "ci": null,
+     "supported": null,
+     "where": "Fig. 2 (image) and text; Fig 2 0.18**"
+    },
+    {
+     "path": "H5: DC x PAI -> DE",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": "0.895",
+     "ci": null,
+     "supported": "not significant",
+     "where": "Fig. 2 (image) and text; Fig 2 -0.01ns"
+    },
+    {
+     "path": "H6: DC x GAI -> DE",
+     "beta": "−0.14",
+     "se": null,
+     "t": null,
+     "p": "0.034",
+     "ci": null,
+     "supported": "significantly weakened",
+     "where": "Fig. 2 (image) and text; Fig 2 -0.14*"
+    },
+    {
+     "path": "simple slope GAI -> DE at low DC (-1 SD)",
+     "beta": "0.367",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text"
+    },
+    {
+     "path": "simple slope GAI -> DE at mean DC",
+     "beta": "0.213",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "text"
+    },
+    {
+     "path": "simple slope GAI -> DE at high DC (+1 SD)",
+     "beta": "0.058",
+     "se": null,
+     "t": null,
+     "p": "0.588",
+     "ci": null,
+     "supported": null,
+     "where": "text"
+    },
+    {
+     "path": "control: managerial job title -> DE",
+     "beta": "0.18",
+     "se": null,
+     "t": null,
+     "p": "< 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "text (ΔR2 0.05)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "PAI",
+     "value": "0.61"
+    },
+    {
+     "construct": "GAI",
+     "value": "0.56"
+    },
+    {
+     "construct": "DE",
+     "value": "0.52"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 1 reports only 4 reflective constructs (DQ, DS, GAI, PAI); formative constructs (Transp, Explain, Ethics, DC, DI) and higher-order AIT, DE have no weights/loadings printed (only VIF range 1.13-3.92). No alpha (CR used). Mean/SD: DQ 4.12/0.567, DS 4.17/0.550, GAI 3.98/0.679, PAI 3.91/0.638. Indicator reliability column printed (DQ 0.55 0.50 0.58; DS 0.69 0.36 0.61; GAI 0.53 0.61 0.59; PAI 0.52 0.55 0.55). DS2 loading 0.60 (<0.70). Text says 'All outer weights and loadings exceeded 0.5 and were significant' then 'outer weight of Explain was not significant' - inconsistent. H4 p printed as 'p < 0.007'. Software not named. No HTMT. SRMR 0.063."
+}

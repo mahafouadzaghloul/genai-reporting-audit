@@ -1,0 +1,734 @@
+{
+ "rec": "1013",
+ "status": "ok",
+ "source": "https://ieeexplore.ieee.org/document/10746465 (html text; table large GIFs rendered in page and read visually)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "286",
+     "where": "abstract / Table 1",
+     "quote": "These factors were examined in a data sample of 286 mining industry employees"
+    }
+   ],
+   "software": "SmartPLS",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Intention",
+     "abbr": "I",
+     "items": [
+      {
+       "code": "I1",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "I2",
+       "wording": null,
+       "loading": ".90"
+      },
+      {
+       "code": "I3",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "I4",
+       "wording": null,
+       "loading": ".90"
+      }
+     ],
+     "alpha": ".92",
+     "cr": ".94",
+     "rho_a": ".92",
+     "ave": ".80",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Attitude",
+     "abbr": "A",
+     "items": [
+      {
+       "code": "A1",
+       "wording": null,
+       "loading": ".90"
+      },
+      {
+       "code": "A2",
+       "wording": null,
+       "loading": ".90"
+      },
+      {
+       "code": "A3",
+       "wording": null,
+       "loading": ".88"
+      },
+      {
+       "code": "A4",
+       "wording": null,
+       "loading": ".88"
+      }
+     ],
+     "alpha": ".91",
+     "cr": ".94",
+     "rho_a": ".92",
+     "ave": ".79",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Perceived Usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": ".88"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": ".88"
+      }
+     ],
+     "alpha": ".91",
+     "cr": ".94",
+     "rho_a": ".91",
+     "ave": ".79",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Perceived Ease of Use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": ".90"
+      },
+      {
+       "code": "PEOU4",
+       "wording": null,
+       "loading": ".90"
+      }
+     ],
+     "alpha": ".92",
+     "cr": ".94",
+     "rho_a": ".92",
+     "ave": ".80",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Compatibility",
+     "abbr": "C",
+     "items": [
+      {
+       "code": "C1",
+       "wording": null,
+       "loading": ".91"
+      },
+      {
+       "code": "C2",
+       "wording": null,
+       "loading": ".91"
+      },
+      {
+       "code": "C3",
+       "wording": null,
+       "loading": ".91"
+      },
+      {
+       "code": "C4",
+       "wording": null,
+       "loading": ".91"
+      }
+     ],
+     "alpha": ".93",
+     "cr": ".94",
+     "rho_a": ".93",
+     "ave": ".83",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Company Size",
+     "abbr": "CS",
+     "items": [
+      {
+       "code": "CS1",
+       "wording": null,
+       "loading": ".91"
+      },
+      {
+       "code": "CS2",
+       "wording": null,
+       "loading": ".88"
+      },
+      {
+       "code": "CS3",
+       "wording": null,
+       "loading": ".82"
+      }
+     ],
+     "alpha": ".84",
+     "cr": ".90",
+     "rho_a": ".90",
+     "ave": ".76",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Regulatory Framework",
+     "abbr": "RF",
+     "items": [
+      {
+       "code": "RF1",
+       "wording": null,
+       "loading": ".87"
+      },
+      {
+       "code": "RF2",
+       "wording": null,
+       "loading": ".88"
+      },
+      {
+       "code": "RF3",
+       "wording": null,
+       "loading": ".92"
+      }
+     ],
+     "alpha": ".87",
+     "cr": ".92",
+     "rho_a": ".88",
+     "ave": ".79",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Industrial Competitiveness",
+     "abbr": "IC",
+     "items": [
+      {
+       "code": "IC1",
+       "wording": null,
+       "loading": ".89"
+      },
+      {
+       "code": "IC2",
+       "wording": null,
+       "loading": ".93"
+      },
+      {
+       "code": "IC3",
+       "wording": null,
+       "loading": ".85"
+      }
+     ],
+     "alpha": ".87",
+     "cr": ".92",
+     "rho_a": ".89",
+     "ave": ".79",
+     "where": "Table 2 (image, large gif)"
+    },
+    {
+     "name": "Top Management Support",
+     "abbr": "TMS",
+     "items": [
+      {
+       "code": "TMS1",
+       "wording": null,
+       "loading": ".92"
+      },
+      {
+       "code": "TMS2",
+       "wording": null,
+       "loading": ".90"
+      },
+      {
+       "code": "TMS3",
+       "wording": null,
+       "loading": ".91"
+      }
+     ],
+     "alpha": ".90",
+     "cr": ".94",
+     "rho_a": ".90",
+     "ave": ".83",
+     "where": "Table 2 (image, large gif)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 3 (image)",
+    "labels": [
+     "I",
+     "A",
+     "PU",
+     "PEOU",
+     "C",
+     "CS",
+     "RF",
+     "IC",
+     "TMS"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".83",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".76",
+      ".75",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".75",
+      ".73",
+      ".63",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".78",
+      ".80",
+      ".70",
+      ".68",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".41",
+      ".39",
+      ".21",
+      ".39",
+      ".36",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".59",
+      ".61",
+      ".55",
+      ".67",
+      ".61",
+      ".42",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".58",
+      ".43",
+      ".45",
+      ".55",
+      ".45",
+      ".23",
+      ".60",
+      "",
+      ""
+     ],
+     [
+      ".81",
+      ".80",
+      ".72",
+      ".70",
+      ".74",
+      ".34",
+      ".54",
+      ".46",
+      ""
+     ]
+    ],
+    "claim": "The analysis of all HTMT values indicates that all values are well below the conservative threshold of 0.85"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: A -> I",
+     "beta": ".245",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H2: PU -> I",
+     "beta": ".159",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H3: PEOU -> I",
+     "beta": ".147",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H4: C -> I",
+     "beta": ".177",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H5: CS -> I",
+     "beta": ".081",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H6: RF -> I",
+     "beta": "-.058",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H7: IC -> I",
+     "beta": ".113",
+     "se": null,
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H8: TMS -> I",
+     "beta": ".210",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H8a: A * TMS -> I",
+     "beta": "-.052",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H8b: PU * TMS -> I",
+     "beta": "-.034",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H8c: PEOU * TMS -> I",
+     "beta": ".004",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "H8d: C * TMS -> I",
+     "beta": "-.077",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 Model A (*** p<.001; ** p<.01; * p<.05; NS)"
+    },
+    {
+     "path": "Model B: PU -> I (direct)",
+     "beta": ".180",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.103, .258]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: PU -> A -> I (indirect via Attitude)",
+     "beta": ".048",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.016, .086]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: PEOU -> I (direct)",
+     "beta": ".135",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.035, .245]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: PEOU -> A -> I (indirect via Attitude)",
+     "beta": ".036",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.014, .067]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: C -> I (direct)",
+     "beta": ".152",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.011, .278]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: C -> A -> I (indirect via Attitude)",
+     "beta": ".060",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.029, .101]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: CS -> I (direct)",
+     "beta": ".087",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.021, .157]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: CS -> A -> I (indirect via Attitude)",
+     "beta": ".015",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[-.001, .035]",
+     "supported": "No",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: RF -> I (direct)",
+     "beta": "-.055",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[-.157, .055]",
+     "supported": "No",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: RF -> A -> I (indirect via Attitude)",
+     "beta": ".012",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[-.004, .033]",
+     "supported": "No",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: IC -> I (direct)",
+     "beta": ".161",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.084, .237]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: IC -> A -> I (indirect via Attitude)",
+     "beta": "-.011",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[-.028, .003]",
+     "supported": "No",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: TMS -> I (direct)",
+     "beta": ".216",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.115, .313]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model B: TMS -> A -> I (indirect via Attitude)",
+     "beta": ".053",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[.017, .103]",
+     "supported": "Yes",
+     "where": "Table 6"
+    },
+    {
+     "path": "Model C: PEOU -> PU -> A -> I (direct)",
+     "beta": ".135",
+     "se": null,
+     "t": "2.546",
+     "p": "**",
+     "ci": null,
+     "supported": "Direct Only (No Serial Mediation)",
+     "where": "Table 7"
+    },
+    {
+     "path": "Model C: PEOU -> PU -> A -> I (serial indirect)",
+     "beta": ".008",
+     "se": null,
+     "t": "1.713",
+     "p": "NS",
+     "ci": null,
+     "supported": "Direct Only (No Serial Mediation)",
+     "where": "Table 7"
+    },
+    {
+     "path": "Model C: C -> PU -> A -> I (direct)",
+     "beta": ".152",
+     "se": null,
+     "t": "2.277",
+     "p": "*",
+     "ci": null,
+     "supported": "Complementary (Partial Mediation)",
+     "where": "Table 7"
+    },
+    {
+     "path": "Model C: C -> PU -> A -> I (serial indirect)",
+     "beta": ".015",
+     "se": null,
+     "t": "2.290",
+     "p": "*",
+     "ci": null,
+     "supported": "Complementary (Partial Mediation)",
+     "where": "Table 7"
+    },
+    {
+     "path": "Model C: TMS -> PU -> A -> I (direct)",
+     "beta": ".323",
+     "se": null,
+     "t": "4.521",
+     "p": "***",
+     "ci": null,
+     "supported": "Complementary (Partial Mediation)",
+     "where": "Table 7"
+    },
+    {
+     "path": "Model C: TMS -> PU -> A -> I (serial indirect)",
+     "beta": ".015",
+     "se": null,
+     "t": "2.363",
+     "p": "**",
+     "ci": null,
+     "supported": "Complementary (Partial Mediation)",
+     "where": "Table 7"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "I (Model B)",
+     "value": "73%"
+    },
+    {
+     "construct": "A (Model B)",
+     "value": "70%"
+    }
+   ]
+  }
+ ],
+ "notes": "Tables are images (transcribed visually; clear print). Item wording exists in Table 9 (Survey Questionnaire, image) not transcribed (wording null). HTMT 'well below 0.85' but I-A .83, TMS-I .81 near. Table 4 has no t or exact p (stars only). Table 7: TMS serial indirect t=2.363 marked ** (p<.01) - inconsistent (t 2.36 -> p≈.018). Model B Table 6 IC indirect −.011. CMB not assessed (only VIF 1.76-3.70 for collinearity). R2 Model A not found; Model B R2 73% (I), 70% (A)."
+}

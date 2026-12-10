@@ -1,0 +1,747 @@
+{
+ "rec": "375",
+ "status": "ok",
+ "source": "https://journals.vilniustech.lt/index.php/JCEM/article/view/28725/13710 (OJS pdf.js viewer; text layer via viewer API)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "82",
+     "where": "method p.998",
+     "quote": "Of the 128 questionnaires distributed, 82 were retained as valid"
+    }
+   ],
+   "software": "IBM SPSS Statistics; SmartPLS version 4.1.1.1",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (27.68%) and full collinearity VIF 1.000–1.847 (Kock, 2015a)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.780"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.634"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.786"
+      }
+     ],
+     "alpha": "0.578",
+     "cr": "0.779",
+     "rho_a": null,
+     "ave": "0.543",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": "0.624"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": "0.775"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": "0.722"
+      }
+     ],
+     "alpha": "0.509",
+     "cr": "0.751",
+     "rho_a": null,
+     "ave": "0.504",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Attitude",
+     "abbr": "AT",
+     "items": [
+      {
+       "code": "AT1",
+       "wording": null,
+       "loading": "0.794"
+      },
+      {
+       "code": "AT2",
+       "wording": null,
+       "loading": "0.781"
+      },
+      {
+       "code": "AT3",
+       "wording": null,
+       "loading": "0.740"
+      }
+     ],
+     "alpha": "0.661",
+     "cr": "0.816",
+     "rho_a": null,
+     "ave": "0.596",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Intention to use",
+     "abbr": "IU",
+     "items": [
+      {
+       "code": "IU1",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "IU2",
+       "wording": null,
+       "loading": "0.590"
+      },
+      {
+       "code": "IU3",
+       "wording": null,
+       "loading": "0.784"
+      }
+     ],
+     "alpha": "0.610",
+     "cr": "0.789",
+     "rho_a": null,
+     "ave": "0.560",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Trust",
+     "abbr": "TRU",
+     "items": [
+      {
+       "code": "TRU1",
+       "wording": null,
+       "loading": "0.808"
+      },
+      {
+       "code": "TRU2",
+       "wording": null,
+       "loading": "0.861"
+      },
+      {
+       "code": "TRU3",
+       "wording": null,
+       "loading": "0.861"
+      }
+     ],
+     "alpha": "0.798",
+     "cr": "0.881",
+     "rho_a": null,
+     "ave": "0.712",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Usage experience (LE)",
+     "abbr": "LE",
+     "items": [
+      {
+       "code": "LE1",
+       "wording": null,
+       "loading": "0.687"
+      },
+      {
+       "code": "LE2",
+       "wording": null,
+       "loading": "0.793"
+      },
+      {
+       "code": "LE3",
+       "wording": null,
+       "loading": "0.813"
+      },
+      {
+       "code": "LE4",
+       "wording": null,
+       "loading": "0.824"
+      }
+     ],
+     "alpha": "0.790",
+     "cr": "0.862",
+     "rho_a": null,
+     "ave": "0.610",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Information quality",
+     "abbr": "IQ",
+     "items": [
+      {
+       "code": "IQ1",
+       "wording": null,
+       "loading": "0.808"
+      },
+      {
+       "code": "IQ2",
+       "wording": null,
+       "loading": "0.594"
+      },
+      {
+       "code": "IQ3",
+       "wording": null,
+       "loading": "0.818"
+      }
+     ],
+     "alpha": "0.600",
+     "cr": "0.788",
+     "rho_a": null,
+     "ave": "0.559",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "System quality",
+     "abbr": "SQ",
+     "items": [
+      {
+       "code": "SQ1",
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": "SQ2",
+       "wording": null,
+       "loading": "0.748"
+      },
+      {
+       "code": "SQ3",
+       "wording": null,
+       "loading": "0.714"
+      }
+     ],
+     "alpha": "0.635",
+     "cr": "0.802",
+     "rho_a": null,
+     "ave": "0.575",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Perceived substitution crisis (PSC)",
+     "abbr": "PSC",
+     "items": [
+      {
+       "code": "PSC1",
+       "wording": null,
+       "loading": "0.824"
+      },
+      {
+       "code": "PSC2",
+       "wording": null,
+       "loading": "0.934"
+      }
+     ],
+     "alpha": "0.724",
+     "cr": "0.873",
+     "rho_a": null,
+     "ave": "0.776",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    },
+    {
+     "name": "Job specialization (JS)",
+     "abbr": "JS",
+     "items": [
+      {
+       "code": "JS1",
+       "wording": null,
+       "loading": "0.800"
+      },
+      {
+       "code": "JS2",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "JS3",
+       "wording": null,
+       "loading": "0.799"
+      }
+     ],
+     "alpha": "0.773",
+     "cr": "0.864",
+     "rho_a": null,
+     "ave": "0.680",
+     "where": "Table 2 p.1000 (pdf text layer, interleaved with body text)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 3 p.1001",
+    "labels": [
+     "AT",
+     "IQ",
+     "IU",
+     "JS",
+     "LE",
+     "PEOU",
+     "PSC",
+     "PU",
+     "SQ",
+     "TRU"
+    ],
+    "matrix": [
+     [
+      "0.772",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.500",
+      "0.747",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.542",
+      "0.399",
+      "0.748",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.293",
+      "0.293",
+      "0.370",
+      "0.825",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.404",
+      "0.428",
+      "0.568",
+      "0.424",
+      "0.781",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.540",
+      "0.535",
+      "0.493",
+      "0.262",
+      "0.416",
+      "0.710",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "–0.020",
+      "–0.166",
+      "–0.146",
+      "–0.150",
+      "–0.028",
+      "–0.120",
+      "0.881",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.654",
+      "0.350",
+      "0.448",
+      "0.262",
+      "0.264",
+      "0.397",
+      "–0.029",
+      "0.737",
+      "",
+      ""
+     ],
+     [
+      "0.443",
+      "0.635",
+      "0.446",
+      "0.303",
+      "0.380",
+      "0.548",
+      "–0.127",
+      "0.344",
+      "0.758",
+      ""
+     ],
+     [
+      "0.526",
+      "0.671",
+      "0.443",
+      "0.298",
+      "0.368",
+      "0.417",
+      "–0.176",
+      "0.452",
+      "0.531",
+      "0.844"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "the square root of each construct’s AVE is greater than its correlation coefficients with other constructs, indicating good discriminant validity among the constructs."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 3",
+    "labels": [
+     "AT",
+     "IQ",
+     "IU",
+     "JS",
+     "LE",
+     "PEOU",
+     "PSC",
+     "PU",
+     "SQ",
+     "TRU"
+    ],
+    "matrix": [
+     [
+      "0.772",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.500",
+      "0.747",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.542",
+      "0.399",
+      "0.748",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.293",
+      "0.293",
+      "0.370",
+      "0.825",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.404",
+      "0.428",
+      "0.568",
+      "0.424",
+      "0.781",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.540",
+      "0.535",
+      "0.493",
+      "0.262",
+      "0.416",
+      "0.710",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "–0.020",
+      "–0.166",
+      "–0.146",
+      "–0.150",
+      "–0.028",
+      "–0.120",
+      "0.881",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.654",
+      "0.350",
+      "0.448",
+      "0.262",
+      "0.264",
+      "0.397",
+      "–0.029",
+      "0.737",
+      "",
+      ""
+     ],
+     [
+      "0.443",
+      "0.635",
+      "0.446",
+      "0.303",
+      "0.380",
+      "0.548",
+      "–0.127",
+      "0.344",
+      "0.758",
+      ""
+     ],
+     [
+      "0.526",
+      "0.671",
+      "0.443",
+      "0.298",
+      "0.368",
+      "0.417",
+      "–0.176",
+      "0.452",
+      "0.531",
+      "0.844"
+     ]
+    ],
+    "note": "lower triangle; diagonal sqrtAVE; minus sign printed as en-dash"
+   },
+   "paths": [
+    {
+     "path": "H1: PEOU -> PU",
+     "beta": "0.245",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.083(*); two-tailed 0.166(ns)",
+     "ci": null,
+     "supported": "Weak directional support",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H7: IQ -> PU",
+     "beta": "0.122",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.168(ns); two-tailed 0.336(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H10: SQ -> PU",
+     "beta": "0.106",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.275(ns); two-tailed 0.551(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H13: LE -> PU",
+     "beta": "0.069",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.243(ns); two-tailed 0.487(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H2: PEOU -> AT",
+     "beta": "0.333",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.000(***); two-tailed 0.000(***)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H3: PU -> AT",
+     "beta": "0.522",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.000(***); two-tailed 0.000(***)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H4: AT -> IU",
+     "beta": "0.403",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.003(**); two-tailed 0.006(**)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H5: PSC -> IU",
+     "beta": "–0.111",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.187(ns); two-tailed 0.374(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H6: TRU -> IU",
+     "beta": "0.175",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.097(*); two-tailed 0.194(ns)",
+     "ci": null,
+     "supported": "Weak directional support",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H16: JS×PSC -> IU",
+     "beta": "0.106",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.239(ns); two-tailed 0.479(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H8: IQ -> PEOU",
+     "beta": "0.256",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.012(**); two-tailed 0.025(**)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H11: SQ -> PEOU",
+     "beta": "0.314",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.007(**); two-tailed 0.013(**)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H14: LE -> PEOU",
+     "beta": "0.187",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.036(**); two-tailed 0.072(*)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H9: IQ -> TRU",
+     "beta": "0.534",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.000(***); two-tailed 0.000(***)",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H12: SQ -> TRU",
+     "beta": "0.162",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.091(*); two-tailed 0.182(ns)",
+     "ci": null,
+     "supported": "Weak directional support",
+     "where": "Table 4 p.1002"
+    },
+    {
+     "path": "H15: LE -> TRU",
+     "beta": "0.078",
+     "se": null,
+     "t": null,
+     "p": "one-tailed 0.224(ns); two-tailed 0.447(ns)",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 p.1002"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AT",
+     "value": "0.521"
+    },
+    {
+     "construct": "TRU",
+     "value": "0.473"
+    },
+    {
+     "construct": "PEOU",
+     "value": "0.387"
+    },
+    {
+     "construct": "IU",
+     "value": "0.377"
+    },
+    {
+     "construct": "PU",
+     "value": "0.195"
+    }
+   ]
+  }
+ ],
+ "notes": "Several alphas < 0.70 (PU .578, PEOU .509). One-tailed tests at 0.10. SRMR 0.101. Q2: AT .234, TRU .418, PEOU .305, IU .167, PU .073. Items in Appendix A (Table A1) not read. Table 2 recovered from interleaved two-column text layer; row assignments by construct order. Small N=82."
+}

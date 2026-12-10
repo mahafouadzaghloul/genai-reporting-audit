@@ -1,0 +1,330 @@
+{
+ "rec": "629",
+ "status": "ok",
+ "source": "https://dl.acm.org/doi/10.1145/3652154 (html; DOM table text; Cloudflare check auto-passed after waiting, nothing solved)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "184",
+     "where": "6.1.2",
+     "quote": "This left us with 184 valid and complete responses"
+    }
+   ],
+   "software": "SmartPLS (4.0.9.5)",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Compatibility Factors",
+     "abbr": "CF",
+     "items": [
+      {
+       "code": "CF2",
+       "wording": "I think that using a LLM fits well with the way I like to work.",
+       "loading": "0.896"
+      },
+      {
+       "code": "CF3",
+       "wording": "Using a LLM fits into my work style.",
+       "loading": "0.856"
+      },
+      {
+       "code": "CF5",
+       "wording": "I have the knowledge necessary to use LLMs.",
+       "loading": "0.775"
+      },
+      {
+       "code": "CF6",
+       "wording": "Given the resources, opportunities, and knowledge it takes to use the LLMs, it would be easy for me to use LLMs.",
+       "loading": "0.811"
+      }
+     ],
+     "alpha": "0.856",
+     "cr": "0.902",
+     "rho_a": "0.866",
+     "ave": "0.699",
+     "where": "Table 11 (rel.; DOM table 10) + Table 12 cross-loadings diagonal (DOM table 11) + Appendix items"
+    },
+    {
+     "name": "Intention to Use",
+     "abbr": "IU",
+     "items": [
+      {
+       "code": "IU1",
+       "wording": "I intend to use LLMs more extensively in the next months.",
+       "loading": "0.935"
+      },
+      {
+       "code": "IU2",
+       "wording": "I predict I would use LLMs more extensively in the next months.",
+       "loading": "0.945"
+      },
+      {
+       "code": "IU3",
+       "wording": "I plan to use LLM more extensively in the next months.",
+       "loading": "0.951"
+      }
+     ],
+     "alpha": "0.939",
+     "cr": "0.961",
+     "rho_a": "0.941",
+     "ave": "0.891",
+     "where": "Table 11 (rel.; DOM table 10) + Table 12 cross-loadings diagonal (DOM table 11) + Appendix items"
+    },
+    {
+     "name": "Personal and Environmental Factors",
+     "abbr": "PEF",
+     "items": [
+      {
+       "code": "PEF4",
+       "wording": "My organization provides the necessary resources for using LLMs effectively.",
+       "loading": "0.811"
+      },
+      {
+       "code": "PEF5",
+       "wording": "My organization offers sufficient training sessions to enhance our skills in using LLMs.",
+       "loading": "0.838"
+      },
+      {
+       "code": "PEF6",
+       "wording": "My organization encourages the use of LLMs in our daily work.",
+       "loading": "0.892"
+      },
+      {
+       "code": "PEF7",
+       "wording": "I feel that there is top management support in my organization for using LLMs.",
+       "loading": "0.867"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.914",
+     "rho_a": "0.905",
+     "ave": "0.727",
+     "where": "Table 11 (rel.; DOM table 10) + Table 12 cross-loadings diagonal (DOM table 11) + Appendix items"
+    },
+    {
+     "name": "Perceptions about the Technology",
+     "abbr": "PT",
+     "items": [
+      {
+       "code": "PT1",
+       "wording": "Using LLMs in my job enables me to accomplish tasks more quickly.",
+       "loading": "0.841"
+      },
+      {
+       "code": "PT11",
+       "wording": "Using LLMs would enable me to accomplish tasks more quickly.",
+       "loading": "0.855"
+      },
+      {
+       "code": "PT12",
+       "wording": "Using LLMs would improve the quality of work I do.",
+       "loading": "0.703"
+      },
+      {
+       "code": "PT13",
+       "wording": "Using LLMs would make it easier to do my job.",
+       "loading": "0.856"
+      },
+      {
+       "code": "PT14",
+       "wording": "Using LLMs would enhance my effectiveness on the job.",
+       "loading": "0.851"
+      },
+      {
+       "code": "PT2",
+       "wording": "Using LLMs would improve my job performance.",
+       "loading": "0.827"
+      },
+      {
+       "code": "PT3",
+       "wording": "Using LLMs in my job would increase my productivity.",
+       "loading": "0.854"
+      },
+      {
+       "code": "PT4",
+       "wording": "Using LLMs would enhance my effectiveness on the job.",
+       "loading": "0.874"
+      },
+      {
+       "code": "PT6",
+       "wording": "I would find LLMs useful in my job.",
+       "loading": "0.866"
+      },
+      {
+       "code": "PT7",
+       "wording": "I would find LLMs easy to use.",
+       "loading": "0.727"
+      }
+     ],
+     "alpha": "0.948",
+     "cr": "0.956",
+     "rho_a": "0.950",
+     "ave": "0.685",
+     "where": "Table 11 (rel.; DOM table 10) + Table 12 cross-loadings diagonal (DOM table 11) + Appendix items"
+    },
+    {
+     "name": "Social Factors",
+     "abbr": "SF",
+     "items": [
+      {
+       "code": "SF1",
+       "wording": "People who influence my behaviour think that I should use LLMs.",
+       "loading": "0.929"
+      },
+      {
+       "code": "SF2",
+       "wording": "People who are important to me think that I should use LLMs.",
+       "loading": "0.955"
+      }
+     ],
+     "alpha": "0.875",
+     "cr": "0.940",
+     "rho_a": "0.906",
+     "ave": "0.887",
+     "where": "Table 11 (rel.; DOM table 10) + Table 12 cross-loadings diagonal (DOM table 11) + Appendix items"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 10 'HTMT of the model' (DOM table 9)",
+    "labels": [
+     "Compatibility Factors (CF)",
+     "Intention to Use (IU)",
+     "Personal and Environmental Factors (PEF)",
+     "Perceptions about the Technology (PT)",
+     "Social Factors (SF)"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.756",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.372",
+      "0.272",
+      "",
+      ""
+     ],
+     [
+      "0.848",
+      "0.633",
+      "0.338",
+      ""
+     ],
+     [
+      "0.403",
+      "0.371",
+      "0.441",
+      "0.437"
+     ]
+    ],
+    "claim": "The HTMT values should ideally be below 0.90. Table 10 reveals that all coefficients fall beneath the pre-defined threshold, which suggests that every construct in the model represents a distinct phenomenon."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PT -> IU",
+     "beta": "0.155",
+     "se": "0.122",
+     "t": "1.271",
+     "p": "0.204",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.150); support from findings table"
+    },
+    {
+     "path": "H2: PT -> CF",
+     "beta": "0.766",
+     "se": "0.047",
+     "t": "16.405",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.766); support from findings table"
+    },
+    {
+     "path": "H3: CF -> IU",
+     "beta": "0.536",
+     "se": "0.090",
+     "t": "5.936",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.537); support from findings table"
+    },
+    {
+     "path": "H4: PT -> SF",
+     "beta": "0.405",
+     "se": "0.076",
+     "t": "5.346",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.408); support from findings table"
+    },
+    {
+     "path": "H5: SF -> IU",
+     "beta": "0.087",
+     "se": "0.064",
+     "t": "1.373",
+     "p": "0.170",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.090); support from findings table"
+    },
+    {
+     "path": "H6: PEF -> IU",
+     "beta": "–0.004",
+     "se": "0.056",
+     "t": "0.064",
+     "p": "0.949",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "path table (DOM table 12; bootstrap mean –0.004); support from findings table"
+    },
+    {
+     "path": "H7: PEF -> PT",
+     "beta": "0.313",
+     "se": "0.072",
+     "t": "4.313",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "path table (DOM table 12; bootstrap mean 0.317); support from findings table"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Compatibility Factors",
+     "value": "0.587"
+    },
+    {
+     "construct": "Intention to Use",
+     "value": "0.489"
+    },
+    {
+     "construct": "Personal and Environmental Factors",
+     "value": "0.098"
+    },
+    {
+     "construct": "Social Factors",
+     "value": "0.164"
+    }
+   ]
+  }
+ ],
+ "notes": "Captions not captured by DOM extraction; table identification by content and text ('Table 10 ... HTMT of the model'). rho_c recorded as cr. R2 table lists 'Personal and Environmental Factors' (exogenous; PEF is a predictor only) and omits PT (endogenous via H7) - likely mislabel. f2 table: PT->CF 1.426, CF->IU 0.225?? (f2 matrix: CF row IU col 0.225; findings text says CF->IU effect size 0.66 - matches total effects table 0.646 rather than f2) - inconsistency between findings text and f2 table. Q2predict values 0.73-0.76 with MAE ~1 and RMSE <0.09 (odd). Items with (*) in appendix removed (PT5,8,9,10,15; CF1,4; SF3,4; PEF1-3). PT13 wording identical to removed PT5; PT14 identical to PT4. No CMB statistics found. Text says 'propensity to experiment' influences PT but all innovativeness items (PEF1-3) were dropped."
+}

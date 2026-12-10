@@ -1,0 +1,339 @@
+{
+ "rec": "328",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-328X/16/10/1827 (html DOM tables + figure images g003-g005 screenshots)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "201",
+     "where": "results",
+     "quote": "A final sample of 201 participants was used for data analysis"
+    }
+   ],
+   "software": "SPSS v31; jamovi v2.7.6.0 semlj (lavaan 0.6.19); R mice",
+   "method": "CB-SEM (lavaan, FIML)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [],
+     "alpha": "0.956",
+     "cr": "0.957",
+     "rho_a": null,
+     "ave": "0.788",
+     "where": "Table 3 (N 198; sqrtAVE 0.888)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [],
+     "alpha": "0.930",
+     "cr": "0.931",
+     "rho_a": null,
+     "ave": "0.693",
+     "where": "Table 3 (N 189; sqrtAVE 0.832)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [],
+     "alpha": "0.796",
+     "cr": "0.815",
+     "rho_a": null,
+     "ave": "0.597",
+     "where": "Table 3 (N 130; sqrtAVE 0.773)"
+    },
+    {
+     "name": "Threats to professional capabilities",
+     "abbr": "TPC",
+     "items": [],
+     "alpha": "0.931",
+     "cr": "0.932",
+     "rho_a": null,
+     "ave": "0.732",
+     "where": "Table 3 (N 194; sqrtAVE 0.856)"
+    },
+    {
+     "name": "Self-threat",
+     "abbr": "ST",
+     "items": [],
+     "alpha": "0.895",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.688",
+     "where": "Table 3 (N 197; sqrtAVE 0.829)"
+    },
+    {
+     "name": "Behavioural intention",
+     "abbr": "BI",
+     "items": [],
+     "alpha": "0.976",
+     "cr": "0.977",
+     "rho_a": null,
+     "ave": "0.934",
+     "where": "Table 3 (N 196; sqrtAVE 0.966)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "not printed",
+    "labels": [],
+    "matrix": [],
+    "diag_is": "unclear",
+    "claim": "Discriminant validity was supported by the Fornell–Larcker criterion, with each construct’s square-root AVE exceeding its correlations with all other constructs."
+   },
+   "htmt": {
+    "where": "text only",
+    "labels": [],
+    "matrix": [],
+    "claim": "All heterotrait–monotrait (HTMT) ratios fell below the conservative 0.85 threshold, with the exception of perceived usefulness and behavioural intention (0.88) ... (HTMT = 0.77)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "[Model 1] PEOU -> PU",
+     "beta": "0.28",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 1] SI -> PU",
+     "beta": "0.62",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 1] PEOU -> BI",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 1] PU -> BI",
+     "beta": "0.68",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 1] SI -> BI",
+     "beta": "0.21",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 1] BI -> Frequency of Clinical Use",
+     "beta": "0.67",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 (img/rec328_fig3_model1.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] PEOU -> PU",
+     "beta": "0.30",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] SI -> PU",
+     "beta": "0.59",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] PEOU -> BI",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] PU -> BI",
+     "beta": "0.67",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] SI -> BI",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] TPC -> BI",
+     "beta": "−0.20",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 2 TAM+TPC] BI -> Frequency of Clinical Use",
+     "beta": "0.67",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 4 (img/rec328_fig4_model2.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] PEOU -> PU",
+     "beta": "0.29",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] SI -> PU",
+     "beta": "0.59",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] PEOU -> BI",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] PU -> BI",
+     "beta": "0.69",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] SI -> BI",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] ST -> BI",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Model 3 TAM+ST] BI -> Frequency of Clinical Use",
+     "beta": "0.67",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Figure 5 (img/rec328_fig5_model3.png) (path diagram image; dashed = non-significant)"
+    },
+    {
+     "path": "[Combined model] TPC -> BI",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.35, 0.03]",
+     "supported": null,
+     "where": "text"
+    },
+    {
+     "path": "[Combined model] ST -> BI",
+     "beta": "−0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.22, 0.10]",
+     "supported": null,
+     "where": "text"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI (Model 1)",
+     "value": "0.783"
+    },
+    {
+     "construct": "BI (Model 2)",
+     "value": "0.787"
+    },
+    {
+     "construct": "BI (Model 3)",
+     "value": "0.787"
+    },
+    {
+     "construct": "frequency of clinical use (range in discussion)",
+     "value": "0.44–0.45"
+    }
+   ]
+  }
+ ],
+ "notes": "Path coefficients only in figures (no SE/p); dashed arrows = ns. Model fit Table 4: M1 χ2 693 (339) CFI .936 RMSEA .072 SRMR .079; M2 680 (338); M3 684 (338). Combined model χ2(337)=680. Construct N varies (SI 130) due to FIML/missingness. Bootstrapping 5000 for CIs (not tabulated in article)."
+}

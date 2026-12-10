@@ -1,0 +1,933 @@
+{
+ "rec": "747",
+ "status": "ok",
+ "source": "https://dl.acm.org/doi/10.1145/3725529 (html; DOM table text; Cloudflare page cleared on its own after waiting)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "188",
+     "where": "4.3/4.4",
+     "quote": "Our survey featured a varied group of 188 participants"
+    }
+   ],
+   "software": "SmartPLS",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE_1",
+       "wording": "I find the use of LLM useful in supporting my job",
+       "loading": "0.870"
+      },
+      {
+       "code": "PE_2",
+       "wording": "Using LLMs to support my job increases my productivity",
+       "loading": "0.915"
+      },
+      {
+       "code": "PE_3",
+       "wording": "Using LLMs to support my job helps me accomplish things more quickly",
+       "loading": "0.877"
+      },
+      {
+       "code": "PE_4",
+       "wording": "Using LLMs to support my job increases my chances of achieving things that are important to me",
+       "loading": "0.865"
+      },
+      {
+       "code": "PE_5",
+       "wording": "Using LLMs would improve the quality of work I do",
+       "loading": "0.744"
+      }
+     ],
+     "alpha": "0.908",
+     "cr": "0.932",
+     "rho_a": "0.918",
+     "ave": "0.733",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE_1",
+       "wording": "Learning how to use LLMs to support my job is easy for me",
+       "loading": "0.769"
+      },
+      {
+       "code": "EE_2",
+       "wording": "My interaction with LLMs to support my job is clear and understandable",
+       "loading": "0.814"
+      },
+      {
+       "code": "EE_3",
+       "wording": "I find LLMs easy to use in supporting my job",
+       "loading": "0.827"
+      },
+      {
+       "code": "EE_4",
+       "wording": "It is easy for me to become skillful at using LLMs to support my job",
+       "loading": "0.831"
+      },
+      {
+       "code": "EE_5",
+       "wording": "I would find LLMs flexible to interact with during my job",
+       "loading": "0.714"
+      },
+      {
+       "code": "EE_6",
+       "wording": "Using LLMs would make it easier to do my job",
+       "loading": "0.755"
+      }
+     ],
+     "alpha": "0.877",
+     "cr": "0.906",
+     "rho_a": "0.888",
+     "ave": "0.618",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC_1",
+       "wording": "I have the resources necessary to use LLMs to support my job",
+       "loading": "0.848"
+      },
+      {
+       "code": "FC_2",
+       "wording": "I have the knowledge necessary to use LLMs to support my job",
+       "loading": "0.889"
+      },
+      {
+       "code": "FC_3",
+       "wording": "LLMs are compatible with other technologies I use in my job",
+       "loading": "0.730"
+      }
+     ],
+     "alpha": "0.764",
+     "cr": "0.864",
+     "rho_a": "0.789",
+     "ave": "0.681",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI_1",
+       "wording": "People who are important to me think that I should use LLMs to support my job",
+       "loading": "0.937"
+      },
+      {
+       "code": "SI_2",
+       "wording": "People who influence my behavior think that I should use LLMs to support my job",
+       "loading": "0.951"
+      }
+     ],
+     "alpha": "0.878",
+     "cr": "0.942",
+     "rho_a": "0.887",
+     "ave": "0.891",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Habit",
+     "abbr": "HB",
+     "items": [
+      {
+       "code": "HB_1",
+       "wording": "The use of LLMs to support my job has become a habit for me",
+       "loading": "0.869"
+      },
+      {
+       "code": "HB_2",
+       "wording": "I am addicted to using LLMs to support my job",
+       "loading": "0.786"
+      },
+      {
+       "code": "HB_3",
+       "wording": "I must use LLMs to support my job",
+       "loading": "0.734"
+      },
+      {
+       "code": "HB_4",
+       "wording": "Using LLMs to support my job has become natural to me",
+       "loading": "0.876"
+      }
+     ],
+     "alpha": "0.836",
+     "cr": "0.890",
+     "rho_a": "0.860",
+     "ave": "0.670",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Hedonic Motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM_1",
+       "wording": "Using LLMs to support my job is fun",
+       "loading": "0.933"
+      },
+      {
+       "code": "HM_2",
+       "wording": "Using LLMs to support my job is enjoyable",
+       "loading": "0.933"
+      },
+      {
+       "code": "HM_3",
+       "wording": "Using LLMs to support my job is entertaining",
+       "loading": "0.858"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.934",
+     "rho_a": "0.905",
+     "ave": "0.826",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI_1",
+       "wording": "I intend to continue using LLMs to support my job in the future",
+       "loading": "0.889"
+      },
+      {
+       "code": "BI_2",
+       "wording": "I will always try to use LLMs to support my job",
+       "loading": "0.905"
+      },
+      {
+       "code": "BI_3",
+       "wording": "I plan to continue to use LLMs to support my job frequently",
+       "loading": "0.936"
+      }
+     ],
+     "alpha": "0.897",
+     "cr": "0.936",
+     "rho_a": "0.897",
+     "ave": "0.829",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Long Term Orientation",
+     "abbr": "LTO",
+     "items": [
+      {
+       "code": "LTO_2",
+       "wording": "Going on resolutely in spite of opposition (Persistence)",
+       "loading": "0.927"
+      },
+      {
+       "code": "LTO_4",
+       "wording": "Long-term planning",
+       "loading": "0.668"
+      }
+     ],
+     "alpha": "0.507",
+     "cr": "0.785",
+     "rho_a": "0.663",
+     "ave": "0.653",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Masculinity",
+     "abbr": "MAS",
+     "items": [
+      {
+       "code": "MAS_1",
+       "wording": "It is more important for men to have a professional career than it is for women.",
+       "loading": "0.796"
+      },
+      {
+       "code": "MAS_2",
+       "wording": "Men usually solve problems with logical analysis; women usually solve problems with intuition.",
+       "loading": "0.933"
+      },
+      {
+       "code": "MAS_3",
+       "wording": "Solving difficult problems usually requires an active, forcible approach, which is typical of men.",
+       "loading": "0.797"
+      }
+     ],
+     "alpha": "0.830",
+     "cr": "0.881",
+     "rho_a": "0.987",
+     "ave": "0.713",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Power Distance",
+     "abbr": "PDI",
+     "items": [
+      {
+       "code": "PDI_1",
+       "wording": "People in higher positions should make most decisions without consulting people in lower positions.",
+       "loading": "0.900"
+      },
+      {
+       "code": "PDI_2",
+       "wording": "People in higher positions should not ask the opinions of people in lower positions too frequently.",
+       "loading": "0.815"
+      },
+      {
+       "code": "PDI_4",
+       "wording": "People in lower positions should not disagree with decisions by people in higher positions.",
+       "loading": "0.787"
+      }
+     ],
+     "alpha": "0.788",
+     "cr": "0.873",
+     "rho_a": "0.853",
+     "ave": "0.698",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Uncertainty Avoidance",
+     "abbr": "UAI",
+     "items": [
+      {
+       "code": "UAI_2",
+       "wording": "It is important to closely follow instructions and procedures.",
+       "loading": "0.920"
+      },
+      {
+       "code": "UAI_5",
+       "wording": "Instructions for operations are important.",
+       "loading": "0.811"
+      }
+     ],
+     "alpha": "0.682",
+     "cr": "0.858",
+     "rho_a": "0.758",
+     "ave": "0.753",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Collectivism",
+     "abbr": "COL",
+     "items": [
+      {
+       "code": "COL_2",
+       "wording": "Individuals should stick with the group even through difficulties.",
+       "loading": "0.634"
+      },
+      {
+       "code": "COL_3",
+       "wording": "Group welfare is more important than individual rewards.",
+       "loading": "0.879"
+      },
+      {
+       "code": "COL_4",
+       "wording": "Group success is more important than individual success.",
+       "loading": "0.913"
+      },
+      {
+       "code": "COL_6",
+       "wording": "Group loyalty should be encouraged even if individual goals suffer.",
+       "loading": "0.723"
+      }
+     ],
+     "alpha": "0.813",
+     "cr": "0.871",
+     "rho_a": "0.942",
+     "ave": "0.633",
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    },
+    {
+     "name": "Use Behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "UB",
+       "wording": "(frequency of LLM use; single indicator)",
+       "loading": "1.000"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Outer loadings tables (UTAUT2 & cultural) + Internal consistency table (rho_c as cr) + Items appendix"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "HTMT for Discriminant Validity table (DOM table 10)",
+    "labels": [
+     "COL",
+     "EE",
+     "FC",
+     "HB",
+     "HM",
+     "LTO",
+     "MAS",
+     "PE",
+     "PD",
+     "SI",
+     "UA",
+     "UB",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.089",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.092",
+      "0.803",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.090",
+      "0.572",
+      "0.392",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.084",
+      "0.536",
+      "0.282",
+      "0.533",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.079",
+      "0.253",
+      "0.166",
+      "0.155",
+      "0.327",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.141",
+      "0.079",
+      "0.047",
+      "0.132",
+      "0.069",
+      "0.164",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.097",
+      "0.791",
+      "0.544",
+      "0.753",
+      "0.607",
+      "0.201",
+      "0.083",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.136",
+      "0.223",
+      "0.149",
+      "0.117",
+      "0.307",
+      "0.072",
+      "0.363",
+      "0.258",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.069",
+      "0.424",
+      "0.360",
+      "0.564",
+      "0.362",
+      "0.147",
+      "0.054",
+      "0.579",
+      "0.136",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.344",
+      "0.117",
+      "0.124",
+      "0.063",
+      "0.052",
+      "0.557",
+      "0.097",
+      "0.049",
+      "0.148",
+      "0.072",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.132",
+      "0.499",
+      "0.424",
+      "0.587",
+      "0.305",
+      "0.057",
+      "0.057",
+      "0.530",
+      "0.204",
+      "0.365",
+      "0.025",
+      "",
+      ""
+     ],
+     [
+      "0.070",
+      "0.671",
+      "0.453",
+      "0.730",
+      "0.591",
+      "0.189",
+      "0.083",
+      "0.817",
+      "0.234",
+      "0.439",
+      "0.058",
+      "0.554",
+      ""
+     ]
+    ],
+    "claim": "Most of the HTMT values fall beneath the threshold of 0.85, and some are slightly above it. We used SmartPLS to run a bootstrapping procedure with 10,000 subsamples, one-tailed as the test type, and a 0.05 significance level; also in this case, all the values fall beneath the thresholds."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H2: EE -> BI",
+     "beta": "0.087",
+     "se": "0.081",
+     "t": "1.074",
+     "p": "0.283",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.097; significance '')"
+    },
+    {
+     "path": "H6b: FC -> UB",
+     "beta": "0.173",
+     "se": "0.062",
+     "t": "2.799",
+     "p": "0.005",
+     "ci": null,
+     "supported": "Supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.174; significance '**')"
+    },
+    {
+     "path": "H6a: FC -> BI",
+     "beta": "0.008",
+     "se": "0.067",
+     "t": "0.116",
+     "p": "0.908",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.017; significance '')"
+    },
+    {
+     "path": "H7b: HB -> UB",
+     "beta": "0.378",
+     "se": "0.082",
+     "t": "4.613",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.379; significance '***')"
+    },
+    {
+     "path": "H7a: HB -> BI",
+     "beta": "0.274",
+     "se": "0.083",
+     "t": "3.292",
+     "p": "0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.260; significance '***')"
+    },
+    {
+     "path": "H5: HM -> BI",
+     "beta": "0.106",
+     "se": "0.070",
+     "t": "1.513",
+     "p": "0.130",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.115; significance '')"
+    },
+    {
+     "path": "H1: PE -> BI",
+     "beta": "0.463",
+     "se": "0.091",
+     "t": "5.060",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.441; significance '***')"
+    },
+    {
+     "path": "H3: SI -> BI",
+     "beta": "− 0.034",
+     "se": "0.057",
+     "t": "0.600",
+     "p": "0.549",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "UTAUT2 significance table (bootstrap mean − 0.024; significance '')"
+    },
+    {
+     "path": "H8: BI -> UB",
+     "beta": "0.176",
+     "se": "0.091",
+     "t": "1.940",
+     "p": "0.050",
+     "ci": null,
+     "supported": "Supported",
+     "where": "UTAUT2 significance table (bootstrap mean 0.171; significance '*')"
+    },
+    {
+     "path": "COL -> UB",
+     "beta": "− 0.098",
+     "se": "0.070",
+     "t": "1.399",
+     "p": "0.162",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.090)"
+    },
+    {
+     "path": "COL -> BI",
+     "beta": "− 0.031",
+     "se": "0.063",
+     "t": "0.491",
+     "p": "0.624",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.043)"
+    },
+    {
+     "path": "LTO -> UB",
+     "beta": "− 0.010",
+     "se": "0.079",
+     "t": "0.130",
+     "p": "0.897",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.001)"
+    },
+    {
+     "path": "LTO -> BI",
+     "beta": "0.025",
+     "se": "0.065",
+     "t": "0.381",
+     "p": "0.703",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.017)"
+    },
+    {
+     "path": "MAS -> UB",
+     "beta": "− 0.044",
+     "se": "0.079",
+     "t": "0.555",
+     "p": "0.579",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.043)"
+    },
+    {
+     "path": "MAS -> BI",
+     "beta": "− 0.039",
+     "se": "0.057",
+     "t": "0.688",
+     "p": "0.491",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.034)"
+    },
+    {
+     "path": "PDI -> UB",
+     "beta": "− 0.115",
+     "se": "0.070",
+     "t": "1.639",
+     "p": "0.101",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.122)"
+    },
+    {
+     "path": "PDI -> BI",
+     "beta": "− 0.061",
+     "se": "0.057",
+     "t": "1.056",
+     "p": "0.291",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.072)"
+    },
+    {
+     "path": "UAI -> UB",
+     "beta": "0.002",
+     "se": "0.071",
+     "t": "0.024",
+     "p": "0.981",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.001)"
+    },
+    {
+     "path": "UAI -> BI",
+     "beta": "− 0.007",
+     "se": "0.058",
+     "t": "0.113",
+     "p": "0.910",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.003)"
+    },
+    {
+     "path": "UAI × SI -> BI",
+     "beta": "− 0.067",
+     "se": "0.060",
+     "t": "1.112",
+     "p": "0.266",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.060)"
+    },
+    {
+     "path": "MAS × PE -> BI",
+     "beta": "0.021",
+     "se": "0.052",
+     "t": "0.393",
+     "p": "0.694",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.021)"
+    },
+    {
+     "path": "LTO × BI -> UB",
+     "beta": "− 0.035",
+     "se": "0.068",
+     "t": "0.515",
+     "p": "0.607",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.030)"
+    },
+    {
+     "path": "UAI × BI -> UB",
+     "beta": "− 0.021",
+     "se": "0.065",
+     "t": "0.328",
+     "p": "0.743",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.018)"
+    },
+    {
+     "path": "UAI × PE -> BI",
+     "beta": "− 0.038",
+     "se": "0.060",
+     "t": "0.642",
+     "p": "0.521",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.046)"
+    },
+    {
+     "path": "COL × SI -> BI",
+     "beta": "0.072",
+     "se": "0.068",
+     "t": "1.058",
+     "p": "0.290",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.073)"
+    },
+    {
+     "path": "COL × PE -> BI",
+     "beta": "0.058",
+     "se": "0.087",
+     "t": "0.669",
+     "p": "0.503",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.050)"
+    },
+    {
+     "path": "PDI × BI -> UB",
+     "beta": "0.022",
+     "se": "0.064",
+     "t": "0.344",
+     "p": "0.731",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.025)"
+    },
+    {
+     "path": "LTO × HM -> BI",
+     "beta": "− 0.009",
+     "se": "0.079",
+     "t": "0.117",
+     "p": "0.907",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.012)"
+    },
+    {
+     "path": "LTO × PE -> BI",
+     "beta": "− 0.067",
+     "se": "0.080",
+     "t": "0.834",
+     "p": "0.404",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.056)"
+    },
+    {
+     "path": "MAS × BI -> UB",
+     "beta": "0.062",
+     "se": "0.082",
+     "t": "0.748",
+     "p": "0.454",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.022)"
+    },
+    {
+     "path": "COL × BI -> UB",
+     "beta": "− 0.064",
+     "se": "0.074",
+     "t": "0.861",
+     "p": "0.389",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.079)"
+    },
+    {
+     "path": "COL × EE -> BI",
+     "beta": "− 0.077",
+     "se": "0.072",
+     "t": "1.067",
+     "p": "0.286",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean − 0.057)"
+    },
+    {
+     "path": "PDI × SI -> BI",
+     "beta": "− 0.009",
+     "se": "0.061",
+     "t": "0.141",
+     "p": "0.888",
+     "ci": null,
+     "supported": null,
+     "where": "Cultural moderators table (bootstrap mean 0.000)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.64"
+    },
+    {
+     "construct": "UB",
+     "value": "0.41"
+    }
+   ]
+  }
+ ],
+ "notes": "No CMB statistics found. LTO alpha 0.507 (2 items) and UAI 0.682 retained; MAS rho_A 0.987 > rho_c 0.881. HTMT PE–BI 0.817, EE–FC 0.803, EE–PE 0.791 (text: 'some are slightly above' 0.85, but none above 0.85 in table) - mismatch. HTMT labels 'PD'/'UA' rows vs PDI/UAI. BI -> UB p 0.050 marked * with t 1.940 (one-tailed tests). MAS × BI -> UB β 0.062 vs bootstrap mean 0.022. Findings table: PE->BI effect size 0.17, HB->BI 0.09, HB->UB 0.12, FC->UB 0.04, BI->UB 0.02. PLSpredict Q2predict UB .312, BI_1 .431, BI_2 .409, BI_3 .447. Pre-screen 205, main 188."
+}

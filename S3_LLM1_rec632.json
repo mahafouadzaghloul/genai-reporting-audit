@@ -1,0 +1,410 @@
+{
+ "rec": "632",
+ "status": "ok",
+ "source": "https://www.emerald.com/mscra/article/doi/10.1108/MSCRA-07-2026-0119/1405769/ (html; DOM table text + text); measurement tables only in Supplementary S1/S2 (not opened)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "200",
+     "where": "3.1 / 4.1 / abstract",
+     "quote": "we report the final valid sample (N = 200)"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test explained 6.84% of the variance; Full Collinearity Assessment inner VIFs 1.12-2.34 < 3.3 (Kock, 2015); procedural remedies",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Self-reported use behavior",
+     "abbr": "UB",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Supplementary Table S2 (not in article); text: AVE 0.63-0.75; all loadings > 0.70"
+    },
+    {
+     "name": "Mimetic pressure",
+     "abbr": "MP",
+     "items": [],
+     "alpha": null,
+     "cr": "0.89",
+     "rho_a": null,
+     "ave": null,
+     "where": "text 4.3 (ρc)"
+    },
+    {
+     "name": "Coercive pressure",
+     "abbr": "CP",
+     "items": [],
+     "alpha": null,
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": null,
+     "where": "text 4.3 (ρc)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Supplementary Table S2 (not in article)",
+    "labels": [],
+    "matrix": [],
+    "claim": "discriminant validity was confirmed as all Heterotrait-Monotrait (HTMT) ratios fell below the conservative 0.85 threshold."
+   },
+   "correlations": {
+    "where": "text 4.2 only (no matrix)",
+    "labels": [],
+    "matrix": [],
+    "note": "BI–PE r = 0.48, BI–UB r = 0.56, UB–FC r = 0.53 (all p < 0.001)"
+   },
+   "paths": [
+    {
+     "path": "H1: PE -> BI",
+     "beta": "0.530",
+     "se": "0.048",
+     "t": "11.041",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.528)"
+    },
+    {
+     "path": "H2: EE -> BI",
+     "beta": "0.282",
+     "se": "0.051",
+     "t": "5.529",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.285)"
+    },
+    {
+     "path": "H3: SI -> BI",
+     "beta": "0.453",
+     "se": "0.046",
+     "t": "9.847",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.450)"
+    },
+    {
+     "path": "H4: CP -> BI",
+     "beta": "0.050",
+     "se": "0.044",
+     "t": "1.136",
+     "p": "0.260",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 1 (sample mean 0.052)"
+    },
+    {
+     "path": "H5: MP -> BI",
+     "beta": "0.320",
+     "se": "0.049",
+     "t": "6.530",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.318)"
+    },
+    {
+     "path": "H6: BI -> UB",
+     "beta": "0.497",
+     "se": "0.052",
+     "t": "9.557",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.495)"
+    },
+    {
+     "path": "H7: FC -> UB",
+     "beta": "0.472",
+     "se": "0.050",
+     "t": "9.440",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.474)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] PE -> BI",
+     "beta": "0.582",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] PE -> BI",
+     "beta": "0.510",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] PE -> BI",
+     "beta": "0.445",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.137; MGA p β1 vs β3 0.038a)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] EE -> BI",
+     "beta": "0.142",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] EE -> BI",
+     "beta": "0.265",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] EE -> BI",
+     "beta": "0.328",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.186; MGA p β1 vs β3 0.012a)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] SI -> BI",
+     "beta": "0.430",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] SI -> BI",
+     "beta": "0.462",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] SI -> BI",
+     "beta": "0.470",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.040; MGA p β1 vs β3 0.315)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] CP -> BI",
+     "beta": "0.042",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] CP -> BI",
+     "beta": "0.065",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] CP -> BI",
+     "beta": "0.048",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.006; MGA p β1 vs β3 0.462)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] MP -> BI",
+     "beta": "0.315",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] MP -> BI",
+     "beta": "0.330",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] MP -> BI",
+     "beta": "0.310",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.005; MGA p β1 vs β3 0.485)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] BI -> UB",
+     "beta": "0.510",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] BI -> UB",
+     "beta": "0.485",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] BI -> UB",
+     "beta": "0.490",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.020; MGA p β1 vs β3 0.412)"
+    },
+    {
+     "path": "[MGA Predictive AI n=82] FC -> UB",
+     "beta": "0.245",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Contract analytics n=64] FC -> UB",
+     "beta": "0.185",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2"
+    },
+    {
+     "path": "[MGA Generative AI n=54] FC -> UB",
+     "beta": "0.110",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|β1 − β3| 0.135; MGA p β1 vs β3 0.041a)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.543"
+    },
+    {
+     "construct": "UB",
+     "value": "0.567"
+    }
+   ]
+  }
+ ],
+ "notes": "Measurement model (loadings, alpha, rho_A, CR, AVE, HTMT) only in Supplementary Table S2 - not in article; only MP ρc 0.89, CP ρc 0.88 and AVE range 0.63-0.75 in text. Software not named. Harman's single factor 6.84% of variance is implausibly low for 8 correlated constructs. Bivariate BI–PE r = 0.48 but β(PE→BI) 0.530 alongside SI 0.453, MP 0.320, EE 0.282 with R2 only 0.543 - coefficients look implausibly large jointly. MGA: FC→UB 0.245/0.185/0.110 in all three subgroups yet pooled β 0.472 (all subgroup estimates far below pooled) - inconsistent; BI→UB similar issue is minor. MGA group n sum 82+64+54 = 200. Q2 BI 0.41, UB 0.48."
+}

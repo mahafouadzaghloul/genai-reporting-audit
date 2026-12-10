@@ -1,0 +1,423 @@
+{
+ "rec": "790",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1186/s40854-025-00788-7 (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "236",
+     "where": "abstract / method",
+     "quote": "A survey yielded 236 valid responses"
+    },
+    {
+     "value": "248",
+     "where": "method",
+     "quote": "we gathered 248 survey responses"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Relative Advantage",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA1",
+       "wording": "GenAI improves operational efficiency",
+       "loading": "0.767"
+      },
+      {
+       "code": "RA2",
+       "wording": "GenAI offers better cost-effectiveness",
+       "loading": "0.827"
+      },
+      {
+       "code": "RA3",
+       "wording": "GenAI gives a competitive advantage",
+       "loading": "0.863"
+      }
+     ],
+     "alpha": "0.757",
+     "cr": "0.860",
+     "rho_a": null,
+     "ave": "0.672",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Compatibility",
+     "abbr": "CPT",
+     "items": [
+      {
+       "code": "CPT1",
+       "wording": "GenAI easily integrates with IT systems and infrastructure",
+       "loading": "0.773"
+      },
+      {
+       "code": "CPT2",
+       "wording": "GenAI fits with operational processes and workflows",
+       "loading": "0.858"
+      },
+      {
+       "code": "CPT3",
+       "wording": "GenAI aligns with your bank’s values and culture",
+       "loading": "0.855"
+      }
+     ],
+     "alpha": "0.776",
+     "cr": "0.869",
+     "rho_a": null,
+     "ave": "0.688",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Complexity",
+     "abbr": "CPL",
+     "items": [
+      {
+       "code": "CPL1",
+       "wording": "The difficulty for employees to understand the functionality of GenAI",
+       "loading": "0.822"
+      },
+      {
+       "code": "CPL2",
+       "wording": "Difficulty of the implementation process of GenAI",
+       "loading": "0.776"
+      },
+      {
+       "code": "CPL3",
+       "wording": "Difficulty in ongoing maintenance and support of GenAI systems",
+       "loading": "0.854"
+      }
+     ],
+     "alpha": "0.757",
+     "cr": "0.858",
+     "rho_a": null,
+     "ave": "0.669",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Organizational Readiness",
+     "abbr": "OR",
+     "items": [
+      {
+       "code": "OR1",
+       "wording": "Your bank is ready with available resources to implement GenAI",
+       "loading": "0.765"
+      },
+      {
+       "code": "OR2",
+       "wording": "Your bank has the technical infrastructure to support the implementation of GenAI",
+       "loading": "0.809"
+      },
+      {
+       "code": "OR3",
+       "wording": "Your bank’s staff and departments are ready to adapt to the changes GenAI will bring",
+       "loading": "0.837"
+      }
+     ],
+     "alpha": "0.729",
+     "cr": "0.846",
+     "rho_a": null,
+     "ave": "0.647",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Firm Size",
+     "abbr": "FS",
+     "items": [
+      {
+       "code": "FS1",
+       "wording": "Your bank’s size provides sufficient financial resources to adopt GenAI",
+       "loading": "0.796"
+      },
+      {
+       "code": "FS2",
+       "wording": "Your bank’s size provides sufficient human resources for GenAI",
+       "loading": "0.818"
+      },
+      {
+       "code": "FS3",
+       "wording": "The size of your bank facilitates scaling up the use of GenAI",
+       "loading": "0.814"
+      }
+     ],
+     "alpha": "0.737",
+     "cr": "0.851",
+     "rho_a": null,
+     "ave": "0.655",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Competitive Pressure",
+     "abbr": "CP",
+     "items": [
+      {
+       "code": "CP1",
+       "wording": "Competitive pressure from other banks drives the adoption of GenAI",
+       "loading": "0.785"
+      },
+      {
+       "code": "CP2",
+       "wording": "The adoption of GenAI is becoming a standard practice in the banking industry",
+       "loading": "0.869"
+      },
+      {
+       "code": "CP3",
+       "wording": "Pressure from customers to adopt cutting-edge technologies like GenAI",
+       "loading": "0.854"
+      }
+     ],
+     "alpha": "0.786",
+     "cr": "0.875",
+     "rho_a": null,
+     "ave": "0.701",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Government Support",
+     "abbr": "GS",
+     "items": [
+      {
+       "code": "GS1",
+       "wording": "The current regulatory environment supports the adoption of GenAI",
+       "loading": "0.827"
+      },
+      {
+       "code": "GS2",
+       "wording": "The government provides incentives/policies encouraging the adoption of GenAI",
+       "loading": "0.874"
+      },
+      {
+       "code": "GS3",
+       "wording": "Government initiatives and infrastructure support the integration of GenAI",
+       "loading": "0.880"
+      }
+     ],
+     "alpha": "0.825",
+     "cr": "0.895",
+     "rho_a": null,
+     "ave": "0.741",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    },
+    {
+     "name": "Adoption of Generative AI",
+     "abbr": "GAIA",
+     "items": [
+      {
+       "code": "GAIA1",
+       "wording": "The extent to which your bank has already implemented GenAI",
+       "loading": "0.825"
+      },
+      {
+       "code": "GAIA2",
+       "wording": "Likelihood of your bank adopting/expanding the use of GenAI in the next two years",
+       "loading": "0.788"
+      },
+      {
+       "code": "GAIA3",
+       "wording": "Your bank's progress toward GenAI adoption is compared to other banks",
+       "loading": "0.703"
+      },
+      {
+       "code": "GAIA4",
+       "wording": "The perceived benefits of Generative AI in enhancing customer service at your bank",
+       "loading": "0.833"
+      }
+     ],
+     "alpha": "0.761",
+     "cr": "0.849",
+     "rho_a": null,
+     "ave": "0.585",
+     "where": "Table 3 (OL, CA, CR, AVE); Table 1 wording"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 5 (rows CPL..RA; columns CP..OR; CP row blank added by collector for square form)",
+    "labels": [
+     "CP",
+     "CPL",
+     "CPT",
+     "FS",
+     "GAA",
+     "GS",
+     "OR",
+     "RA"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.475",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.542",
+      "0.449",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.471",
+      "0.439",
+      "0.462",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.689",
+      "0.646",
+      "0.671",
+      "0.657",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.374",
+      "0.274",
+      "0.335",
+      "0.490",
+      "0.531",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.420",
+      "0.481",
+      "0.307",
+      "0.411",
+      "0.653",
+      "0.222",
+      "",
+      ""
+     ],
+     [
+      "0.481",
+      "0.529",
+      "0.430",
+      "0.466",
+      "0.657",
+      "0.314",
+      "0.439",
+      ""
+     ]
+    ],
+    "claim": "Thus, the HTMT ratio was used to establ[ish discriminant validity] (claim sentence truncated in extraction; all values < 0.70)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: RA -> GAIA",
+     "beta": "0.125",
+     "se": "0.050",
+     "t": "2.481",
+     "p": "0.013**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H2: CPT -> GAIA",
+     "beta": "0.195",
+     "se": "0.049",
+     "t": "3.941",
+     "p": "0.000***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H3: CPL -> GAIA",
+     "beta": "-0.125",
+     "se": "0.055",
+     "t": "2.277",
+     "p": "0.023**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H4: OR -> GAIA",
+     "beta": "0.229",
+     "se": "0.057",
+     "t": "4.036",
+     "p": "0.000***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H5: FS -> GAIA",
+     "beta": "0.106",
+     "se": "0.049",
+     "t": "2.167",
+     "p": "0.030**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H6: CP -> GAIA",
+     "beta": "0.148",
+     "se": "0.056",
+     "t": "2.671",
+     "p": "0.008***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    },
+    {
+     "path": "H7: GS -> GAIA",
+     "beta": "0.133",
+     "se": "0.048",
+     "t": "2.779",
+     "p": "0.005***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GAIA",
+     "value": "0.622"
+    },
+    {
+     "construct": "GAIA adjusted",
+     "value": "0.609"
+    }
+   ]
+  }
+ ],
+ "notes": "Software not named in text found. No CMB. Table 6 star legend '***p < 0.001, **p < 0.05' but p 0.008 and 0.005 marked *** (should be ** by legend). H3 complexity β −0.125 'Supported' (negative hypothesis presumably). HTMT label 'GAA' for GAIA. VIFs 1.251-1.504. GAIA3 wording is a comparison item; GAIA items mix implementation extent, likelihood and perceived benefits."
+}

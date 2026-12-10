@@ -1,0 +1,294 @@
+{
+ "rec": "119",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-328X/16/10/1930 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "352",
+     "where": "method",
+     "quote": "The final analytical sample comprised 352 valid responses (88.0%)."
+    },
+    {
+     "value": "304",
+     "where": "sensitivity analysis",
+     "quote": "leaving N = 304"
+    }
+   ],
+   "software": "SPSS 28.0; AMOS 27.0",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "unrotated first-component diagnostic (descriptive) + CFA-based constrained unmeasured latent method factor (ULMF)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Assessment-context AI self-efficacy",
+     "abbr": "AISE",
+     "items": [],
+     "alpha": "0.874",
+     "cr": "0.875",
+     "rho_a": null,
+     "ave": "0.637",
+     "where": "Table 1"
+    },
+    {
+     "name": "Trust in GenAI-assisted assessment",
+     "abbr": "TR",
+     "items": [],
+     "alpha": "0.826",
+     "cr": "0.826",
+     "rho_a": null,
+     "ave": "0.614",
+     "where": "Table 1"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [],
+     "alpha": "0.809",
+     "cr": "0.810",
+     "rho_a": null,
+     "ave": "0.587",
+     "where": "Table 1"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [],
+     "alpha": "0.812",
+     "cr": "0.813",
+     "rho_a": null,
+     "ave": "0.592",
+     "where": "Table 1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 1",
+    "labels": [
+     "AISE",
+     "TR",
+     "PU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "0.798",
+      "| |"
+     ],
+     [
+      "0.316 **",
+      "0.783",
+      "|"
+     ],
+     [
+      "0.206 **",
+      "0.358 **",
+      "0.766 |"
+     ],
+     [
+      "0.211 **",
+      "0.176 **",
+      "0.369 **",
+      "0.769"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "For every construct, the square root of AVE exceeded its correlations with the other constructs, and the HTMT values ranged from 0.214 to 0.455."
+   },
+   "htmt": {
+    "where": "Supplementary Tables S13–S19 (not in article)",
+    "labels": [],
+    "matrix": [],
+    "claim": "the HTMT values ranged from 0.214 to 0.455"
+   },
+   "correlations": {
+    "where": "Table 1",
+    "labels": [
+     "AISE",
+     "TR",
+     "PU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "0.798",
+      "| |"
+     ],
+     [
+      "0.316 **",
+      "0.783",
+      "|"
+     ],
+     [
+      "0.206 **",
+      "0.358 **",
+      "0.766 |"
+     ],
+     [
+      "0.211 **",
+      "0.176 **",
+      "0.369 **",
+      "0.769"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal = sqrt AVE"
+   },
+   "paths": [
+    {
+     "path": "[Model A] AISE -> TR",
+     "beta": "0.378",
+     "se": "0.055",
+     "t": "5.938",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.329; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model A] AISE -> BI",
+     "beta": "0.151",
+     "se": "0.051",
+     "t": "2.509",
+     "p": "0.012",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.128; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model A] TR -> PU",
+     "beta": "0.443",
+     "se": "0.076",
+     "t": "6.642",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.504; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model A] PU -> BI",
+     "beta": "0.414",
+     "se": "0.058",
+     "t": "6.094",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.354; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model C2] AISE -> TR",
+     "beta": "0.372",
+     "se": "0.056",
+     "t": "5.824",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.323; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model C2] AISE -> PU",
+     "beta": "0.244",
+     "se": "0.063",
+     "t": "3.857",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.242; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model C2] AISE -> BI",
+     "beta": "0.153",
+     "se": "0.056",
+     "t": "2.340",
+     "p": "0.019",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.130; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model C2] PU -> BI",
+     "beta": "0.427",
+     "se": "0.066",
+     "t": "5.574",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.366; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model C2] TR -> BI",
+     "beta": "−0.030",
+     "se": "0.072",
+     "t": "−0.413",
+     "p": "0.68",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = −0.030; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model Extended] AISE -> PU",
+     "beta": "0.094",
+     "se": "0.064",
+     "t": "1.440",
+     "p": "0.15",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = 0.093; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model Extended] TR -> BI",
+     "beta": "−0.030",
+     "se": "0.072",
+     "t": "−0.413",
+     "p": "0.68",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (B = −0.030; SE is for B; C.R. in t)"
+    },
+    {
+     "path": "[Model A] indirect: AISE -> TR -> PU -> BI",
+     "beta": "0.059",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.033, 0.098]",
+     "supported": "Significant",
+     "where": "Table 5 (bias-corrected CI; percentile CI [0.031, 0.094])"
+    },
+    {
+     "path": "[Model C2] indirect: AISE -> TR -> BI",
+     "beta": "−0.010",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.067, 0.043]",
+     "supported": "Not significant",
+     "where": "Table 5 (bias-corrected CI; percentile CI [−0.067, 0.043])"
+    },
+    {
+     "path": "[Model C2] indirect: AISE -> PU -> BI",
+     "beta": "0.088",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.041, 0.154]",
+     "supported": "Significant",
+     "where": "Table 5 (bias-corrected CI; percentile CI [0.039, 0.151])"
+    },
+    {
+     "path": "[Model C2] indirect: TR indirect − PU indirect",
+     "beta": "−0.098",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.200, −0.019]",
+     "supported": "Significant difference",
+     "where": "Table 5 (bias-corrected CI; percentile CI [−0.198, −0.018])"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Items and loadings only in Supplementary (loadings range 0.730–0.831 in text). R2 only shown in Figures 2-3 (images, not transcribed). Model fit: four-factor χ2(59)=67.075, CFI .996, TLI .994, RMSEA .020, SRMR .027. 13 core items. Means of constructs M/SD in Table 1."
+}

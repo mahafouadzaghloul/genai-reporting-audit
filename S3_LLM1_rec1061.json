@@ -1,0 +1,544 @@
+{
+ "rec": "1061",
+ "status": "ok",
+ "source": "https://www.ht.csr-pub.eu/index.php/ht/article/view/799/360 (OJS pdf.js; text layer + table images rendered from PDF pages 10,12)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "97",
+     "where": "method / table notes",
+     "quote": "Of those, 97 also completed the AI items, and models involving AI measures therefore use N = 97"
+    },
+    {
+     "value": "110",
+     "where": "method",
+     "quote": "110 completed the leadership block"
+    }
+   ],
+   "software": null,
+   "method": "regression (hierarchical moderated regression)",
+   "cmb_assessed": false,
+   "cmb_how": "acknowledged as limitation only",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Transformational leadership",
+     "abbr": "TL",
+     "items": [
+      {
+       "code": "Q2_1 – Q2_20",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".948",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 (20 items)"
+    },
+    {
+     "name": "Leader-member exchange (LMX-7)",
+     "abbr": "LMX",
+     "items": [
+      {
+       "code": "Q4–Q10",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".900",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 (7 items)"
+    },
+    {
+     "name": "Uncertainty avoidance",
+     "abbr": "UA",
+     "items": [
+      {
+       "code": "Q14_1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "Q14_2",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".562",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 (2 items)"
+    },
+    {
+     "name": "Descriptive norms",
+     "abbr": "DN",
+     "items": [
+      {
+       "code": "Q14_3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "Q14_4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": ".767",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 (2 items)"
+    },
+    {
+     "name": "Perceived reliability",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "Q14_5",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "single item"
+    },
+    {
+     "name": "Perceived ability",
+     "abbr": "PA",
+     "items": [
+      {
+       "code": "Q14_6",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "single item"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "Q14_7",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "single item"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 5",
+    "labels": [
+     "Behavioral intention (Q14_7)",
+     "Uncertainty avoidance",
+     "Descriptive norms",
+     "Perceived reliability (Q14_5)",
+     "Perceived ability (Q14_6)",
+     "Transformational leadership",
+     "Leader-member exchange (LMX-7)"
+    ],
+    "matrix": [
+     [
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-.00",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".23*",
+      ".02",
+      "–",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".19",
+      "-.16",
+      ".42**",
+      "–",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".41**",
+      "-.13",
+      ".22*",
+      ".19",
+      "–",
+      "",
+      ""
+     ],
+     [
+      "-.14",
+      "-.05",
+      ".03",
+      ".06",
+      ".15",
+      "–",
+      ""
+     ],
+     [
+      "-.19",
+      "-.04",
+      "-.02",
+      "-.02",
+      ".10",
+      ".80**",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; N = 97; *p<.05 **p<.01; M/SD: BI 4.28/0.76, UA 4.37/0.67, DN 3.34/0.78, PR 2.97/0.85, PA 3.87/0.82, TL 3.87/0.78, LMX 3.76/0.89"
+   },
+   "paths": [
+    {
+     "path": "Uncertainty avoidance -> BI (Model 1, moderator TL)",
+     "beta": "-0.008",
+     "se": "0.117",
+     "t": null,
+     "p": ".945",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (b unstandardized)"
+    },
+    {
+     "path": "TL -> BI (Model 1 with Uncertainty avoidance)",
+     "beta": "-0.138",
+     "se": "0.101",
+     "t": null,
+     "p": ".175",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "Uncertainty avoidance × TL -> BI (Model 2)",
+     "beta": "-0.050",
+     "se": "0.155",
+     "t": null,
+     "p": ".749",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; ΔR² 0.001"
+    },
+    {
+     "path": "Descriptive norms -> BI (Model 1, moderator TL)",
+     "beta": "0.224",
+     "se": "0.096",
+     "t": null,
+     "p": ".022",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (b unstandardized)"
+    },
+    {
+     "path": "TL -> BI (Model 1 with Descriptive norms)",
+     "beta": "-0.145",
+     "se": "0.098",
+     "t": null,
+     "p": ".144",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "Descriptive norms × TL -> BI (Model 2)",
+     "beta": "0.130",
+     "se": "0.146",
+     "t": null,
+     "p": ".379",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; ΔR² 0.008"
+    },
+    {
+     "path": "Perceived reliability -> BI (Model 1, moderator TL)",
+     "beta": "0.179",
+     "se": "0.090",
+     "t": null,
+     "p": ".049",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (b unstandardized)"
+    },
+    {
+     "path": "TL -> BI (Model 1 with Perceived reliability)",
+     "beta": "-0.149",
+     "se": "0.099",
+     "t": null,
+     "p": ".136",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "Perceived reliability × TL -> BI (Model 2)",
+     "beta": "0.102",
+     "se": "0.123",
+     "t": null,
+     "p": ".409",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; ΔR² 0.007"
+    },
+    {
+     "path": "Perceived ability -> BI (Model 1, moderator TL)",
+     "beta": "0.405",
+     "se": "0.086",
+     "t": null,
+     "p": "<.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (b unstandardized)"
+    },
+    {
+     "path": "TL -> BI (Model 1 with Perceived ability)",
+     "beta": "-0.202",
+     "se": "0.092",
+     "t": null,
+     "p": ".030",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6"
+    },
+    {
+     "path": "Perceived ability × TL -> BI (Model 2)",
+     "beta": "0.318",
+     "se": "0.097",
+     "t": null,
+     "p": ".002",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; ΔR² 0.082"
+    },
+    {
+     "path": "Uncertainty avoidance -> BI (Model 1, moderator LMX-7)",
+     "beta": "-0.009",
+     "se": "0.116",
+     "t": null,
+     "p": ".937",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 (b unstandardized)"
+    },
+    {
+     "path": "LMX-7 -> BI (Model 1 with Uncertainty avoidance)",
+     "beta": "-0.163",
+     "se": "0.088",
+     "t": null,
+     "p": ".066",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Uncertainty avoidance × LMX-7 -> BI (Model 2)",
+     "beta": "0.025",
+     "se": "0.143",
+     "t": null,
+     "p": ".862",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7; ΔR² 0.000"
+    },
+    {
+     "path": "Descriptive norms -> BI (Model 1, moderator LMX-7)",
+     "beta": "0.216",
+     "se": "0.096",
+     "t": null,
+     "p": ".026",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 (b unstandardized)"
+    },
+    {
+     "path": "LMX-7 -> BI (Model 1 with Descriptive norms)",
+     "beta": "-0.159",
+     "se": "0.086",
+     "t": null,
+     "p": ".066",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Descriptive norms × LMX-7 -> BI (Model 2)",
+     "beta": "0.052",
+     "se": "0.129",
+     "t": null,
+     "p": ".690",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7; ΔR² 0.002"
+    },
+    {
+     "path": "Perceived reliability -> BI (Model 1, moderator LMX-7)",
+     "beta": "0.168",
+     "se": "0.089",
+     "t": null,
+     "p": ".063",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 (b unstandardized)"
+    },
+    {
+     "path": "LMX-7 -> BI (Model 1 with Perceived reliability)",
+     "beta": "-0.159",
+     "se": "0.086",
+     "t": null,
+     "p": ".068",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Perceived reliability × LMX-7 -> BI (Model 2)",
+     "beta": "0.120",
+     "se": "0.104",
+     "t": null,
+     "p": ".250",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7; ΔR² 0.013"
+    },
+    {
+     "path": "Perceived ability -> BI (Model 1, moderator LMX-7)",
+     "beta": "0.398",
+     "se": "0.084",
+     "t": null,
+     "p": "<.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 (b unstandardized)"
+    },
+    {
+     "path": "LMX-7 -> BI (Model 1 with Perceived ability)",
+     "beta": "-0.199",
+     "se": "0.079",
+     "t": null,
+     "p": ".014",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Perceived ability × LMX-7 -> BI (Model 2)",
+     "beta": "0.216",
+     "se": "0.084",
+     "t": null,
+     "p": ".012",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7; ΔR² 0.052"
+    },
+    {
+     "path": "Table 8 TL: Perceived ability -> BI",
+     "beta": "0.405",
+     "se": "0.086",
+     "t": "4.74",
+     "p": "<.001",
+     "ci": "[0.24, 0.58]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 TL: Leadership -> BI",
+     "beta": "-0.202",
+     "se": "0.092",
+     "t": "-2.21",
+     "p": ".030",
+     "ci": "[-0.38, -0.02]",
+     "supported": null,
+     "where": "Table 8 (R² = 0.21)"
+    },
+    {
+     "path": "Table 8 TL: Ability × Leadership",
+     "beta": "0.318",
+     "se": "0.097",
+     "t": "3.27",
+     "p": ".002",
+     "ci": "[0.12, 0.51]",
+     "supported": "H8 Supported",
+     "where": "Table 8 (ΔR² = 0.08); simple slopes 0.215 / 0.459 / 0.704"
+    },
+    {
+     "path": "Table 8 LMX: Perceived ability -> BI",
+     "beta": "0.398",
+     "se": "0.084",
+     "t": "4.71",
+     "p": "<.001",
+     "ci": "[0.23, 0.57]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 LMX: Leadership -> BI",
+     "beta": "-0.199",
+     "se": "0.079",
+     "t": "-2.51",
+     "p": ".014",
+     "ci": "[-0.36, -0.04]",
+     "supported": null,
+     "where": "Table 8 (R² = 0.22)"
+    },
+    {
+     "path": "Table 8 LMX: Ability × Leadership",
+     "beta": "0.216",
+     "se": "0.084",
+     "t": "2.57",
+     "p": ".012",
+     "ci": "[0.05, 0.38]",
+     "supported": "H8 Supported",
+     "where": "Table 8 (ΔR² = 0.05); simple slopes 0.232 / 0.421 / 0.611"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI (TL model 2)",
+     "value": "R² = 0.21 (Table 8 row), ΔR² = 0.08"
+    },
+    {
+     "construct": "BI (LMX model 2)",
+     "value": "R² = 0.22, ΔR² = 0.05"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression study with 3 single-item constructs; UA alpha .562 (2 items). Tables 6-9 are images in PDF (read visually, clear). H3 perceived reliability b=0.179 p=.049 labelled 'Not supported' by authors' choice (explained). Leadership main effects negative and significant in ability models only. Table 7 reliability Model1 p=.063 vs Table 6 .049. R² in Table 8 printed on Leadership row (R² = 0.21/0.22) - ambiguous whether Model 1 or 2. Item wording not given (only item codes/topics). Software not named."
+}

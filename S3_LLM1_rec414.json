@@ -1,0 +1,1102 @@
+{
+ "rec": "414",
+ "status": "ok",
+ "source": "https://www.tandfonline.com/doi/full/10.1080/0144929X.2026.2706666 (html; table popups via Display Table, DOM table text)",
+ "samples": [
+  {
+   "label": "S1 Study 1",
+   "n_statements": [
+    {
+     "value": "159",
+     "where": "abstract; Table 2/4 notes",
+     "quote": "In Study 1, we surveyed 159 German employees"
+    },
+    {
+     "value": "34",
+     "where": "method 3.2.1 (pilot)",
+     "quote": "we first conducted a pilot study (n = 34)"
+    }
+   ],
+   "software": "STATA (version 16.1)",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": "not assessed statistically; limitation: 'common method variance may have inflated the observed relationships among constructs'",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Attitude",
+     "abbr": "ATT",
+     "items": [
+      {
+       "code": "ATT1",
+       "wording": "I find generative AI technology to be (Unexciting – Exciting)",
+       "loading": "0.76"
+      },
+      {
+       "code": "ATT2",
+       "wording": "Using generative AI would make my tasks more (Inefficient – Efficient)",
+       "loading": "0.79"
+      },
+      {
+       "code": "ATT3",
+       "wording": "I believe using generative AI would (Negatively – Positively) impact the quality of my work",
+       "loading": "0.84"
+      },
+      {
+       "code": "ATT4",
+       "wording": "I feel confident that generative AI can lead to (Unsatisfactory – Outstanding) results in my job",
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (Study 1; 'Reliability' value in construct header)"
+    },
+    {
+     "name": "Subjective Norm",
+     "abbr": "SN",
+     "items": [
+      {
+       "code": "SN1",
+       "wording": "Most of my colleagues currently use generative AI regularly in their work (Unlikely – Likely)",
+       "loading": "0.57"
+      },
+      {
+       "code": "SN2",
+       "wording": "People whose opinions I value think I should (Not adopt generative AI – Adopt generative AI)",
+       "loading": "0.91"
+      },
+      {
+       "code": "SN3",
+       "wording": "If I don’t use generative AI, my colleagues would (Approve – Disapprove)",
+       "loading": "0.46"
+      },
+      {
+       "code": "SN4",
+       "wording": "My friends and family believe that using generative AI is (Unimportant – Important)",
+       "loading": "0.70"
+      }
+     ],
+     "alpha": "0.77",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.55",
+     "where": "Table 3 (Study 1; 'Reliability' value in construct header)"
+    },
+    {
+     "name": "Perceived Behavioral Control",
+     "abbr": "PBC",
+     "items": [
+      {
+       "code": "PBC1",
+       "wording": "I feel confident in my ability to learn and effectively use generative AI tools (Not confident – Confident)",
+       "loading": "0.79"
+      },
+      {
+       "code": "PBC2",
+       "wording": "My technical skills (Hinder – Enable) me to use generative AI for my work tasks",
+       "loading": "0.83"
+      },
+      {
+       "code": "PBC3",
+       "wording": "Generative AI tools which are helpful for my work tasks are (Not accessible – Accessible)",
+       "loading": "0.70"
+      },
+      {
+       "code": "PBC4",
+       "wording": "My level of expertise in using generative AI (Hinders – Allows) me to manage its implementation in my tasks",
+       "loading": "0.83"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 3 (Study 1; 'Reliability' value in construct header)"
+    },
+    {
+     "name": "Intention",
+     "abbr": "INT",
+     "items": [
+      {
+       "code": "INT1",
+       "wording": "I intend to regularly use generative AI in my work over the next six months (Do not intend – Intend)",
+       "loading": "0.88"
+      },
+      {
+       "code": "INT2",
+       "wording": "My goal is to integrate generative AI technology into (Limited tasks – All tasks)",
+       "loading": "0.84"
+      },
+      {
+       "code": "INT3",
+       "wording": "My intention is to be a (Late – Early) adopter of generative AI technology",
+       "loading": "0.84"
+      },
+      {
+       "code": "INT4",
+       "wording": "I foresee myself using generative AI in my (Infrequent work routine – Daily work routine)",
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.73",
+     "where": "Table 3 (Study 1; 'Reliability' value in construct header)"
+    },
+    {
+     "name": "Usage",
+     "abbr": "USE",
+     "items": [
+      {
+       "code": "USE1",
+       "wording": "In the past three months, I have used generative AI at work",
+       "loading": "0.94"
+      },
+      {
+       "code": "USE2",
+       "wording": "In the past three months, I made an effort to use generative AI regularly in my job",
+       "loading": "0.94"
+      },
+      {
+       "code": "USE3",
+       "wording": "In the past three months, generative AI significantly supported my daily tasks at work",
+       "loading": "0.93"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.89",
+     "where": "Table 3 (Study 1; 'Reliability' value in construct header)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 2 (Study 1 means, SDs, intercorrelations; note: 'Square roots of average variance extracted (AVEs, in bold); n = 159')",
+    "labels": [
+     "(1) Attitudes",
+     "(2) Subjective Norms",
+     "(3) Perc. Beh. Control",
+     "(4) Beh. Intention",
+     "(5) Usage"
+    ],
+    "matrix": [
+     [
+      "0.78",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.57***",
+      "0.74",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.74***",
+      "0.61***",
+      "0.78",
+      "",
+      ""
+     ],
+     [
+      "0.78***",
+      "0.68***",
+      "0.75***",
+      "0.85",
+      ""
+     ],
+     [
+      "0.50***",
+      "0.56***",
+      "0.52***",
+      "0.62***",
+      "0.94"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As the square roots of the AVE values for all constructs were larger than the correlations with other constructs, we can assume discriminant validity (Hair et al. Citation 2014)."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Attitudes -> Usage Intention",
+     "beta": "0.72",
+     "se": "0.18",
+     "t": "3.90",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Study 1; z-value column)"
+    },
+    {
+     "path": "H2: Subjective Norms -> Usage Intention",
+     "beta": "0.36",
+     "se": "0.12",
+     "t": "3.09",
+     "p": "< 0.01",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Study 1; z-value column)"
+    },
+    {
+     "path": "H3a: Perceived Behavioral Control -> Usage Intention",
+     "beta": "0.33",
+     "se": "0.16",
+     "t": "1.99",
+     "p": "< 0.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Study 1; z-value column)"
+    },
+    {
+     "path": "H3b: Perceived Behavioral Control -> Usage",
+     "beta": "−0.24",
+     "se": "0.21",
+     "t": "−1.17",
+     "p": "n.s.",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 4 (Study 1; z-value column)"
+    },
+    {
+     "path": "H4: Usage Intention -> Usage",
+     "beta": "0.94",
+     "se": "0.16",
+     "t": "5.98",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Study 1; z-value column)"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "label": "S2 Study 2",
+   "n_statements": [
+    {
+     "value": "389",
+     "where": "method 4.2.2",
+     "quote": "we recruited a different representative sample of 389 employees in Germany"
+    },
+    {
+     "value": "365",
+     "where": "Table 6 note",
+     "quote": "n = 365"
+    },
+    {
+     "value": "389",
+     "where": "Table 8 note",
+     "quote": "n = 389"
+    }
+   ],
+   "software": "STATA (version 16.1) (stated for Study 1)",
+   "method": "regression (OLS; experimental mindset intervention)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 6 (Study 2; note: 'Cronbach’s Alpha coefficients are reported in brackets where applicable; n = 365')",
+    "labels": [
+     "(1) Treatment",
+     "(2) Attitudes",
+     "(3) Social Norms",
+     "(4) Perc. Beh. Control",
+     "(5) Beh. Intention",
+     "(6) Behaviour (Vign.)",
+     "(7) Behaviour (Quasi)"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.12**",
+      "(0.86)",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.13***",
+      "0.56***",
+      "(0.72)",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.11**",
+      "0.68***",
+      "0.57***",
+      "(0.82)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.08",
+      "0.68***",
+      "0.64***",
+      "0.74***",
+      "(0.92)",
+      "",
+      ""
+     ],
+     [
+      "0.08*",
+      "0.56***",
+      "0.50***",
+      "0.49***",
+      "0.58***",
+      "(0.82)",
+      ""
+     ],
+     [
+      "0.07",
+      "0.14***",
+      "0.10*",
+      "0.16***",
+      "0.15***",
+      "0.11**",
+      "–"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal = Cronbach's alpha in brackets; Treatment row diagonal empty"
+   },
+   "paths": [
+    {
+     "path": "H5: Growth Mindset -> Attitudes",
+     "beta": "0.28",
+     "se": "0.12",
+     "t": "2.30",
+     "p": "< 0.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 (Study 2; t-value column)"
+    },
+    {
+     "path": "H6: Growth Mindset -> Subjective Norms",
+     "beta": "0.31",
+     "se": "0.12",
+     "t": "2.60",
+     "p": "< 0.01",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 (Study 2; t-value column)"
+    },
+    {
+     "path": "H7: Growth Mindset -> Perceived Behavioral Control",
+     "beta": "0.28",
+     "se": "0.13",
+     "t": "2.22",
+     "p": "< 0.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 (Study 2; t-value column)"
+    },
+    {
+     "path": "Model I: GM Treatment -> Att",
+     "beta": "0.28*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model I: GM Treatment -> SN",
+     "beta": "0.31**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model I: GM Treatment -> PBC",
+     "beta": "0.28*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: GM Treatment -> Att",
+     "beta": "0.27*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: GM Treatment -> SN",
+     "beta": "0.30*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: GM Treatment -> PBC",
+     "beta": "0.27*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: GM Treatment -> Att",
+     "beta": "0.27*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: GM Treatment -> SN",
+     "beta": "0.31**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: GM Treatment -> PBC",
+     "beta": "0.27*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: GM Treatment -> Att",
+     "beta": "0.20*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: GM Treatment -> SN",
+     "beta": "0.24*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: GM Treatment -> PBC",
+     "beta": "0.17",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Age -> Att",
+     "beta": "−0.02***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Age -> SN",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Age -> PBC",
+     "beta": "−0.02**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Age -> Att",
+     "beta": "−0.02***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Age -> SN",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Age -> PBC",
+     "beta": "−0.02***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Age -> Att",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Age -> SN",
+     "beta": "0.00",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Age -> PBC",
+     "beta": "−0.00",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Female -> Att",
+     "beta": "−0.43**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Female -> SN",
+     "beta": "−0.23*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Female -> PBC",
+     "beta": "−0.56***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Female -> Att",
+     "beta": "−0.41**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Female -> SN",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Female -> PBC",
+     "beta": "−0.49***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Female -> Att",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Female -> SN",
+     "beta": "0.19",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Female -> PBC",
+     "beta": "−0.00",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Education -> Att",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Education -> SN",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Education -> PBC",
+     "beta": "0.09*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Education -> Att",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Education -> SN",
+     "beta": "0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Education -> PBC",
+     "beta": "0.06*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Job level -> Att",
+     "beta": "0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Job level -> SN",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Job level -> PBC",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Job level -> Att",
+     "beta": "−0.03",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Job level -> SN",
+     "beta": "0.01",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Job level -> PBC",
+     "beta": "−0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: NATR -> Att",
+     "beta": "0.50***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: NATR -> SN",
+     "beta": "0.41***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: NATR -> PBC",
+     "beta": "0.49***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: AI knowledge -> Att",
+     "beta": "0.08*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: AI knowledge -> SN",
+     "beta": "0.09*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: AI knowledge -> PBC",
+     "beta": "0.18***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Risk seeking -> Att",
+     "beta": "0.11*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Risk seeking -> SN",
+     "beta": "0.12**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Risk seeking -> PBC",
+     "beta": "0.16***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model I: Constant -> Att",
+     "beta": "4.80***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model I: Constant -> SN",
+     "beta": "3.72***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model I: Constant -> PBC",
+     "beta": "4.73***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Constant -> Att",
+     "beta": "5.69***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Constant -> SN",
+     "beta": "4.12***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model II: Constant -> PBC",
+     "beta": "5.71***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Constant -> Att",
+     "beta": "5.53***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Constant -> SN",
+     "beta": "3.60***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model III: Constant -> PBC",
+     "beta": "5.07***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Constant -> Att",
+     "beta": "2.63***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Constant -> SN",
+     "beta": "1.01**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    },
+    {
+     "path": "Model IV: Constant -> PBC",
+     "beta": "1.64***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (regression; coefficient with stars as printed; n = 389)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Model I Att",
+     "value": "0.01"
+    },
+    {
+     "construct": "Model I SN",
+     "value": "0.02"
+    },
+    {
+     "construct": "Model I PBC",
+     "value": "0.01"
+    },
+    {
+     "construct": "Model II Att",
+     "value": "0.07"
+    },
+    {
+     "construct": "Model II SN",
+     "value": "0.03"
+    },
+    {
+     "construct": "Model II PBC",
+     "value": "0.09"
+    },
+    {
+     "construct": "Model III Att",
+     "value": "0.07"
+    },
+    {
+     "construct": "Model III SN",
+     "value": "0.04"
+    },
+    {
+     "construct": "Model III PBC",
+     "value": "0.10"
+    },
+    {
+     "construct": "Model IV Att",
+     "value": "0.36"
+    },
+    {
+     "construct": "Model IV SN",
+     "value": "0.27"
+    },
+    {
+     "construct": "Model IV PBC",
+     "value": "0.45"
+    }
+   ]
+  }
+ ],
+ "notes": "Item codes ATT1.. etc. assigned by collector (not printed); items printed as full wordings. 'Reliability' in Table 3 recorded as cr. Text says H3b 'ß = 0.33, p > 0.05' but Table 4 prints −0.24 (z −1.17) - inconsistency. Study 2 n: text and Table 8 note 389, Table 6 note n = 365 - inconsistency. Table 3 footnote not captured. Study 2 constructs measured but no loadings/AVE table; alphas in Table 6 diagonal. ΔF row in Table 8: 5.20* 6.77** 4.91* 12.40*** 2.94 15.58*** 0.21 2.21 3.89* 52.44*** 39.96*** 78.25***."
+}

@@ -1,0 +1,549 @@
+{
+ "rec": "427",
+ "status": "ok",
+ "source": "https://www.sciencedirect.com/science/article/pii/S0099133326000996 (html; DOM table text + text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "2654",
+     "where": "Data / Table 1",
+     "quote": "the final dataset consists of 2654 participants for this study"
+    },
+    {
+     "value": "F(13, 2414)",
+     "where": "Model 1 Step 1 df",
+     "quote": "F(13, 2414) = 129.680"
+    },
+    {
+     "value": "F(14, 2406)",
+     "where": "Model 1 Step 2 df",
+     "quote": "F(14, 2406) = 87.685"
+    },
+    {
+     "value": "F(14, 2413)",
+     "where": "Model 2 Step 2 df",
+     "quote": "F(14, 2413) = 72.75"
+    }
+   ],
+   "software": "IBM SPSS Statistics Version 29.0.1.0",
+   "method": "regression (multiple regression; Ithaka S+R secondary survey data)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Actual Use by Faculty",
+     "abbr": "AU",
+     "items": [],
+     "alpha": "0. 80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (8 binary items; EFA loadings 0.55 to 0.74)"
+    },
+    {
+     "name": "Encouraged Use by Faculty",
+     "abbr": "EU",
+     "items": [],
+     "alpha": "0. 74",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (8 binary items; EFA loadings 0.33 to 0.74, 36% variance)"
+    },
+    {
+     "name": "GenAI Self-Efficacy",
+     "abbr": "self-efficacy",
+     "items": [],
+     "alpha": "0.91",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (4 items; EFA loadings 0.84 to 0.92, 79% variance)"
+    },
+    {
+     "name": "Perceived Value of GenAI Support",
+     "abbr": "perceived value",
+     "items": [],
+     "alpha": "0.93",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (EFA of eight items, loadings 0.74 to 0.88, 68% variance)"
+    },
+    {
+     "name": "Perceived Usefulness (single-item proxy)",
+     "abbr": "PU",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Intercept -> Perceived Usefulness",
+     "beta": null,
+     "se": "0.21",
+     "t": "−0.28",
+     "p": "0.781",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = −0.06"
+    },
+    {
+     "path": "GenAI Self-Efficacy -> Perceived Usefulness",
+     "beta": "0.36",
+     "se": "0.02",
+     "t": "21.76",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.40"
+    },
+    {
+     "path": "Perceived Value of Support -> Perceived Usefulness",
+     "beta": "0.42",
+     "se": "0.03",
+     "t": "25.20",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.66"
+    },
+    {
+     "path": "Age2 (35 to 44) -> Perceived Usefulness",
+     "beta": "−0.01",
+     "se": "0.14",
+     "t": "−0.32",
+     "p": "0.747",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = −0.04"
+    },
+    {
+     "path": "Age3 (45 to 54) -> Perceived Usefulness",
+     "beta": "0.03",
+     "se": "0.13",
+     "t": "0.91",
+     "p": "0.364",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.12"
+    },
+    {
+     "path": "Age4 (55 to 64) -> Perceived Usefulness",
+     "beta": "0.07",
+     "se": "0.13",
+     "t": "2.02",
+     "p": "0.044",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.27"
+    },
+    {
+     "path": "Age5 (65+) -> Perceived Usefulness",
+     "beta": "0.11",
+     "se": "0.14",
+     "t": "3.52",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.49"
+    },
+    {
+     "path": "Discipline – Social Sciences -> Perceived Usefulness",
+     "beta": "0.13",
+     "se": "0.07",
+     "t": "6.88",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.47"
+    },
+    {
+     "path": "Discipline – Sciences and Medicine -> Perceived Usefulness",
+     "beta": "0.10",
+     "se": "0.08",
+     "t": "5.45",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.43"
+    },
+    {
+     "path": "Female -> Perceived Usefulness",
+     "beta": "−0.04",
+     "se": "0.06",
+     "t": "−2.60",
+     "p": "0.009",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = −0.15"
+    },
+    {
+     "path": "Researcher more than Teacher -> Perceived Usefulness",
+     "beta": "0.03",
+     "se": "0.16",
+     "t": "1.02",
+     "p": "0.309",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.16"
+    },
+    {
+     "path": "Researcher = Teacher -> Perceived Usefulness",
+     "beta": "0.02",
+     "se": "0.14",
+     "t": "0.65",
+     "p": "0.519",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.09"
+    },
+    {
+     "path": "Teacher more than Researcher -> Perceived Usefulness",
+     "beta": "0.02",
+     "se": "0.14",
+     "t": "0.68",
+     "p": "0.495",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.10"
+    },
+    {
+     "path": "Teacher much more than Researcher -> Perceived Usefulness",
+     "beta": "0.03",
+     "se": "0.14",
+     "t": "0.72",
+     "p": "0.474",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (Model 1 Step 1); B = 0.10"
+    },
+    {
+     "path": "Intercept -> Actual Use (logit)",
+     "beta": null,
+     "se": "0.49",
+     "t": "−23.73",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −11.68"
+    },
+    {
+     "path": "Perceived Usefulness -> Actual Use (logit)",
+     "beta": "0.07",
+     "se": "0.05",
+     "t": "3.40",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = 0.17"
+    },
+    {
+     "path": "GenAI Self-Efficacy -> Actual Use (logit)",
+     "beta": "0.40",
+     "se": "0.05",
+     "t": "20.63",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = 0.99"
+    },
+    {
+     "path": "Perceived Value of Support -> Actual Use (logit)",
+     "beta": "0.27",
+     "se": "0.07",
+     "t": "13.31",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = 0.94"
+    },
+    {
+     "path": "Age2 (35 to 44) -> Actual Use (logit)",
+     "beta": "−0.01",
+     "se": "0.33",
+     "t": "−0.40",
+     "p": "0.687",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.13"
+    },
+    {
+     "path": "Age3 (45 to 54) -> Actual Use (logit)",
+     "beta": "−0.06",
+     "se": "0.32",
+     "t": "−1.64",
+     "p": "0.102",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.53"
+    },
+    {
+     "path": "Age4 (55 to 64) -> Actual Use (logit)",
+     "beta": "−0.04",
+     "se": "0.32",
+     "t": "−1.25",
+     "p": "0.210",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.40"
+    },
+    {
+     "path": "Age5 (65+) -> Actual Use (logit)",
+     "beta": "−0.01",
+     "se": "0.33",
+     "t": "−0.22",
+     "p": "0.825",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.07"
+    },
+    {
+     "path": "Discipline – Social Sciences -> Actual Use (logit)",
+     "beta": "0.01",
+     "se": "0.17",
+     "t": "0.72",
+     "p": "0.475",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = 0.12"
+    },
+    {
+     "path": "Discipline – Sciences and Medicine -> Actual Use (logit)",
+     "beta": "−0.04",
+     "se": "0.19",
+     "t": "−1.95",
+     "p": "0.052",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.37"
+    },
+    {
+     "path": "Female -> Actual Use (logit)",
+     "beta": "0.01",
+     "se": "0.14",
+     "t": "0.51",
+     "p": "0.613",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = 0.07"
+    },
+    {
+     "path": "Researcher more than Teacher -> Actual Use (logit)",
+     "beta": "−0.03",
+     "se": "0.39",
+     "t": "−0.98",
+     "p": "0.328",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.38"
+    },
+    {
+     "path": "Researcher = Teacher -> Actual Use (logit)",
+     "beta": "−0.06",
+     "se": "0.34",
+     "t": "−1.48",
+     "p": "0.140",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.50"
+    },
+    {
+     "path": "Teacher more than Researcher -> Actual Use (logit)",
+     "beta": "−0.04",
+     "se": "0.34",
+     "t": "−1.00",
+     "p": "0.318",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.34"
+    },
+    {
+     "path": "Teacher much more than Researcher -> Actual Use (logit)",
+     "beta": "−0.04",
+     "se": "0.33",
+     "t": "−0.94",
+     "p": "0.348",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (Model 1 Step 2); B = −0.31"
+    },
+    {
+     "path": "Intercept -> Encouraged Use (logit)",
+     "beta": null,
+     "se": "0.49",
+     "t": "−22.52",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −11.00"
+    },
+    {
+     "path": "Perceived Usefulness -> Encouraged Use (logit)",
+     "beta": "0.21",
+     "se": "0.05",
+     "t": "9.38",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.45"
+    },
+    {
+     "path": "GenAI Self-Efficacy -> Encouraged Use (logit)",
+     "beta": "0.34",
+     "se": "0.05",
+     "t": "17.08",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.81"
+    },
+    {
+     "path": "Perceived Value of Support -> Encouraged Use (logit)",
+     "beta": "0.12",
+     "se": "0.07",
+     "t": "5.96",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.42"
+    },
+    {
+     "path": "Age2 (35 to 44) -> Encouraged Use (logit)",
+     "beta": "−0.04",
+     "se": "0.33",
+     "t": "−1.31",
+     "p": "0.192",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −0.42"
+    },
+    {
+     "path": "Age3 (45 to 54) -> Encouraged Use (logit)",
+     "beta": "−0.05",
+     "se": "0.32",
+     "t": "−1.38",
+     "p": "0.167",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −0.44"
+    },
+    {
+     "path": "Age4 (55 to 64) -> Encouraged Use (logit)",
+     "beta": "−0.06",
+     "se": "0.32",
+     "t": "−1.61",
+     "p": "0.107",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −0.51"
+    },
+    {
+     "path": "Age5 (65+) -> Encouraged Use (logit)",
+     "beta": "−0.09",
+     "se": "0.33",
+     "t": "−2.53",
+     "p": "0.011",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −0.84"
+    },
+    {
+     "path": "Discipline – Social Sciences -> Encouraged Use (logit)",
+     "beta": "0.02",
+     "se": "0.16",
+     "t": "0.84",
+     "p": "0.402",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.14"
+    },
+    {
+     "path": "Discipline – Sciences and Medicine -> Encouraged Use (logit)",
+     "beta": "−0.01",
+     "se": "0.19",
+     "t": "−0.51",
+     "p": "0.611",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = −0.10"
+    },
+    {
+     "path": "Female -> Encouraged Use (logit)",
+     "beta": "0.01",
+     "se": "0.14",
+     "t": "0.34",
+     "p": "0.736",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.05"
+    },
+    {
+     "path": "Researcher more than Teacher -> Encouraged Use (logit)",
+     "beta": "0.02",
+     "se": "0.38",
+     "t": "0.59",
+     "p": "0.556",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.23"
+    },
+    {
+     "path": "Researcher = Teacher -> Encouraged Use (logit)",
+     "beta": "0.02",
+     "se": "0.33",
+     "t": "0.53",
+     "p": "0.597",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.18"
+    },
+    {
+     "path": "Teacher more than Researcher -> Encouraged Use (logit)",
+     "beta": "0.07",
+     "se": "0.34",
+     "t": "1.87",
+     "p": "0.061",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.64"
+    },
+    {
+     "path": "Teacher much more than Researcher -> Encouraged Use (logit)",
+     "beta": "0.05",
+     "se": "0.33",
+     "t": "1.26",
+     "p": "0.208",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (Model 2 Step 2); B = 0.41"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Perceived Usefulness",
+     "value": "0.41"
+    },
+    {
+     "construct": "Actual Use (logit)",
+     "value": "0.34"
+    },
+    {
+     "construct": "Encouraged Use (logit)",
+     "value": "0.29"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression only; no loadings/CR/AVE. Alphas printed with a space: 'α = 0. 80' (AU) and 'α = 0. 74' (EU). Perceived value described as 'mean of four of five 5-point Likert-scale items' but EFA of 'eight items' - inconsistency. Adjusted R2: 0.41, 0.33, 0.29. Table 5 = t-tests (not transcribed as paths). beta column blank for intercepts; B values in 'where'."
+}

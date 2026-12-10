@@ -1,0 +1,397 @@
+{
+ "rec": "287",
+ "status": "ok",
+ "source": "https://journals.sagepub.com/doi/full/10.1177/09610006261461309 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "305",
+     "where": "method",
+     "quote": "305 questionnaires were found to be valid and complete and were used for data analysis"
+    },
+    {
+     "value": "294",
+     "where": "Table 16",
+     "quote": "N = 294 | R2 = 0.260 | Adj. R2 = 0.253"
+    }
+   ],
+   "software": "SMartPLS4 (as printed)",
+   "method": "PLS-SEM + regression (moderation with HC3 SE); t-tests/ANOVA",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived data privacy risks",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "Generative AI tools in library services risk exposing user search histories to third parties.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Libraries using AI chatbots collect more personal data than users realize.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "AI-generated content in library guides may inadvertently leak sensitive patron information.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Data privacy concerns make me hesitant to recommend AI tools to patrons.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Sharing library metadata with AI vendors poses unacceptable privacy risks.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 4 (item distributions, M, SD)"
+    },
+    {
+     "name": "Perceived algorithmic bias",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "Generative AI in discovery tools may favor certain publishers or viewpoints over others.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "AI recommendations in library systems exhibit cultural or linguistic biases.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Bias in training data makes AI unreliable for diverse patron queries.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I worry AI will perpetuate stereotypes in reference or instructional content.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 (item distributions, M, SD)"
+    },
+    {
+     "name": "Perceived intellectual freedom risks",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "Generative AI outputs may suppress controversial or minority perspectives in search results.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "AI filtering in library systems threatens users’ right to access diverse materials.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Relying on AI for collection recommendations undermines the principles of intellectual freedom.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Libraries must override AI suggestions to protect free inquiry.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 6 (item distributions, M, SD)"
+    },
+    {
+     "name": "Perceived AI ethics competency level",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "I can identify ethical issues when evaluating generative AI tools for library use.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I feel confident explaining AI ethics (bias, privacy) to colleagues or patrons.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "My training prepares me to handle ethical dilemmas in AI-assisted services.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I know how to audit AI outputs for accuracy, bias, and ethical compliance.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Institutional support enables me to apply AI ethics in my daily practice.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I lack the skills to address complex AI ethics scenarios effectively.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 7 (item distributions, M, SD)"
+    },
+    {
+     "name": "Perceived organizational support for AI ethics",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "My organization provides regular training on ethical AI use.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Clear AI ethics policies guide my professional decisions.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Leadership prioritizes ethical considerations over rapid AI adoption.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Adequate resources exist to implement AI ethically (e.g., bias audits).",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Colleagues openly discuss AI ethics challenges.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Pressure to adopt AI tools overrides ethical concerns in my workplace.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 8 (item distributions, M, SD)"
+    },
+    {
+     "name": "Perceived responsible AI use intentions",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "I intend to verify AI-generated content before sharing it with patrons or colleagues.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I will only recommend generative AI tools that disclose their data sources and biases.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "In the future, I plan to document ethical reviews when selecting AI for library services.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I am willing to reject AI suggestions that violate privacy or intellectual freedom principles.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I will actively seek training to use generative AI ethically in my role.",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 9 (item distributions, M, SD)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "AI ethics competence -> Ethical AI governance",
+     "beta": "0.392",
+     "se": "0.071",
+     "t": "4.41",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 14 (SmartPLS; B = 0.312; SE for B; z-value in t; sig ***)"
+    },
+    {
+     "path": "Risk perceptions -> Ethical AI governance",
+     "beta": "0.271",
+     "se": "0.093",
+     "t": "3.137",
+     "p": "0.002",
+     "ci": null,
+     "supported": null,
+     "where": "Table 14 (SmartPLS; B = 0.29; SE for B; z-value in t; sig **)"
+    },
+    {
+     "path": "AI ethics competence -> Practice",
+     "beta": "0.55",
+     "se": "0.073",
+     "t": "5.893",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 14 (SmartPLS; B = 0.43; SE for B; z-value in t; sig ***)"
+    },
+    {
+     "path": "Ethical AI governance -> Practice",
+     "beta": "0.201",
+     "se": "0.072",
+     "t": "2.736",
+     "p": "0.006",
+     "ci": null,
+     "supported": null,
+     "where": "Table 14 (SmartPLS; B = 0.198; SE for B; z-value in t; sig **)"
+    },
+    {
+     "path": "Risk perceptions -> Practice",
+     "beta": "0.131",
+     "se": "0.08",
+     "t": "1.713",
+     "p": "0.087",
+     "ci": null,
+     "supported": null,
+     "where": "Table 14 (SmartPLS; B = 0.138; SE for B; z-value in t; sig )"
+    },
+    {
+     "path": "indirect: Risk -> governance -> practice",
+     "beta": "0.055",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 15"
+    },
+    {
+     "path": "indirect: Competence -> governance -> practice",
+     "beta": "0.079",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 15"
+    },
+    {
+     "path": "Constant -> responsible use intentions (moderation regression)",
+     "beta": "0.002",
+     "se": "0.051",
+     "t": "0.03",
+     "p": "0.976",
+     "ci": null,
+     "supported": "ns",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "Risk score (z) -> responsible use intentions (moderation regression)",
+     "beta": "0.176",
+     "se": "0.061",
+     "t": "2.879",
+     "p": "0.004",
+     "ci": null,
+     "supported": "**",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "AI ethics competence (z) -> responsible use intentions (moderation regression)",
+     "beta": "0.447",
+     "se": "0.068",
+     "t": "6.602",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "***",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "Risk × Competence -> responsible use intentions (moderation regression)",
+     "beta": "−0.01",
+     "se": "0.066",
+     "t": "−0.145",
+     "p": "0.885",
+     "ci": null,
+     "supported": "ns",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "Low competence (−1 SD) -> responsible use intentions (moderation regression)",
+     "beta": "0.185",
+     "se": "0.099",
+     "t": "1.864",
+     "p": "0.062",
+     "ci": null,
+     "supported": "ns",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "Mean competence (0) -> responsible use intentions (moderation regression)",
+     "beta": "0.176",
+     "se": "0.061",
+     "t": "2.879",
+     "p": "0.004",
+     "ci": null,
+     "supported": "**",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    },
+    {
+     "path": "High competence (+1 SD) -> responsible use intentions (moderation regression)",
+     "beta": "0.166",
+     "se": "0.079",
+     "t": "2.093",
+     "p": "0.036",
+     "ci": null,
+     "supported": "*",
+     "where": "Table 16 (B (std), robust SE HC3)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "responsible use intentions (moderation model)",
+     "value": "0.260"
+    }
+   ]
+  }
+ ],
+ "notes": "Prior evidence flagged as not eligible (outcome = responsible AI use intentions). Alpha only from pilot (n=40): 'values ranging from 0.738 to 0.831'. No measurement model reported for SEM. Table 3 policy rows: Yes 85 + No 225 = 310 (>305). Table 8 percentages use different denominators. Pearson correlation analysis mentioned but no matrix found."
+}

@@ -1,0 +1,399 @@
+{
+ "rec": "66",
+ "status": "ok",
+ "source": "https://www.emerald.com/jeas/article/doi/10.1108/JEAS-05-2026-0482/1402207/ (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "444",
+     "where": "method 3.1",
+     "quote": "reported being aware of what GenAI is, totalling 444 respondents"
+    }
+   ],
+   "software": "R 4.4.2 (MASS, brant, VGAM, NCA, psych packages)",
+   "method": "other (ordered logistic regression + Necessary Condition Analysis; PCA composite scores)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Technological optimism",
+     "abbr": "OPTI",
+     "items": [
+      {
+       "code": "OPTI1",
+       "wording": "Progress",
+       "loading": null
+      },
+      {
+       "code": "OPTI2",
+       "wording": "Wealth",
+       "loading": null
+      },
+      {
+       "code": "OPTI3",
+       "wording": "Efficiency",
+       "loading": null
+      },
+      {
+       "code": "OPTI4",
+       "wording": "Well-being",
+       "loading": null
+      }
+     ],
+     "alpha": "0.740",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.569",
+     "where": "Table 3 (PCA; FL range 0.699–0.801; Bartlett χ2 383); items Table 2"
+    },
+    {
+     "name": "Technological scepticism",
+     "abbr": "SCEP",
+     "items": [
+      {
+       "code": "SCEP1",
+       "wording": "Dehumanisation",
+       "loading": null
+      },
+      {
+       "code": "SCEP2",
+       "wording": "Inequality",
+       "loading": null
+      },
+      {
+       "code": "SCEP3",
+       "wording": "Risks",
+       "loading": null
+      },
+      {
+       "code": "SCEP4",
+       "wording": "Loss of control",
+       "loading": null
+      },
+      {
+       "code": "SCEP5",
+       "wording": "Unemployment",
+       "loading": null
+      }
+     ],
+     "alpha": "0.750",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.502",
+     "where": "Table 3 (PCA; FL range 0.680–0.735; Bartlett χ2 456); items Table 2"
+    },
+    {
+     "name": "Innovativeness",
+     "abbr": "INNOV",
+     "items": [
+      {
+       "code": "INNOV1",
+       "wording": "Undergo a medical operation performed by a robot",
+       "loading": null
+      },
+      {
+       "code": "INNOV2",
+       "wording": "Travel in an autonomous car",
+       "loading": null
+      },
+      {
+       "code": "INNOV3",
+       "wording": "Talk to an artificial intelligence system, for example, an information service",
+       "loading": null
+      }
+     ],
+     "alpha": "0.675",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.612",
+     "where": "Table 3 (PCA; FL range 0.685–0.860; Bartlett χ2 242); items Table 2"
+    },
+    {
+     "name": "Technological insecurity",
+     "abbr": "INSEC",
+     "items": [
+      {
+       "code": "INSEC1",
+       "wording": "Your data may be used without your knowledge",
+       "loading": null
+      },
+      {
+       "code": "INSEC2",
+       "wording": "Your identity may be stolen",
+       "loading": null
+      },
+      {
+       "code": "INSEC3",
+       "wording": "Your personal safety may be at risk",
+       "loading": null
+      },
+      {
+       "code": "INSEC4",
+       "wording": "You may become a victim of fraud",
+       "loading": null
+      },
+      {
+       "code": "INSEC5",
+       "wording": "Your reputation may be damaged",
+       "loading": null
+      }
+     ],
+     "alpha": "0.767",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.525",
+     "where": "Table 3 (PCA; FL range 0.593–0.792; Bartlett χ2 538); items Table 2"
+    },
+    {
+     "name": "Usefulness for the economy",
+     "abbr": "ECU",
+     "items": [
+      {
+       "code": "ECU1",
+       "wording": "The labour market",
+       "loading": null
+      },
+      {
+       "code": "ECU2",
+       "wording": "Industry",
+       "loading": null
+      },
+      {
+       "code": "ECU3",
+       "wording": "Agriculture",
+       "loading": null
+      },
+      {
+       "code": "ECU4",
+       "wording": "The economy",
+       "loading": null
+      }
+     ],
+     "alpha": "0.747",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.578",
+     "where": "Table 3 (PCA; FL range 0.710–0.816; Bartlett χ2 436); items Table 2"
+    },
+    {
+     "name": "Perceived risks of GenAI",
+     "abbr": "RISK",
+     "items": [
+      {
+       "code": "RISK1",
+       "wording": "It may be used to spread misinformation and hoaxes",
+       "loading": null
+      },
+      {
+       "code": "RISK2",
+       "wording": "It may facilitate the commission of crimes or illegal acts",
+       "loading": null
+      },
+      {
+       "code": "RISK3",
+       "wording": "It may lead to greater global inequality",
+       "loading": null
+      },
+      {
+       "code": "RISK4",
+       "wording": "It may be a threat to humanity",
+       "loading": null
+      }
+     ],
+     "alpha": "0.722",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.538",
+     "where": "Table 3 (PCA; FL range 0.598–0.831; Bartlett χ2 354); items Table 2"
+    },
+    {
+     "name": "Perceived need for AI regulation",
+     "abbr": "NREG",
+     "items": [
+      {
+       "code": "NREG1",
+       "wording": "The training of GenAI must be regulated",
+       "loading": null
+      },
+      {
+       "code": "NREG2",
+       "wording": "Companies and organisations should disclose when they use AI instead of human beings",
+       "loading": null
+      },
+      {
+       "code": "NREG3",
+       "wording": "The use of AI should be regulated",
+       "loading": null
+      },
+      {
+       "code": "NREG4",
+       "wording": "AI damages intellectual property",
+       "loading": null
+      },
+      {
+       "code": "NREG5",
+       "wording": "Implementing ethical standards and legal safeguards for AI is one of the most important challenges",
+       "loading": null
+      }
+     ],
+     "alpha": "0.836",
+     "cr": null,
+     "rho_a": null,
+     "ave": "0.614",
+     "where": "Table 3 (PCA; FL range 0.682–0.872; Bartlett χ2 881); items Table 2"
+    },
+    {
+     "name": "Knowledge of artificial intelligence",
+     "abbr": "KNOW",
+     "items": [
+      {
+       "code": "KNOW1",
+       "wording": "Rate your knowledge of and familiarity with artificial intelligence",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (single item)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "OPTI -> USE",
+     "beta": "0.141",
+     "se": "0.114",
+     "t": "1.228",
+     "p": "0.219",
+     "ci": "[0.920, 1.440]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.151; CI is for OR; VIF 1.318)"
+    },
+    {
+     "path": "SCEP -> USE",
+     "beta": "0.025",
+     "se": "0.12",
+     "t": "0.205",
+     "p": "0.837",
+     "ci": "[0.810, 1.297]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.025; CI is for OR; VIF 1.444)"
+    },
+    {
+     "path": "INNOV -> USE",
+     "beta": "0.091",
+     "se": "0.116",
+     "t": "0.783",
+     "p": "0.433",
+     "ci": "[0.872, 1.375]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.095; CI is for OR; VIF 1.518)"
+    },
+    {
+     "path": "INSEC -> USE",
+     "beta": "0.127",
+     "se": "0.105",
+     "t": "1.202",
+     "p": "0.229",
+     "ci": "[0.923, 1.396]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.135; CI is for OR; VIF 1.142)"
+    },
+    {
+     "path": "ECU -> USE",
+     "beta": "0.489",
+     "se": "0.13",
+     "t": "3.749",
+     "p": "<0.001",
+     "ci": "[1.263, 2.105]",
+     "supported": "Supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.63; CI is for OR; VIF 1.739)"
+    },
+    {
+     "path": "RISK -> USE",
+     "beta": "−0.206",
+     "se": "0.119",
+     "t": "−1.725",
+     "p": "0.084",
+     "ci": "[0.644, 1.028]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 0.814; CI is for OR; VIF 1.611)"
+    },
+    {
+     "path": "KNOW -> USE",
+     "beta": "0.949",
+     "se": "0.112",
+     "t": "8.457",
+     "p": "<0.001",
+     "ci": "[2.074, 3.221]",
+     "supported": "Supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 2.584; CI is for OR; VIF 1.157)"
+    },
+    {
+     "path": "NREG -> USE",
+     "beta": "−0.232",
+     "se": "0.116",
+     "t": "−2.002",
+     "p": "0.045",
+     "ci": "[0.631, 0.995]",
+     "supported": "Supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 0.793; CI is for OR; VIF 1.595)"
+    },
+    {
+     "path": "SEX -> USE",
+     "beta": "0.172",
+     "se": "0.218",
+     "t": "0.787",
+     "p": "0.431",
+     "ci": "[0.774, 1.821]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.187; CI is for OR; VIF 1.177)"
+    },
+    {
+     "path": "OLD -> USE",
+     "beta": "−0.428",
+     "se": "0.195",
+     "t": "−2.201",
+     "p": "0.028",
+     "ci": "[0.445, 0.954]",
+     "supported": "Supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 0.652; CI is for OR; VIF 1.055)"
+    },
+    {
+     "path": "ACT -> USE",
+     "beta": "0.778",
+     "se": "0.265",
+     "t": "2.933",
+     "p": "0.003",
+     "ci": "[1.295, 3.663]",
+     "supported": "Supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 2.177; CI is for OR; VIF 1.304)"
+    },
+    {
+     "path": "ED -> USE",
+     "beta": "0.318",
+     "se": "0.264",
+     "t": "1.206",
+     "p": "0.228",
+     "ci": "[0.820, 2.304]",
+     "supported": "Not supported",
+     "where": "Table 4 (ordered logit; B; z-ratio in t; OR 1.374; CI is for OR; VIF 1.333)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "USE (McFadden's pseudo R2)",
+     "value": "0.152"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 3 gives loading ranges only (FL), not item loadings; AVE from PCA. Table 4 note: LR statistic = 207.419 (p < 0.001). NCA effect sizes d in Tables 6-7 (e.g. KNOW 0.044, OPTI 0.149, SCEP 0.045). Tables duplicated in DOM. Secondary data (CIS Study 3495). No CMB mention found."
+}

@@ -1,0 +1,500 @@
+{
+ "rec": "540",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1186/s12912-025-03985-y (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "176",
+     "where": "Table 1/3/6",
+     "quote": "A total of 176 surveys were included in the analysis"
+    },
+    {
+     "value": "177",
+     "where": "Methods",
+     "quote": "A total of 177 surveys were collected"
+    }
+   ],
+   "software": "STATA 18",
+   "method": "regression (multiple regression; Spearman correlations)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "GAI literacy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.902",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Voluntariness of use",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.932",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.938",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.910",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Social influence",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.873",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.827",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Perceived risk",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.657",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    },
+    {
+     "name": "Intention to use GAI",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.946",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods (Measures) text; items count Table 3"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 5 (Spearman's rho; p in parentheses)",
+    "labels": [
+     "1. Age",
+     "2. Work experience",
+     "3. GAI literacy",
+     "4. Voluntariness of use",
+     "5. Performance expectancy",
+     "6. Effort expectancy",
+     "7. Social influence",
+     "8. Facilitating conditions",
+     "9. Perceived risk",
+     "10. Intention to use GAI"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.945 (p < .001)",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "− 0.083(p = .272)",
+      "− 0.062(p = .413)",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "− 0.064(p = .399)",
+      "− 0.049(p = .522)",
+      "0.524(p < .001)",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.066(p = .381)",
+      "0.048(p = .530)",
+      "0.480(p < .001)",
+      "0.622(p < .001)",
+      "1",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "− 0.085(p = .261)",
+      "− 0.078(p = .306)",
+      "0.564(p < .001)",
+      "0.459(p < .001)",
+      "0.504(p < .001)",
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.214(p = .004)",
+      "0.187(p = .013)",
+      "0.246(p = .001)",
+      "0.342(p < .001)",
+      "0.462(p < .001)",
+      "0.352(p < .001)",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.098(p = .194)",
+      "0.091(p = .230)",
+      "0.280(p < .001)",
+      "0.199(p = .008)",
+      "0.292(p < .001)",
+      "0.332(p < .001)",
+      "0.447(p < .001)",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "0.061(p = .418)",
+      "0.066(p = .383)",
+      "0.336(p < .001)",
+      "0.410(p < .001)",
+      "0.429(p < .001)",
+      "0.335(p < .001)",
+      "0.238(p = .001)",
+      "0.079(p = .300)",
+      "1",
+      ""
+     ],
+     [
+      "− 0.037(p = .622)",
+      "− 0.023(p = .765)",
+      "0.558(p < .001)",
+      "0.748(p < .001)",
+      "0.719(p < .001)",
+      "0.509(p < .001)",
+      "0.348(p < .001)",
+      "0.255(p < .001)",
+      "0.411(p < .001)",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal 1"
+   },
+   "paths": [
+    {
+     "path": "Age -> Intention to use GAI",
+     "beta": "− 0.004",
+     "se": "0.005",
+     "t": "-0.784",
+     "p": "0.434",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.372)"
+    },
+    {
+     "path": "Gender (ref. = male) -> Intention to use GAI",
+     "beta": "− 0.266",
+     "se": "0.185",
+     "t": "-1.442",
+     "p": "0.151",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.112)"
+    },
+    {
+     "path": "Education level (ref. = Associate & Bachelor’s degree) -> Intention to use GAI",
+     "beta": "0.003",
+     "se": "0.074",
+     "t": "0.035",
+     "p": "0.972",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.066)"
+    },
+    {
+     "path": "Wards (ref. = other departments) -> Intention to use GAI",
+     "beta": "− 0.043",
+     "se": "0.082",
+     "t": "-0.522",
+     "p": "0.603",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.358)"
+    },
+    {
+     "path": "Outpatient clinics (ref. = other departments) -> Intention to use GAI",
+     "beta": "0.089",
+     "se": "0.104",
+     "t": "0.857",
+     "p": "0.393",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.209)"
+    },
+    {
+     "path": "Emergency or intensive care units (ref. = other departments) -> Intention to use GAI",
+     "beta": "− 0.203",
+     "se": "0.120",
+     "t": "-1.694",
+     "p": "0.092",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.237)"
+    },
+    {
+     "path": "Work-related GAI usage experience -> Intention to use GAI",
+     "beta": "0.041",
+     "se": "0.077",
+     "t": "0.541",
+     "p": "0.590",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.379)"
+    },
+    {
+     "path": "GAI literacy -> Intention to use GAI",
+     "beta": "0.192",
+     "se": "0.074",
+     "t": "2.601",
+     "p": "0.010",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.888)"
+    },
+    {
+     "path": "Voluntariness of use -> Intention to use GAI",
+     "beta": "0.358",
+     "se": "0.062",
+     "t": "5.751",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 2.675)"
+    },
+    {
+     "path": "Performance expectancy -> Intention to use GAI",
+     "beta": "0.344",
+     "se": "0.069",
+     "t": "4.947",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 2.430)"
+    },
+    {
+     "path": "Effort expectancy -> Intention to use GAI",
+     "beta": "0.047",
+     "se": "0.059",
+     "t": "0.805",
+     "p": "0.422",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.886)"
+    },
+    {
+     "path": "Social influence -> Intention to use GAI",
+     "beta": "-0.41",
+     "se": "0.057",
+     "t": "-0.721",
+     "p": "0.472",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.655)"
+    },
+    {
+     "path": "Facilitating conditions -> Intention to use GAI",
+     "beta": "0.048",
+     "se": "0.050",
+     "t": "0.961",
+     "p": "0.339",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.384)"
+    },
+    {
+     "path": "Perceived risk -> Intention to use GAI",
+     "beta": "0.100",
+     "se": "0.063",
+     "t": "1.593",
+     "p": "0.113",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF 1.361)"
+    },
+    {
+     "path": "Constant -> Intention to use GAI",
+     "beta": "0.538",
+     "se": "0.382",
+     "t": "1.409",
+     "p": "0.161",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (Coef.; VIF )"
+    },
+    {
+     "path": "[with GAI experience (n = 68)] GAI literacy -> Intention to use GAI",
+     "beta": "0.134",
+     "se": "0.127",
+     "t": null,
+     "p": "0.296",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[with GAI experience (n = 68)] Voluntariness of use -> Intention to use GAI",
+     "beta": "0.492",
+     "se": "0.133",
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[with GAI experience (n = 68)] Performance expectancy -> Intention to use GAI",
+     "beta": "0.218",
+     "se": "0.125",
+     "t": null,
+     "p": "0.088",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[with GAI experience (n = 68)] Constant -> Intention to use GAI",
+     "beta": "0.830",
+     "se": "0.388",
+     "t": null,
+     "p": "0.036",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[without GAI experience (n = 108)] GAI literacy -> Intention to use GAI",
+     "beta": "0.268",
+     "se": "0.078",
+     "t": null,
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[without GAI experience (n = 108)] Voluntariness of use -> Intention to use GAI",
+     "beta": "0.362",
+     "se": "0.069",
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[without GAI experience (n = 108)] Performance expectancy -> Intention to use GAI",
+     "beta": "0.455",
+     "se": "0.074",
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    },
+    {
+     "path": "[without GAI experience (n = 108)] Constant -> Intention to use GAI",
+     "beta": "− 0.089",
+     "se": "0.274",
+     "t": null,
+     "p": "0.747",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7 subgroup"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Intention to use GAI (full model)",
+     "value": "0.721"
+    },
+    {
+     "construct": "Intention to use GAI (adjusted)",
+     "value": "0.697"
+    },
+    {
+     "construct": "Subgroup with GAI experience",
+     "value": "0.611"
+    },
+    {
+     "construct": "Subgroup without GAI experience",
+     "value": "0.684"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression only; no loadings/CR/AVE; alphas from Measures text. Table 6 Social influence coef printed '-0.41' with SE 0.057 and t -0.721 (t implies ≈ -0.041) - likely typo. Subgroup adjusted R2: 0.593 and 0.675; F 33.56 and 74.91. Table 1 work-experience M ± SD 158.83 ± 90.94 (apparently months). No CMB."
+}

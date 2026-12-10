@@ -1,0 +1,545 @@
+{
+ "rec": "892",
+ "status": "ok",
+ "source": "https://oeconomia.pl/index.php/oc/article/view/3323/2387 (OJS pdf.js viewer, text layer read in-page; first attempt via doi gave HTTP 500, retry succeeded after Cloudflare check auto-passed)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "264",
+     "where": "Annex Table 1 caption; method",
+     "quote": "The research targeted 437 respondents, and 264 participants provided positive feedback, resulting in a feedback rate of 60.4%."
+    }
+   ],
+   "software": "Smart-PLS",
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (first factor 35.23%; threshold stated as 40%)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Generative AI",
+     "abbr": "GenAI",
+     "items": [
+      {
+       "code": "GenAI1",
+       "wording": null,
+       "loading": "0.906"
+      },
+      {
+       "code": "GenAI2",
+       "wording": null,
+       "loading": "0.754"
+      },
+      {
+       "code": "GenAI3",
+       "wording": null,
+       "loading": "0.918"
+      },
+      {
+       "code": "GenAI4",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "GenAI5",
+       "wording": null,
+       "loading": "0.837"
+      }
+     ],
+     "alpha": "0.918",
+     "cr": "0.939",
+     "rho_a": "0.918",
+     "ave": "0.757",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Complexity",
+     "abbr": "Com2",
+     "items": [
+      {
+       "code": "Complexity1",
+       "wording": null,
+       "loading": "0.768"
+      },
+      {
+       "code": "Complexity2",
+       "wording": null,
+       "loading": "0.824"
+      },
+      {
+       "code": "Complexity3",
+       "wording": null,
+       "loading": "0.833"
+      },
+      {
+       "code": "Complexity4",
+       "wording": null,
+       "loading": "0.834"
+      }
+     ],
+     "alpha": "0.832",
+     "cr": "0.888",
+     "rho_a": "0.836",
+     "ave": "0.664",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Compatibility",
+     "abbr": "Com1",
+     "items": [
+      {
+       "code": "Compatibility1",
+       "wording": null,
+       "loading": "0.718"
+      },
+      {
+       "code": "Compatibility2",
+       "wording": null,
+       "loading": "0.842"
+      },
+      {
+       "code": "Compatibility3",
+       "wording": null,
+       "loading": "0.823"
+      }
+     ],
+     "alpha": "0.715",
+     "cr": "0.838",
+     "rho_a": "0.740",
+     "ave": "0.634",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Exploitative innovation",
+     "abbr": "ExI1",
+     "items": [
+      {
+       "code": "ExploitativeI1",
+       "wording": null,
+       "loading": "0.763"
+      },
+      {
+       "code": "ExploitativeI2",
+       "wording": null,
+       "loading": "0.899"
+      },
+      {
+       "code": "ExploitativeI3",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "ExploitativeI4",
+       "wording": null,
+       "loading": "0.906"
+      }
+     ],
+     "alpha": "0.895",
+     "cr": "0.925",
+     "rho_a": "0.934",
+     "ave": "0.756",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Explorative Innovation",
+     "abbr": "ExI2",
+     "items": [
+      {
+       "code": "ExplorativeI1",
+       "wording": null,
+       "loading": "0.868"
+      },
+      {
+       "code": "ExplorativeI2",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "ExplorativeI3",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "ExplorativeI4",
+       "wording": null,
+       "loading": "0.928"
+      },
+      {
+       "code": "ExplorativeI5",
+       "wording": null,
+       "loading": "0.924"
+      }
+     ],
+     "alpha": "0.941",
+     "cr": "0.955",
+     "rho_a": "0.941",
+     "ave": "0.809",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Performance",
+     "abbr": "P",
+     "items": [
+      {
+       "code": "Performance1",
+       "wording": null,
+       "loading": "0.705"
+      },
+      {
+       "code": "Performance2",
+       "wording": null,
+       "loading": "0.760"
+      },
+      {
+       "code": "Performance3",
+       "wording": null,
+       "loading": "0.715"
+      },
+      {
+       "code": "Performance4",
+       "wording": null,
+       "loading": "0.713"
+      },
+      {
+       "code": "Performance5",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "Performance6",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.806",
+     "cr": "0.860",
+     "rho_a": "0.807",
+     "ave": "0.507",
+     "where": "Annex Table 2 (p.40)"
+    },
+    {
+     "name": "Relative Advantage",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA1",
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": "RA2",
+       "wording": null,
+       "loading": "0.860"
+      },
+      {
+       "code": "RA3",
+       "wording": null,
+       "loading": "0.896"
+      },
+      {
+       "code": "RA4",
+       "wording": null,
+       "loading": "0.887"
+      }
+     ],
+     "alpha": "0.856",
+     "cr": "0.904",
+     "rho_a": "0.856",
+     "ave": "0.704",
+     "where": "Annex Table 2 (p.40)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Annex Table 3 (p.41) upper block",
+    "labels": [
+     "GenAI",
+     "Com1",
+     "Com2",
+     "ExI1",
+     "ExI1 [sic; =ExI2]",
+     "P",
+     "RA"
+    ],
+    "matrix": [
+     [
+      "0.87",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.499",
+      "0.796",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.543",
+      "0.68",
+      "0.815",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.301",
+      "0.186",
+      "0.186",
+      "0.87",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.54",
+      "0.561",
+      "0.618",
+      "0.301",
+      "0.899",
+      "",
+      ""
+     ],
+     [
+      "0.614",
+      "0.528",
+      "0.557",
+      "0.273",
+      "0.545",
+      "0.712",
+      ""
+     ],
+     [
+      "0.591",
+      "0.744",
+      "0.835",
+      "0.225",
+      "0.628",
+      "0.707",
+      "0.839"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": null
+   },
+   "htmt": {
+    "where": "Annex Table 3 (p.41) lower block",
+    "labels": [
+     "GenAI",
+     "Com1",
+     "Com2",
+     "ExI1",
+     "ExI1 [sic; =ExI2]",
+     "P",
+     "RA"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.599",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.616",
+      "0.888",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.313",
+      "0.205",
+      "0.199",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58",
+      "0.683",
+      "0.696",
+      "0.317",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.696",
+      "0.682",
+      "0.657",
+      "0.302",
+      "0.625",
+      "",
+      ""
+     ],
+     [
+      "0.663",
+      "0.948",
+      "0.981",
+      "0.237",
+      "0.7",
+      "0.842",
+      ""
+     ]
+    ],
+    "claim": null
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Relative Advantage -> GenAI",
+     "beta": "0.386",
+     "se": "0.105",
+     "t": "3.674",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H2: Complexity -> GenAI",
+     "beta": "0.142",
+     "se": "0.096",
+     "t": "1.482",
+     "p": "0.070",
+     "ci": null,
+     "supported": "Not",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H3: Compatibility -> GenAI",
+     "beta": "0.116",
+     "se": "0.070",
+     "t": "1.641",
+     "p": "0.051",
+     "ci": null,
+     "supported": "Not",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H4: GenAI -> Explorative Innovation",
+     "beta": "0.54",
+     "se": "0.072",
+     "t": "7.511",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H5: GenAI -> Exploitative innovation",
+     "beta": "0.301",
+     "se": "0.060",
+     "t": "4.988",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H6: GenAI -> Performance",
+     "beta": "0.441",
+     "se": "0.064",
+     "t": "6.935",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H7: Explorative Innovation -> Performance",
+     "beta": "0.291",
+     "se": "0.073",
+     "t": "4.005",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H8: Exploitative innovation -> Performance",
+     "beta": "0.053",
+     "se": "0.051",
+     "t": "1.037",
+     "p": "0.150",
+     "ci": null,
+     "supported": "Not",
+     "where": "Annex Table 4 (p.41; 'β -value', SD, T, P)"
+    },
+    {
+     "path": "H9-H11: Ethical Dilemma moderation (Figure 2 only; arrow assignment unclear)",
+     "beta": "-0.031",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 2 text layer: -0.031 NS, -0.038 NS, -0.185 NS"
+    },
+    {
+     "path": "H9-H11: Ethical Dilemma moderation (Figure 2 only; arrow assignment unclear)",
+     "beta": "-0.038",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 2 text layer: -0.031 NS, -0.038 NS, -0.185 NS"
+    },
+    {
+     "path": "H9-H11: Ethical Dilemma moderation (Figure 2 only; arrow assignment unclear)",
+     "beta": "-0.185",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 2 text layer: -0.031 NS, -0.038 NS, -0.185 NS"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Generative AI",
+     "value": "0.356"
+    },
+    {
+     "construct": "Exploitative innovation",
+     "value": "0.087"
+    },
+    {
+     "construct": "Explorative Innovation",
+     "value": "0.289"
+    },
+    {
+     "construct": "Performance",
+     "value": "0.437"
+    }
+   ]
+  }
+ ],
+ "notes": "HTMT RA-Com2(Complexity) 0.981, RA-Com1(Compatibility) 0.948, Com1-Com2 0.888 — exceed 0.85/0.90 thresholds (no HTMT claim sentence captured). FL diagonals consistent with sqrt AVE (Com1 .796 = sqrt .634 Compatibility; Com2 .815 = sqrt .664 Complexity). Second ExI row labelled 'ExI1' (should be ExI2). One-tailed p values (t=1.482 p=0.070; t=1.641 p=0.051). Appendix item lists do not match Table 2 item counts (RA 3 vs 4, Explorative 4 vs 5, Exploitative 5 vs 4; appendix also lists Competitive Pressure not in model) — wording left null. Performance AVE 0.507. Ethical-dilemma moderation (H9-H11) only in Figure 2 values. Q2: GenAI .247, ExI1 .058, ExI2 .22, P .199; f2 in Table 5. Worklist status 'not eligible'."
+}

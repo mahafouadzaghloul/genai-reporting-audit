@@ -1,0 +1,556 @@
+{
+ "rec": "899",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2227-7102/14/11/1209 (html; DOM table text + table notes)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "237",
+     "where": "Table 1 caption",
+     "quote": "Table 1. Sample profile (n = 237)."
+    }
+   ],
+   "software": "SmartPLS 4.0",
+   "method": "PLS-SEM",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "Perceived ease of use Item 1",
+       "wording": "Learning how to use GenAI tools is easy for me.",
+       "loading": "0.72"
+      },
+      {
+       "code": "Perceived ease of use Item 2",
+       "wording": "My interaction with GenAI tools is clear and simple.",
+       "loading": "0.83"
+      },
+      {
+       "code": "Perceived ease of use Item 3",
+       "wording": "I find GenAI tools easy to use for my teaching.",
+       "loading": "0.82"
+      },
+      {
+       "code": "Perceived ease of use Item 4",
+       "wording": "It is easy for me to become skillful in using GenAI tools.",
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "Perceived usefulness Item 1",
+       "wording": "I find GenAI tools useful for performing my teaching duties.",
+       "loading": "0.86"
+      },
+      {
+       "code": "Perceived usefulness Item 2",
+       "wording": "Using GenAI tools increases my chances of achieving high job performance.",
+       "loading": "0.82"
+      },
+      {
+       "code": "Perceived usefulness Item 3",
+       "wording": "Using GenAI tools helps me accomplish my teaching tasks effortlessly.",
+       "loading": "0.80"
+      },
+      {
+       "code": "Perceived usefulness Item 4",
+       "wording": "Using GenAI tools increases my productivity.",
+       "loading": "0.86"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    },
+    {
+     "name": "Perceived trust",
+     "abbr": "PT",
+     "items": [
+      {
+       "code": "Perceived trust Item 1",
+       "wording": "I will use the GenAI tools if I feel that the content is trustworthy.",
+       "loading": "0.82"
+      },
+      {
+       "code": "Perceived trust Item 2",
+       "wording": "I will use the GenAI tools if I feel that these tools provide reliable information.",
+       "loading": "0.92"
+      },
+      {
+       "code": "Perceived trust Item 3",
+       "wording": "I will use the GenAI tools if I feel that these tools meet my expectations.",
+       "loading": "0.75"
+      },
+      {
+       "code": "Perceived trust Item 4",
+       "wording": "I will use the GenAI tools if I feel that these tools are secure.",
+       "loading": "0.87"
+      },
+      {
+       "code": "Perceived trust Item 5",
+       "wording": "I will use the GenAI tools if the data use poses no risks to teacher and learner privacy.",
+       "loading": "089"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    },
+    {
+     "name": "AI literacy",
+     "abbr": "AIL",
+     "items": [
+      {
+       "code": "AI literacy Item 1",
+       "wording": "I can use AI applications or products to improve my work efficiency.",
+       "loading": "0.91"
+      },
+      {
+       "code": "AI literacy Item 2",
+       "wording": "I can evaluate the capabilities and limitations of an AI application or product after using it for a while.",
+       "loading": "0.92"
+      },
+      {
+       "code": "AI literacy Item 3",
+       "wording": "I always comply with ethical principles when using AI applications or products.",
+       "loading": "0.87"
+      },
+      {
+       "code": "AI literacy Item 4",
+       "wording": "I am alert to privacy and information security issues when using AI applications or products.",
+       "loading": "0.86"
+      }
+     ],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.79",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    },
+    {
+     "name": "IntelligentTPACK",
+     "abbr": "ITPACK",
+     "items": [
+      {
+       "code": "IntelligentTPACK Item 1",
+       "wording": "In teaching my field, I know how to use different GenAI tools for adaptive and real-time feedback.",
+       "loading": "0.89"
+      },
+      {
+       "code": "IntelligentTPACK Item 2",
+       "wording": "In teaching my field, I know how to use different GenAI tools for personalized learning.",
+       "loading": "0.83"
+      },
+      {
+       "code": "IntelligentTPACK Item 3",
+       "wording": "In teaching my field, I know how to use different GenAI tools for generate quiz and assessments.",
+       "loading": "0.89"
+      },
+      {
+       "code": "IntelligentTPACK Item 4",
+       "wording": "I can teach lessons that appropriately combine my teaching content, GenAI tools, and teaching strategies.",
+       "loading": "0.93"
+      },
+      {
+       "code": "IntelligentTPACK Item 5",
+       "wording": "I can take a leadership role among my colleagues in the integration of GenAI tools into our teaching field.",
+       "loading": "0.91"
+      },
+      {
+       "code": "IntelligentTPACK Item 6",
+       "wording": "I can select various GenAI tools to monitor students’ learning in my teaching process.",
+       "loading": "0.80"
+      }
+     ],
+     "alpha": "0.94",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.77",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    },
+    {
+     "name": "GenAI acceptance",
+     "abbr": "GA",
+     "items": [
+      {
+       "code": "GenAI acceptance Item 1",
+       "wording": "I look forward to use GenAI tools in my teaching.",
+       "loading": "0.88"
+      },
+      {
+       "code": "GenAI acceptance Item 2",
+       "wording": "I intend to use GenAI tools in my future teaching.",
+       "loading": "0.94"
+      },
+      {
+       "code": "GenAI acceptance Item 3",
+       "wording": "I plan to use GenAI tools in my future teaching.",
+       "loading": "0.92"
+      },
+      {
+       "code": "GenAI acceptance Item 4",
+       "wording": "I support the adoption of GenAI tools in higher education.",
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.78",
+     "where": "Table 2; wording from 'Survey' appendix table"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 3",
+    "labels": [
+     "Perceived ese of use",
+     "Perceived usefulness",
+     "Perceived trust",
+     "AI literacy",
+     "Intelligent TPACK",
+     "GenAI acceptance"
+    ],
+    "matrix": [
+     [
+      "0.79",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.44",
+      "0.84",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.24",
+      "0.48",
+      "0.85",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.39",
+      "0.25",
+      "0.30",
+      "0.89",
+      "",
+      ""
+     ],
+     [
+      "0.53",
+      "0.40",
+      "0.27",
+      "0.30",
+      "0.88",
+      ""
+     ],
+     [
+      "0.69",
+      "0.47",
+      "0.34",
+      "0.60",
+      "0.58",
+      "0.88"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "The square roots of the AVE values for all constructs (illustrated in Table 3) exceeded their respective intercorrelations, with HTMT values consistently below 0.85."
+   },
+   "htmt": {
+    "where": "Table 3 (values in parentheses)",
+    "labels": [
+     "Perceived ese of use",
+     "Perceived usefulness",
+     "Perceived trust",
+     "AI literacy",
+     "Intelligent TPACK",
+     "GenAI acceptance"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.53",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.31",
+      "0.51",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.42",
+      "0.27",
+      "0.29",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58",
+      "0.44",
+      "0.28",
+      "0.68",
+      "",
+      ""
+     ],
+     [
+      "0.79",
+      "0.52",
+      "0.37",
+      "0.64",
+      "0.62",
+      ""
+     ]
+    ],
+    "claim": "with HTMT values consistently below 0.85"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PU -> GenAI acceptance",
+     "beta": "0.16",
+     "se": "0.12",
+     "t": "1.35",
+     "p": null,
+     "ci": "[−0.01, 0.43]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H2: PEU -> GenAI acceptance",
+     "beta": "0.48",
+     "se": "0.10",
+     "t": "4.53 **",
+     "p": null,
+     "ci": "[0.28, 0.69]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H3: PEU -> PU",
+     "beta": "0.28",
+     "se": "0.12",
+     "t": "2.23 *",
+     "p": null,
+     "ci": "[0.04, 0.53]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H4: ITPACK -> PU",
+     "beta": "0.23",
+     "se": "0.15",
+     "t": "1.47",
+     "p": null,
+     "ci": "[−0.10, 0.49]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H5: ITPACK -> PEU",
+     "beta": "0.49",
+     "se": "0.16",
+     "t": "3.02 **",
+     "p": null,
+     "ci": "[0.17, 0.80]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H6: ITPACK -> GenAI acceptance (direct)",
+     "beta": "0.04",
+     "se": "0.09",
+     "t": "0.40",
+     "p": null,
+     "ci": "[−0.16, 0.19]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H6: ITPACK -> PEU -> GenAI acceptance (indirect)",
+     "beta": "0.23",
+     "se": "0.09",
+     "t": "2.36 *",
+     "p": null,
+     "ci": "[0.08, 0.46]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H6: ITPACK -> GenAI acceptance (total)",
+     "beta": "0.33",
+     "se": "0.10",
+     "t": "3.20 **",
+     "p": null,
+     "ci": "[0.13, 0.53]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H7: AIL -> PU (direct)",
+     "beta": "−0.13",
+     "se": "0.13",
+     "t": "0.91",
+     "p": null,
+     "ci": "[−0.39, 0.15]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H7: AIL -> PT -> PU (indirect)",
+     "beta": "0.12",
+     "se": "0.05",
+     "t": "2.10 *",
+     "p": null,
+     "ci": "[0.02, 0.23]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H7: AIL -> PU (total)",
+     "beta": "0.25",
+     "se": "0.12",
+     "t": "2.01 *",
+     "p": null,
+     "ci": "[0.02, 0.49]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H8: AIL -> PEU (direct)",
+     "beta": "0.08",
+     "se": "0.15",
+     "t": "0.49",
+     "p": null,
+     "ci": "[−0.21, 0.37]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H8: AIL -> ITPACK -> PEU (indirect)",
+     "beta": "0.31",
+     "se": "0.12",
+     "t": "2.54 *",
+     "p": null,
+     "ci": "[0.10, 0.56]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H8: AIL -> PEU (total)",
+     "beta": "0.39",
+     "se": "0.11",
+     "t": "3.49 **",
+     "p": null,
+     "ci": "[0.18, 0.61]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H9: AIL -> ITPACK",
+     "beta": "0.64",
+     "se": "0.07",
+     "t": "8.55 **",
+     "p": null,
+     "ci": "[0.48, 0.77]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H10: AIL -> GenAI acceptance",
+     "beta": "0.35",
+     "se": "0.09",
+     "t": "3.83 **",
+     "p": null,
+     "ci": "[0.13, 0.50]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H11: AIL -> PT",
+     "beta": "0.30",
+     "se": "0.12",
+     "t": "2.44 *",
+     "p": null,
+     "ci": "[0.06, 0.54]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    },
+    {
+     "path": "H12: PT -> PU",
+     "beta": "0.39",
+     "se": "0.11",
+     "t": "3.38 **",
+     "p": null,
+     "ci": "[0.16, 0.60]",
+     "supported": null,
+     "where": "Table 4 (** p < 0.001, * p < 0.05; 97% CI)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Perceived ease of use",
+     "value": "0.29"
+    },
+    {
+     "construct": "Perceived usefulness",
+     "value": "0.38"
+    },
+    {
+     "construct": "Perceived trust",
+     "value": "0.10"
+    },
+    {
+     "construct": "IntelligentTPACK",
+     "value": "0.42"
+    },
+    {
+     "construct": "GenAI acceptance",
+     "value": "0.65"
+    }
+   ]
+  }
+ ],
+ "notes": "PT item 5 loading printed '089' (missing decimal point). Table 3 row label 'Perceived ese of use' typo. HTMT AIL-ITPACK 0.68 vs correlation 0.30 (odd large gap; others close). Text says HTMT 'should be greater than 0.85 to indicate discriminant validity' (reversed). Table 4 indirect rows printed 'In direct'. No p column; t-values with stars. R2 adjusted: PEU .27, PU .34, PT .08, ITPACK .41, GA .63; Q2: .10,.02,.05,.40,.38. 97% CI as printed. No CMB found (search 'common method|Harman' returned nothing). Item codes not printed (used 'Item k')."
+}

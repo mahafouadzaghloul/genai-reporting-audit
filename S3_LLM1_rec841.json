@@ -1,0 +1,414 @@
+{
+ "rec": "841",
+ "status": "ok",
+ "source": "https://nalans.com/index.php/nalans/article/view/1254/409 (OJS pdf.js viewer; text layer read in-page, not downloaded)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "80",
+     "where": "Table 1 header",
+     "quote": "Frequency (n 80)"
+    }
+   ],
+   "software": "SPSS (Version 28)",
+   "method": "regression (multiple regression)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.75",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.70",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.75",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Hedonic Motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HM2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HM3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Price Value",
+     "abbr": "PV",
+     "items": [
+      {
+       "code": "PV1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PV2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "PV3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.75",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Habit",
+     "abbr": "HT",
+     "items": [
+      {
+       "code": "HT1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HT2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HT3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "HT4",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.75",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    },
+    {
+     "name": "Usage Behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "UB1",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "UB2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "UB3",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "α > 0.70",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (alpha given only as threshold string)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PE -> BI",
+     "beta": "-0.221",
+     "se": "0.139",
+     "t": "-1.588",
+     "p": "0.117",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "-0.182",
+     "se": "0.128",
+     "t": "-1.427",
+     "p": "0.158",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "SI -> BI",
+     "beta": "-0.077",
+     "se": "0.117",
+     "t": "-0.661",
+     "p": "0.511",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "-0.117",
+     "se": "0.112",
+     "t": "-1.042",
+     "p": "0.301",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "HM -> BI",
+     "beta": "-0.203",
+     "se": "0.114",
+     "t": "-1.785",
+     "p": "0.078",
+     "ci": null,
+     "supported": "No (marginal)",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "PV -> BI",
+     "beta": "-0.073",
+     "se": "0.107",
+     "t": "-0.687",
+     "p": "0.495",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "HT -> BI",
+     "beta": "-0.119",
+     "se": "0.125",
+     "t": "-0.952",
+     "p": "0.344",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "Constant (BI model)",
+     "beta": "6.058",
+     "se": "1.124",
+     "t": "5.388",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 3 (B unstandardized)"
+    },
+    {
+     "path": "BI -> UB",
+     "beta": "-0.007",
+     "se": "0.100",
+     "t": "-0.069",
+     "p": "0.945",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 4 (B unstandardized)"
+    },
+    {
+     "path": "FC -> UB",
+     "beta": "-0.093",
+     "se": "0.096",
+     "t": "-0.963",
+     "p": "0.338",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 4 (B unstandardized)"
+    },
+    {
+     "path": "HT -> UB",
+     "beta": "0.006",
+     "se": "0.110",
+     "t": "0.053",
+     "p": "0.958",
+     "ci": null,
+     "supported": "No",
+     "where": "Table 4 (B unstandardized)"
+    },
+    {
+     "path": "Constant (UB model)",
+     "beta": "3.289",
+     "se": "0.556",
+     "t": "5.912",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Yes",
+     "where": "Table 4 (B unstandardized)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": ".13 (adjusted .04)"
+    },
+    {
+     "construct": "UB",
+     "value": ".01 (adjusted −.03)"
+    }
+   ]
+  }
+ ],
+ "notes": "Mixed-methods; regression only. Cronbach alpha reported only as thresholds ('α > 0.80' etc.), no exact values; items only as code ranges (PE1-PE4 ...). Text claims 'Construct validity is also supported by the measurement model' but no measurement model is reported. All BI predictors negative. F(7,72)=1.52, R2=.13; F(3,76)=0.31, R2=.01. Table 1 n=80 (percentages consistent). Worklist status was 'no usable statistics'."
+}

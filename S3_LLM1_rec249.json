@@ -1,0 +1,454 @@
+{
+ "rec": "249",
+ "status": "ok",
+ "source": "https://journals.sagepub.com/doi/full/10.1177/21582440251410620 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "214",
+     "where": "method",
+     "quote": "the research model analyzed data from 214 participants"
+    },
+    {
+     "value": "214",
+     "where": "Table 2",
+     "quote": "Subjects (N = 214)"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM (partial least squares)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test (single factor 41.65%)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Generative AI use",
+     "abbr": null,
+     "items": [
+      {
+       "code": "GAU1",
+       "wording": "I use generative AI as a way of acquiring knowledge.",
+       "loading": "0.960"
+      },
+      {
+       "code": "GAU2",
+       "wording": "I frequently use generative AI when I need to improve my knowledge on a topic or issue.",
+       "loading": "0.959"
+      },
+      {
+       "code": "GAU3",
+       "wording": "When I am working on a challenging problem, I often use generative AI to find solutions to similar problems.",
+       "loading": "0.901"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.941",
+     "rho_a": null,
+     "ave": "0.884",
+     "where": "Table 3; items Table 1"
+    },
+    {
+     "name": "Trust",
+     "abbr": null,
+     "items": [
+      {
+       "code": "TRU1",
+       "wording": "Even if not monitored, I would trust generative AI to do the job right.",
+       "loading": "0.907"
+      },
+      {
+       "code": "TRU 2",
+       "wording": "I have assurance generative AI is a trustworthy service.",
+       "loading": "0.97"
+      },
+      {
+       "code": "TRU 3",
+       "wording": "I feel generative AI is generally reliable.",
+       "loading": "0.909"
+      },
+      {
+       "code": "TRU 4",
+       "wording": "I believe generative AI is honest.",
+       "loading": "0.949"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.970",
+     "rho_a": null,
+     "ave": "0.873",
+     "where": "Table 3; items Table 1"
+    },
+    {
+     "name": "Perceived risk",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PRI1",
+       "wording": "In general, it would be risky to give information to generative AI.",
+       "loading": "0.935"
+      },
+      {
+       "code": "PRI 2",
+       "wording": "There would be high potential for loss associated with giving information to generative AI.",
+       "loading": "0.952"
+      },
+      {
+       "code": "PRI 3",
+       "wording": "There would be too much uncertainty associated with giving information to generative AI.",
+       "loading": "0.963"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.967",
+     "rho_a": null,
+     "ave": "0.903",
+     "where": "Table 3; items Table 1"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PUS1",
+       "wording": "Using generative AI helped me accomplish task more quickly.",
+       "loading": "0.947"
+      },
+      {
+       "code": "PUS2",
+       "wording": "Using generative AI enhanced my tasks effectiveness.",
+       "loading": "0.955"
+      },
+      {
+       "code": "PUS3",
+       "wording": "Using generative AI made it easier to do my tasks.",
+       "loading": "0.837"
+      },
+      {
+       "code": "PUS4",
+       "wording": "Overall, using generative AI was useful.",
+       "loading": "0.950"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.948",
+     "rho_a": null,
+     "ave": "0.853",
+     "where": "Table 3; items Table 1"
+    },
+    {
+     "name": "Perceived enjoyment",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PEN1",
+       "wording": "Using generative AI is pleasurable.",
+       "loading": "0.953"
+      },
+      {
+       "code": "PEN 2",
+       "wording": "I have fun with using generative AI.",
+       "loading": "0.980"
+      },
+      {
+       "code": "PEN 3",
+       "wording": "I find using generative AI to be interesting.",
+       "loading": "0.916"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.984",
+     "rho_a": null,
+     "ave": "0.903",
+     "where": "Table 3; items Table 1"
+    },
+    {
+     "name": "Generative AI usage habit",
+     "abbr": null,
+     "items": [
+      {
+       "code": "GAH1",
+       "wording": "The use of generative AI has become a habit for me.",
+       "loading": "0.962"
+      },
+      {
+       "code": "GAH2",
+       "wording": "Using generative AI has become natural for me.",
+       "loading": "0.972"
+      },
+      {
+       "code": "GAH3",
+       "wording": "When faced with a particular task, using generative AI is an obvious choice for me.",
+       "loading": "0.937"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.954",
+     "rho_a": null,
+     "ave": "0.916",
+     "where": "Table 3; items Table 1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4",
+    "labels": [
+     "1. Generative AI use",
+     "2. Trust",
+     "3. Perceived risk",
+     "4. Perceived usefulness",
+     "5. Perceived enjoyment",
+     "6. Generative AI usage habit"
+    ],
+    "matrix": [
+     [
+      ".940",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".342",
+      ".934",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−.270",
+      "−.601",
+      ".950",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".589",
+      ".294",
+      "−.089",
+      ".923",
+      "",
+      ""
+     ],
+     [
+      ".298",
+      ".258",
+      "−.042",
+      ".279",
+      ".950",
+      ""
+     ],
+     [
+      ".572",
+      ".318",
+      "−.031",
+      ".829",
+      ".196",
+      ".957"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "The square roots of the AVEs, which appear on the diagonal, were greater than the inter-construct correlations, demonstrating adequate discriminant validity."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 4",
+    "labels": [
+     "1. Generative AI use",
+     "2. Trust",
+     "3. Perceived risk",
+     "4. Perceived usefulness",
+     "5. Perceived enjoyment",
+     "6. Generative AI usage habit"
+    ],
+    "matrix": [
+     [
+      ".940",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".342",
+      ".934",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−.270",
+      "−.601",
+      ".950",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".589",
+      ".294",
+      "−.089",
+      ".923",
+      "",
+      ""
+     ],
+     [
+      ".298",
+      ".258",
+      "−.042",
+      ".279",
+      ".950",
+      ""
+     ],
+     [
+      ".572",
+      ".318",
+      "−.031",
+      ".829",
+      ".196",
+      ".957"
+     ]
+    ],
+    "note": "lower triangle; diagonal sqrtAVE"
+   },
+   "paths": [
+    {
+     "path": "H1: Trust -> Generative AI use",
+     "beta": "−.027",
+     "se": null,
+     "t": ".456",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2a: Perceived risk -> Generative AI use",
+     "beta": "−.246",
+     "se": null,
+     "t": "4.091",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2b: Perceived risk -> Trust",
+     "beta": "−.591",
+     "se": null,
+     "t": "12.569",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3a: Perceived usefulness -> Generative AI use",
+     "beta": ".262",
+     "se": null,
+     "t": "2.738",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3b: Perceived usefulness -> Trust",
+     "beta": "−.096",
+     "se": null,
+     "t": "1.109",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H4a: Perceived enjoyment -> Generative AI use",
+     "beta": ".158",
+     "se": null,
+     "t": "2.351",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H4b: Perceived enjoyment -> Trust",
+     "beta": ".193",
+     "se": null,
+     "t": "4.605",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5a: Generative AI usage habit -> Generative AI use",
+     "beta": ".325",
+     "se": null,
+     "t": "4.195",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5b: Generative AI usage habit -> Trust",
+     "beta": ".342",
+     "se": null,
+     "t": "4.784",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5c: Generative AI usage habit -> Perceived risk",
+     "beta": "−.031",
+     "se": null,
+     "t": ".355",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5d: Generative AI usage habit -> Perceived usefulness",
+     "beta": ".829",
+     "se": null,
+     "t": "52.528",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5e: Generative AI usage habit -> Perceived enjoyment",
+     "beta": ".196",
+     "se": null,
+     "t": "2.769",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Generative AI use",
+     "value": "44.5%"
+    },
+    {
+     "construct": "Trust",
+     "value": "48.6%"
+    }
+   ]
+  }
+ ],
+ "notes": "No Cronbach alpha; software not named (PLS). Item M/SD in Table 3. Habit -> PU 0.829 equals their correlation (single predictor). PEN CR .984 with loadings .953/.980/.916. Item codes have spaces as printed ('TRU 2')."
+}

@@ -1,0 +1,353 @@
+{
+ "rec": "705",
+ "status": "ok",
+ "source": "https://asianonlinejournals.com/index.php/JEELR/article/view/7395/3301 (OJS pdf.js viewer; text layer via pdf.js getTextContent)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "280",
+     "where": "3.1 / 4",
+     "quote": "This study achieved 280 complete responses"
+    }
+   ],
+   "software": "GSCA (software not named)",
+   "method": "other (GSCA - generalized structured component analysis)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Technological pedagogical knowledge",
+     "abbr": "TPK",
+     "items": [
+      {
+       "code": "TPK1",
+       "wording": "I know how to integrate Microsoft Copilot into lesson plans.",
+       "loading": "0.652"
+      },
+      {
+       "code": "TPK2",
+       "wording": "I can select appropriate Copilot features to support my teaching.",
+       "loading": "0.724"
+      },
+      {
+       "code": "TPK3",
+       "wording": "I can design effective learning activities with the help of Microsoft Copilot.",
+       "loading": "0.725"
+      },
+      {
+       "code": "TPK4",
+       "wording": "I can use Microsoft Copilot to adapt content to student needs.",
+       "loading": "0.707"
+      },
+      {
+       "code": "TPK5",
+       "wording": "I understand how Copilot can enhance technology-based pedagogy.",
+       "loading": "0.73"
+      }
+     ],
+     "alpha": "0.751",
+     "cr": "0.834",
+     "rho_a": null,
+     "ave": "0.501",
+     "where": "Table 2 (PVE recorded as ave; 'Rho' = composite reliability recorded as cr), Table 3 loadings, Table 1 wording"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": "Learning to operate Microsoft Copilot is easy for me.",
+       "loading": "0.806"
+      },
+      {
+       "code": "PEOU2",
+       "wording": "My interaction with Microsoft Copilot is clear and understandable.",
+       "loading": "0.813"
+      },
+      {
+       "code": "PEOU3",
+       "wording": "I find Microsoft Copilot easy to use.",
+       "loading": "0.833"
+      },
+      {
+       "code": "PEOU4",
+       "wording": "It is easy for me to become skillful at using Microsoft Copilot.",
+       "loading": "0.89"
+      },
+      {
+       "code": "PEOU5",
+       "wording": "I can effectively use microsoft copilot without much assistance.",
+       "loading": "0.744"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.67",
+     "where": "Table 2 (PVE recorded as ave; 'Rho' = composite reliability recorded as cr), Table 3 loadings, Table 1 wording"
+    },
+    {
+     "name": "Teaching self-efficacy",
+     "abbr": "SE",
+     "items": [
+      {
+       "code": "SE1",
+       "wording": "I am confident in my ability to use AI tools in teaching.",
+       "loading": "0.824"
+      },
+      {
+       "code": "SE2",
+       "wording": "I feel capable of solving problems that arise when using Microsoft Copilot.",
+       "loading": "0.768"
+      },
+      {
+       "code": "SE3",
+       "wording": "I believe I can successfully use Copilot to enhance my instruction.",
+       "loading": "0.867"
+      },
+      {
+       "code": "SE4",
+       "wording": "I am comfortable experimenting with new AI tools in the classroom.",
+       "loading": "0.811"
+      },
+      {
+       "code": "SE5",
+       "wording": "I feel self-assured when integrating Microsoft Copilot into my teaching.",
+       "loading": "0.808"
+      }
+     ],
+     "alpha": "0.875",
+     "cr": "0.909",
+     "rho_a": null,
+     "ave": "0.666",
+     "where": "Table 2 (PVE recorded as ave; 'Rho' = composite reliability recorded as cr), Table 3 loadings, Table 1 wording"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Using Microsoft Copilot improves my teaching efficiency.",
+       "loading": "0.808"
+      },
+      {
+       "code": "PU2",
+       "wording": "Microsoft Copilot helps me prepare teaching materials more quickly.",
+       "loading": "0.777"
+      },
+      {
+       "code": "PU3",
+       "wording": "Microsoft Copilot enhances the quality of my lesson planning.",
+       "loading": "0.8"
+      }
+     ],
+     "alpha": "0.71",
+     "cr": "0.838",
+     "rho_a": null,
+     "ave": "0.633",
+     "where": "Table 2 (PVE recorded as ave; 'Rho' = composite reliability recorded as cr), Table 3 loadings, Table 1 wording"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I intend to use Microsoft Copilot in my teaching practice.",
+       "loading": "0.856"
+      },
+      {
+       "code": "BI2",
+       "wording": "I will frequently use Microsoft Copilot in the near future.",
+       "loading": "0.855"
+      },
+      {
+       "code": "BI3",
+       "wording": "I plan to incorporate Microsoft Copilot into future lesson planning.",
+       "loading": "0.82"
+      },
+      {
+       "code": "BI4",
+       "wording": "I am likely to recommend Microsoft Copilot to other educators.",
+       "loading": "0.711"
+      },
+      {
+       "code": "BI5",
+       "wording": "I will continue using Microsoft Copilot if it is made available.",
+       "loading": "0.629"
+      }
+     ],
+     "alpha": "0.834",
+     "cr": "0.884",
+     "rho_a": null,
+     "ave": "0.608",
+     "where": "Table 2 (PVE recorded as ave; 'Rho' = composite reliability recorded as cr), Table 3 loadings, Table 1 wording"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 4 (pairs list converted to lower triangle; SE and 95% CI per pair in notes)",
+    "labels": [
+     "TPK",
+     "PEOU",
+     "SE",
+     "PU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.689",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.786",
+      "0.705",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.566",
+      "0.563",
+      "0.438",
+      "",
+      ""
+     ],
+     [
+      "0.701",
+      "0.71",
+      "0.781",
+      "0.307",
+      ""
+     ]
+    ],
+    "claim": "No pair exceeded the threshold of 0.85. All 95% confidence intervals did not reach the threshold of 1.0 which confirmed that the constructs in the model met the requirements of discriminant validity."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "TPK -> PEOU",
+     "beta": "0.562",
+     "se": "0.046",
+     "t": null,
+     "p": null,
+     "ci": "[0.468, 0.645]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "TPK -> SE",
+     "beta": "0.422",
+     "se": "0.068",
+     "t": null,
+     "p": null,
+     "ci": "[0.272, 0.55]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "PEOU -> SE",
+     "beta": "0.387",
+     "se": "0.065",
+     "t": null,
+     "p": null,
+     "ci": "[0.279, 0.532]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "PU -> SE",
+     "beta": "-0.001",
+     "se": "0.058",
+     "t": null,
+     "p": null,
+     "ci": "[-0.114, 0.114]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "TPK -> PU",
+     "beta": "0.236",
+     "se": "0.077",
+     "t": null,
+     "p": null,
+     "ci": "[0.096, 0.381]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "PEOU -> PU",
+     "beta": "0.318",
+     "se": "0.06",
+     "t": null,
+     "p": null,
+     "ci": "[0.206, 0.435]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "TPK -> BI",
+     "beta": "0.166",
+     "se": "0.051",
+     "t": null,
+     "p": null,
+     "ci": "[0.07, 0.258]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "PEOU -> BI",
+     "beta": "0.309",
+     "se": "0.059",
+     "t": null,
+     "p": null,
+     "ci": "[0.21, 0.428]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "SE -> BI",
+     "beta": "0.416",
+     "se": "0.058",
+     "t": null,
+     "p": null,
+     "ci": "[0.323, 0.543]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    },
+    {
+     "path": "PU -> BI",
+     "beta": "-0.113",
+     "se": "0.045",
+     "t": null,
+     "p": null,
+     "ci": "[-0.193, -0.021]",
+     "supported": null,
+     "where": "Table 5 (GSCA; 95% CI)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.559 (text: 'explained 55.9% of the variance')"
+    }
+   ]
+  }
+ ],
+ "notes": "GSCA rather than PLS/CB-SEM. HTMT SE/CI: TPK-PEOU 0.05 [0.554,0.788]; TPK-SE 0.045 [0.664,0.886]; TPK-PU 0.086 [0.337,0.733]; TPK-BI 0.046 [0.58,0.794]; PEOU-SE 0.045 [0.596,0.804]; PEOU-PU 0.062 [0.322,0.69]; PEOU-BI 0.045 [0.617,0.816]; SE-PU 0.084 [0.252,0.592]; SE-BI 0.038 [0.701,0.856]; PU-BI 0.082 [0.149,0.48]. Loading SE and CI in Table 3 (not stored). Text claims 'All PVE values are greater than 0.5 (from 0.501 to 0.67)'. PU alpha 0.71 with loadings ~0.78-0.81 (3 items) - plausible-ish but low. Header says 2025, 13(3): 479-487 while DOI is v12i3. Removed 85 + 47 responses -> 280 'approximately 70%' of initial (implies ~412). Text says PU->BI negative 'and statistically significant'. No CMB. Fit FIT .562 AFIT .558 GFI .987 SRMR .047 (Figure 4)."
+}

@@ -1,0 +1,1324 @@
+{
+ "rec": "388",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2227-7102/16/7/1173 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1 Gen Y",
+   "n_statements": [
+    {
+     "value": "437",
+     "where": "Table 2",
+     "quote": "Gen Y (n = 437)"
+    }
+   ],
+   "software": "SmartPLS 4",
+   "method": "PLS-SEM (PLS-MGA)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (<50%) and full-collinearity VIF",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "AI Competency Capability",
+     "abbr": "AICC",
+     "items": [
+      {
+       "code": "AICC1",
+       "wording": "I possess sufficient knowledge to use Generative AI tools effectively in my professional work.",
+       "loading": "0.78"
+      },
+      {
+       "code": "AICC2",
+       "wording": "I can critically evaluate the accuracy and reliability of AI-generated outputs before using them.",
+       "loading": "0.81"
+      },
+      {
+       "code": "AICC3",
+       "wording": "I understand the capabilities, limitations, and potential risks of Generative AI systems.",
+       "loading": "0.75"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "AI Utilisation Behaviour",
+     "abbr": "AIUB",
+     "items": [
+      {
+       "code": "AIUB1",
+       "wording": "I regularly use Generative AI to support my academic or administrative tasks.",
+       "loading": "0.76"
+      },
+      {
+       "code": "AIUB2",
+       "wording": "I integrate Generative AI into my routine professional activities whenever appropriate.",
+       "loading": "0.79"
+      },
+      {
+       "code": "AIUB3",
+       "wording": "I actively explore new ways to use Generative AI to improve my work.",
+       "loading": "0.74"
+      }
+     ],
+     "alpha": "0.78",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "Perceived Usability",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Generative AI systems are easy for me to learn.",
+       "loading": "0.77"
+      },
+      {
+       "code": "PU2",
+       "wording": "Interacting with Generative AI systems is clear and easy to understand.",
+       "loading": "0.80"
+      },
+      {
+       "code": "PU3",
+       "wording": "I find Generative AI systems easy to use in my professional activities.",
+       "loading": "0.75"
+      },
+      {
+       "code": "PU4",
+       "wording": "Overall, Generative AI applications are user-friendly.",
+       "loading": "0.73"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "Perceived Strategic Value",
+     "abbr": "PSV",
+     "items": [
+      {
+       "code": "PSV1",
+       "wording": "Generative AI can improve the quality of teaching, research, and administrative work.",
+       "loading": "0.82"
+      },
+      {
+       "code": "PSV2",
+       "wording": "Generative AI contributes to innovation within higher education institutions.",
+       "loading": "0.79"
+      },
+      {
+       "code": "PSV3",
+       "wording": "The strategic benefits of Generative AI outweigh the effort required to implement it.",
+       "loading": "0.81"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.65",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "AI ethical awareness",
+     "abbr": "AIEA",
+     "items": [
+      {
+       "code": "AIEA1",
+       "wording": "I consider ethical issues before using Generative AI in professional activities.",
+       "loading": "0.74"
+      },
+      {
+       "code": "AIEA2",
+       "wording": "I recognise the importance of protecting privacy and confidential information when using AI.",
+       "loading": "0.77"
+      },
+      {
+       "code": "AIEA3",
+       "wording": "I am aware of potential biases and inaccuracies in AI-generated outputs.",
+       "loading": "0.73"
+      },
+      {
+       "code": "AIEA4",
+       "wording": "I understand my ethical responsibility when using AI-generated content.",
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.79",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.58",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "Academic Engagement",
+     "abbr": "AE",
+     "items": [
+      {
+       "code": "AE1",
+       "wording": "Using Generative AI increases my engagement in academic or professional activities.",
+       "loading": "0.78"
+      },
+      {
+       "code": "AE2",
+       "wording": "Generative AI motivates me to participate more actively in teaching, research, or institutional work.",
+       "loading": "0.80"
+      },
+      {
+       "code": "AE3",
+       "wording": "Generative AI helps me remain actively involved in my professional responsibilities.",
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "AI Self-Efficacy",
+     "abbr": "AISE",
+     "items": [
+      {
+       "code": "AISE1",
+       "wording": "I am confident in my ability to use Generative AI effectively.",
+       "loading": "0.79"
+      },
+      {
+       "code": "AISE2",
+       "wording": "I can solve most problems that arise while using Generative AI.",
+       "loading": "0.82"
+      },
+      {
+       "code": "AISE3",
+       "wording": "I feel capable of learning advanced Generative AI applications independently.",
+       "loading": "0.77"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "Perceived Performance Outcomes",
+     "abbr": "PPO",
+     "items": [
+      {
+       "code": "PPO1",
+       "wording": "Using Generative AI improves my work performance.",
+       "loading": "0.75"
+      },
+      {
+       "code": "PPO2",
+       "wording": "Generative AI enables me to complete tasks more efficiently.",
+       "loading": "0.78"
+      },
+      {
+       "code": "PPO3",
+       "wording": "Generative AI enhances the quality of my professional outputs.",
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "Responsible AI behaviour",
+     "abbr": "RAIUB",
+     "items": [
+      {
+       "code": "RAIUB1",
+       "wording": "I verify AI-generated information before applying it in my work.",
+       "loading": "0.77"
+      },
+      {
+       "code": "RAIUB2",
+       "wording": "I use Generative AI in ways that comply with institutional policies and ethical standards.",
+       "loading": "0.80"
+      },
+      {
+       "code": "RAIUB3",
+       "wording": "I use Generative AI responsibly while maintaining academic integrity and professional accountability.",
+       "loading": "0.78"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 6 (Gen Y); items Table A1"
+    },
+    {
+     "name": "AI Adoption Intention",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": "I intend to increase my use of Generative AI in the future.",
+       "loading": "0.81"
+      },
+      {
+       "code": "AAI2",
+       "wording": "I plan to integrate Generative AI into more of my professional activities.",
+       "loading": "0.79"
+      },
+      {
+       "code": "AAI3",
+       "wording": "I would recommend using Generative AI to colleagues when appropriate.",
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.66",
+     "where": "Table 6 (Gen Y); items Table A1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 8 (S1 Gen Y)",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "0.78",
+      "0.55",
+      "0.49",
+      "0.51",
+      "0.44",
+      "0.46",
+      "0.57",
+      "0.41",
+      "0.43",
+      "0.52"
+     ],
+     [
+      "0.55",
+      "0.77",
+      "0.52",
+      "0.57",
+      "0.45",
+      "0.61",
+      "0.51",
+      "0.46",
+      "0.44",
+      "0.54"
+     ],
+     [
+      "0.49",
+      "0.52",
+      "0.77",
+      "0.63",
+      "0.40",
+      "0.43",
+      "0.46",
+      "0.41",
+      "0.39",
+      "0.58"
+     ],
+     [
+      "0.51",
+      "0.57",
+      "0.63",
+      "0.81",
+      "0.43",
+      "0.46",
+      "0.49",
+      "0.43",
+      "0.41",
+      "0.64"
+     ],
+     [
+      "0.44",
+      "0.45",
+      "0.40",
+      "0.43",
+      "0.76",
+      "0.41",
+      "0.42",
+      "0.38",
+      "0.55",
+      "0.44"
+     ],
+     [
+      "0.46",
+      "0.61",
+      "0.43",
+      "0.46",
+      "0.41",
+      "0.79",
+      "0.48",
+      "0.53",
+      "0.42",
+      "0.49"
+     ],
+     [
+      "0.57",
+      "0.51",
+      "0.46",
+      "0.49",
+      "0.42",
+      "0.48",
+      "0.79",
+      "0.43",
+      "0.41",
+      "0.47"
+     ],
+     [
+      "0.41",
+      "0.46",
+      "0.41",
+      "0.43",
+      "0.38",
+      "0.53",
+      "0.43",
+      "0.77",
+      "0.39",
+      "0.44"
+     ],
+     [
+      "0.43",
+      "0.44",
+      "0.39",
+      "0.41",
+      "0.55",
+      "0.42",
+      "0.41",
+      "0.39",
+      "0.78",
+      "0.42"
+     ],
+     [
+      "0.52",
+      "0.54",
+      "0.58",
+      "0.64",
+      "0.44",
+      "0.49",
+      "0.47",
+      "0.44",
+      "0.42",
+      "0.81"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "For every construct, the square root of the Average Variance Extracted (AVE), shown on the diagonal of Table 8, exceeded the corresponding inter-construct correlations."
+   },
+   "htmt": {
+    "where": "Table 9 (S1 Gen Y)",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "—",
+      "0.71",
+      "0.66",
+      "0.68",
+      "0.59",
+      "0.62",
+      "0.73",
+      "0.57",
+      "0.58",
+      "0.69"
+     ],
+     [
+      "0.71",
+      "—",
+      "0.69",
+      "0.74",
+      "0.61",
+      "0.74",
+      "0.68",
+      "0.63",
+      "0.60",
+      "0.73"
+     ],
+     [
+      "0.66",
+      "0.69",
+      "—",
+      "0.76",
+      "0.56",
+      "0.60",
+      "0.63",
+      "0.58",
+      "0.55",
+      "0.77"
+     ],
+     [
+      "0.68",
+      "0.74",
+      "0.76",
+      "—",
+      "0.59",
+      "0.63",
+      "0.65",
+      "0.60",
+      "0.57",
+      "0.78"
+     ],
+     [
+      "0.59",
+      "0.61",
+      "0.56",
+      "0.59",
+      "—",
+      "0.57",
+      "0.58",
+      "0.54",
+      "0.72",
+      "0.60"
+     ],
+     [
+      "0.62",
+      "0.74",
+      "0.60",
+      "0.63",
+      "0.57",
+      "—",
+      "0.61",
+      "0.70",
+      "0.56",
+      "0.64"
+     ],
+     [
+      "0.73",
+      "0.68",
+      "0.63",
+      "0.65",
+      "0.58",
+      "0.61",
+      "—",
+      "0.59",
+      "0.57",
+      "0.66"
+     ],
+     [
+      "0.57",
+      "0.63",
+      "0.58",
+      "0.60",
+      "0.54",
+      "0.70",
+      "0.59",
+      "—",
+      "0.52",
+      "0.61"
+     ],
+     [
+      "0.58",
+      "0.60",
+      "0.55",
+      "0.57",
+      "0.72",
+      "0.56",
+      "0.57",
+      "0.52",
+      "—",
+      "0.58"
+     ],
+     [
+      "0.69",
+      "0.73",
+      "0.77",
+      "0.78",
+      "0.60",
+      "0.64",
+      "0.66",
+      "0.61",
+      "0.58",
+      "—"
+     ]
+    ],
+    "claim": "all HTMT values for the Gen Y sample remained below the commonly recommended thresholds ... Within the sampled Gen Z participants, comparatively higher HTMT values were observed for the construct pairs PSV–AAI (0.90), PU–AAI (0.89)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: AICC -> AIUB",
+     "beta": "0.41 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H2: AICC -> AAI",
+     "beta": "0.28 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H3: PSV -> AAI",
+     "beta": "0.36 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H4: PU -> AAI",
+     "beta": "0.22 **",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H5: AIUB -> AE",
+     "beta": "0.44 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H6: AIUB -> PPO",
+     "beta": "0.12 ns",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Significant only in Gen Z",
+     "where": "Table 11"
+    },
+    {
+     "path": "H7: AIEA -> RAIUB",
+     "beta": "0.53 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H8: AICC -> AISE -> AIUB",
+     "beta": "0.27 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H9: AIUB -> AE -> PPO",
+     "beta": "0.10 ns",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Significant only in Gen Z",
+     "where": "Table 11"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "label": "S2 Gen Z",
+   "n_statements": [
+    {
+     "value": "433",
+     "where": "Table 2",
+     "quote": "Gen Z (n = 433)"
+    }
+   ],
+   "software": "SmartPLS 4",
+   "method": "PLS-SEM (PLS-MGA)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (<50%) and full-collinearity VIF",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "AI Competency Capability",
+     "abbr": "AICC",
+     "items": [
+      {
+       "code": "AICC1",
+       "wording": "I possess sufficient knowledge to use Generative AI tools effectively in my professional work.",
+       "loading": "0.85"
+      },
+      {
+       "code": "AICC2",
+       "wording": "I can critically evaluate the accuracy and reliability of AI-generated outputs before using them.",
+       "loading": "0.87"
+      },
+      {
+       "code": "AICC3",
+       "wording": "I understand the capabilities, limitations, and potential risks of Generative AI systems.",
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.68",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "AI Utilisation Behaviour",
+     "abbr": "AIUB",
+     "items": [
+      {
+       "code": "AIUB1",
+       "wording": "I regularly use Generative AI to support my academic or administrative tasks.",
+       "loading": "0.88"
+      },
+      {
+       "code": "AIUB2",
+       "wording": "I integrate Generative AI into my routine professional activities whenever appropriate.",
+       "loading": "0.86"
+      },
+      {
+       "code": "AIUB3",
+       "wording": "I actively explore new ways to use Generative AI to improve my work.",
+       "loading": "0.83"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "Perceived Usability",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Generative AI systems are easy for me to learn.",
+       "loading": "0.89"
+      },
+      {
+       "code": "PU2",
+       "wording": "Interacting with Generative AI systems is clear and easy to understand.",
+       "loading": "0.91"
+      },
+      {
+       "code": "PU3",
+       "wording": "I find Generative AI systems easy to use in my professional activities.",
+       "loading": "0.88"
+      },
+      {
+       "code": "PU4",
+       "wording": "Overall, Generative AI applications are user-friendly.",
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.74",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "Perceived Strategic Value",
+     "abbr": "PSV",
+     "items": [
+      {
+       "code": "PSV1",
+       "wording": "Generative AI can improve the quality of teaching, research, and administrative work.",
+       "loading": "0.90"
+      },
+      {
+       "code": "PSV2",
+       "wording": "Generative AI contributes to innovation within higher education institutions.",
+       "loading": "0.88"
+      },
+      {
+       "code": "PSV3",
+       "wording": "The strategic benefits of Generative AI outweigh the effort required to implement it.",
+       "loading": "0.89"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.76",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "AI ethical awareness",
+     "abbr": "AIEA",
+     "items": [
+      {
+       "code": "AIEA1",
+       "wording": "I consider ethical issues before using Generative AI in professional activities.",
+       "loading": "0.86"
+      },
+      {
+       "code": "AIEA2",
+       "wording": "I recognise the importance of protecting privacy and confidential information when using AI.",
+       "loading": "0.88"
+      },
+      {
+       "code": "AIEA3",
+       "wording": "I am aware of potential biases and inaccuracies in AI-generated outputs.",
+       "loading": "0.85"
+      },
+      {
+       "code": "AIEA4",
+       "wording": "I understand my ethical responsibility when using AI-generated content.",
+       "loading": "0.87"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "Academic Engagement",
+     "abbr": "AE",
+     "items": [
+      {
+       "code": "AE1",
+       "wording": "Using Generative AI increases my engagement in academic or professional activities.",
+       "loading": "0.87"
+      },
+      {
+       "code": "AE2",
+       "wording": "Generative AI motivates me to participate more actively in teaching, research, or institutional work.",
+       "loading": "0.89"
+      },
+      {
+       "code": "AE3",
+       "wording": "Generative AI helps me remain actively involved in my professional responsibilities.",
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.71",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "AI Self-Efficacy",
+     "abbr": "AISE",
+     "items": [
+      {
+       "code": "AISE1",
+       "wording": "I am confident in my ability to use Generative AI effectively.",
+       "loading": "0.88"
+      },
+      {
+       "code": "AISE2",
+       "wording": "I can solve most problems that arise while using Generative AI.",
+       "loading": "0.90"
+      },
+      {
+       "code": "AISE3",
+       "wording": "I feel capable of learning advanced Generative AI applications independently.",
+       "loading": "0.87"
+      }
+     ],
+     "alpha": "0.89",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.73",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "Perceived Performance Outcomes",
+     "abbr": "PPO",
+     "items": [
+      {
+       "code": "PPO1",
+       "wording": "Using Generative AI improves my work performance.",
+       "loading": "0.86"
+      },
+      {
+       "code": "PPO2",
+       "wording": "Generative AI enables me to complete tasks more efficiently.",
+       "loading": "0.88"
+      },
+      {
+       "code": "PPO3",
+       "wording": "Generative AI enhances the quality of my professional outputs.",
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "Responsible AI behaviour",
+     "abbr": "RAIUB",
+     "items": [
+      {
+       "code": "RAIUB1",
+       "wording": "I verify AI-generated information before applying it in my work.",
+       "loading": "0.85"
+      },
+      {
+       "code": "RAIUB2",
+       "wording": "I use Generative AI in ways that comply with institutional policies and ethical standards.",
+       "loading": "0.87"
+      },
+      {
+       "code": "RAIUB3",
+       "wording": "I use Generative AI responsibly while maintaining academic integrity and professional accountability.",
+       "loading": "0.84"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 6 (Gen Z); items Table A1"
+    },
+    {
+     "name": "AI Adoption Intention",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": "I intend to increase my use of Generative AI in the future.",
+       "loading": "0.90"
+      },
+      {
+       "code": "AAI2",
+       "wording": "I plan to integrate Generative AI into more of my professional activities.",
+       "loading": "0.88"
+      },
+      {
+       "code": "AAI3",
+       "wording": "I would recommend using Generative AI to colleagues when appropriate.",
+       "loading": "0.91"
+      }
+     ],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.78",
+     "where": "Table 6 (Gen Z); items Table A1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 8 (S2 Gen Z)",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "0.82",
+      "0.68",
+      "0.65",
+      "0.69",
+      "0.58",
+      "0.60",
+      "0.71",
+      "0.55",
+      "0.57",
+      "0.70"
+     ],
+     [
+      "0.68",
+      "0.85",
+      "0.70",
+      "0.72",
+      "0.60",
+      "0.75",
+      "0.66",
+      "0.61",
+      "0.58",
+      "0.73"
+     ],
+     [
+      "0.65",
+      "0.70",
+      "0.86",
+      "0.75",
+      "0.57",
+      "0.59",
+      "0.63",
+      "0.54",
+      "0.52",
+      "0.76"
+     ],
+     [
+      "0.69",
+      "0.72",
+      "0.75",
+      "0.87",
+      "0.60",
+      "0.63",
+      "0.66",
+      "0.58",
+      "0.55",
+      "0.79"
+     ],
+     [
+      "0.58",
+      "0.60",
+      "0.57",
+      "0.60",
+      "0.84",
+      "0.56",
+      "0.58",
+      "0.52",
+      "0.67",
+      "0.59"
+     ],
+     [
+      "0.60",
+      "0.75",
+      "0.59",
+      "0.63",
+      "0.56",
+      "0.84",
+      "0.61",
+      "0.69",
+      "0.55",
+      "0.64"
+     ],
+     [
+      "0.71",
+      "0.66",
+      "0.63",
+      "0.66",
+      "0.58",
+      "0.61",
+      "0.85",
+      "0.57",
+      "0.56",
+      "0.65"
+     ],
+     [
+      "0.55",
+      "0.61",
+      "0.54",
+      "0.58",
+      "0.52",
+      "0.69",
+      "0.57",
+      "0.84",
+      "0.50",
+      "0.59"
+     ],
+     [
+      "0.57",
+      "0.58",
+      "0.52",
+      "0.55",
+      "0.67",
+      "0.55",
+      "0.56",
+      "0.50",
+      "0.83",
+      "0.57"
+     ],
+     [
+      "0.70",
+      "0.73",
+      "0.76",
+      "0.79",
+      "0.59",
+      "0.64",
+      "0.65",
+      "0.59",
+      "0.57",
+      "0.88"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "For every construct, the square root of the Average Variance Extracted (AVE), shown on the diagonal of Table 8, exceeded the corresponding inter-construct correlations."
+   },
+   "htmt": {
+    "where": "Table 9 (S2 Gen Z)",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "—",
+      "0.82",
+      "0.79",
+      "0.80",
+      "0.68",
+      "0.70",
+      "0.84",
+      "0.65",
+      "0.66",
+      "0.81"
+     ],
+     [
+      "0.82",
+      "—",
+      "0.83",
+      "0.85",
+      "0.70",
+      "0.85",
+      "0.78",
+      "0.72",
+      "0.69",
+      "0.86"
+     ],
+     [
+      "0.79",
+      "0.83",
+      "—",
+      "0.88",
+      "0.67",
+      "0.69",
+      "0.74",
+      "0.64",
+      "0.62",
+      "0.89"
+     ],
+     [
+      "0.80",
+      "0.85",
+      "0.88",
+      "—",
+      "0.69",
+      "0.72",
+      "0.76",
+      "0.67",
+      "0.64",
+      "0.90"
+     ],
+     [
+      "0.68",
+      "0.70",
+      "0.67",
+      "0.69",
+      "—",
+      "0.66",
+      "0.68",
+      "0.61",
+      "0.79",
+      "0.70"
+     ],
+     [
+      "0.70",
+      "0.85",
+      "0.69",
+      "0.72",
+      "0.66",
+      "—",
+      "0.71",
+      "0.81",
+      "0.65",
+      "0.74"
+     ],
+     [
+      "0.84",
+      "0.78",
+      "0.74",
+      "0.76",
+      "0.68",
+      "0.71",
+      "—",
+      "0.66",
+      "0.65",
+      "0.77"
+     ],
+     [
+      "0.65",
+      "0.72",
+      "0.64",
+      "0.67",
+      "0.61",
+      "0.81",
+      "0.66",
+      "—",
+      "0.59",
+      "0.68"
+     ],
+     [
+      "0.66",
+      "0.69",
+      "0.62",
+      "0.64",
+      "0.79",
+      "0.65",
+      "0.65",
+      "0.59",
+      "—",
+      "0.67"
+     ],
+     [
+      "0.81",
+      "0.86",
+      "0.89",
+      "0.90",
+      "0.70",
+      "0.74",
+      "0.77",
+      "0.68",
+      "0.67",
+      "—"
+     ]
+    ],
+    "claim": "all HTMT values for the Gen Y sample remained below the commonly recommended thresholds ... Within the sampled Gen Z participants, comparatively higher HTMT values were observed for the construct pairs PSV–AAI (0.90), PU–AAI (0.89)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: AICC -> AIUB",
+     "beta": "0.62 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H2: AICC -> AAI",
+     "beta": "0.55 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H3: PSV -> AAI",
+     "beta": "0.47 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H4: PU -> AAI",
+     "beta": "0.39 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H5: AIUB -> AE",
+     "beta": "0.60 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H6: AIUB -> PPO",
+     "beta": "0.31 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Significant only in Gen Z",
+     "where": "Table 11"
+    },
+    {
+     "path": "H7: AIEA -> RAIUB",
+     "beta": "0.40 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H8: AICC -> AISE -> AIUB",
+     "beta": "0.49 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported in both groups",
+     "where": "Table 11"
+    },
+    {
+     "path": "H9: AIUB -> AE -> PPO",
+     "beta": "0.28 ***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Significant only in Gen Z",
+     "where": "Table 11"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Total N=870. FL matrices printed full symmetric (both triangles). Cross-loadings Table 7 not transcribed. Paths only β with stars (no SE/t/p); H8/H9 indirect. MGA (Table 12): H10 AICC->AIUB Δβ 0.21 p .004; H11 PSV->AAI 0.11 p .186; H12 AIEA->RAIUB –0.13 p .012. Bootstrapped HTMT CI table 10 (e.g., PSV–AAI 0.90 [0.84, 0.96]). No R2 found. Many loadings/values rounded to 2 decimals; pattern of values looks highly regular (flag for auditor to check plausibility)."
+}

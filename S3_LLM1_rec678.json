@@ -1,0 +1,386 @@
+{
+ "rec": "678",
+ "status": "ok",
+ "source": "https://fupubco.com/futech/article/view/385/200 (OJS pdf.js viewer; text layer via pdf.js + screenshot of Table 5, img/rec678_table5_corr.png)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "312",
+     "where": "3.2 / Table 5 note",
+     "quote": "The final response rate of 89.1% (312 usable responses from 350 contacted)"
+    }
+   ],
+   "software": "SPSS 28.0; AMOS 28.0",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test (largest factor: 42.7%); procedural remedies (Podsakoff et al., 2003)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Dynamic Capabilities - Sensing",
+     "abbr": "DC-SEN",
+     "items": [
+      {
+       "code": "DC-SEN sample item",
+       "wording": "Organizations actively scan for new AI opportunities",
+       "loading": null
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.58",
+     "where": "Table 6 (5 items; loadings range 0.69-0.82; MSV 0.34). NOTE Table 3 prints different alpha 0.87 and AVE 0.67"
+    },
+    {
+     "name": "Dynamic Capabilities - Seizing",
+     "abbr": "DC-SEI",
+     "items": [
+      {
+       "code": "DC-SEI sample item",
+       "wording": "Organizations effectively mobilize resources for AI implementation",
+       "loading": null
+      }
+     ],
+     "alpha": "0.78",
+     "cr": "0.79",
+     "rho_a": null,
+     "ave": "0.56",
+     "where": "Table 6 (5 items; loadings range 0.68-0.79; MSV 0.31). NOTE Table 3 prints different alpha 0.85 and AVE 0.64"
+    },
+    {
+     "name": "Dynamic Capabilities - Reconfiguring",
+     "abbr": "DC-REC",
+     "items": [
+      {
+       "code": "DC-REC sample item",
+       "wording": "Organizations transform processes to accommodate AI technologies",
+       "loading": null
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 6 (5 items; loadings range 0.71-0.83; MSV 0.29). NOTE Table 3 prints different alpha 0.89 and AVE 0.71"
+    },
+    {
+     "name": "Generative AI Adoption",
+     "abbr": "GAI",
+     "items": [
+      {
+       "code": "GAI sample item",
+       "wording": "Organizations have integrated sophisticated AI tools into audit procedures",
+       "loading": null
+      }
+     ],
+     "alpha": "0.84",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 6 (6 items; loadings range 0.72-0.81; MSV 0.28). NOTE Table 3 prints different alpha 0.91 and AVE 0.73"
+    },
+    {
+     "name": "Organizational Adaptation",
+     "abbr": "OA",
+     "items": [
+      {
+       "code": "OA sample item",
+       "wording": "Organizations modify structures to support AI technological change",
+       "loading": null
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.83",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 6 (6 items; loadings range 0.70-0.80; MSV 0.32). NOTE Table 3 prints different alpha 0.88 and AVE 0.68"
+    },
+    {
+     "name": "Auditing Performance",
+     "abbr": "AP",
+     "items": [
+      {
+       "code": "AP sample item",
+       "wording": "AI adoption has significantly improved audit quality and efficiency",
+       "loading": null
+      }
+     ],
+     "alpha": "0.79",
+     "cr": "0.80",
+     "rho_a": null,
+     "ave": "0.57",
+     "where": "Table 6 (5 items; loadings range 0.68-0.78; MSV 0.25). NOTE Table 3 prints different alpha 0.86 and AVE 0.66"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "text only",
+    "labels": [],
+    "matrix": [],
+    "diag_is": "unclear",
+    "claim": "The Fornell-Larcker criterion was satisfied for all constructs, with the square root of AVE for each construct exceeding its correlations with other constructs."
+   },
+   "htmt": {
+    "where": "text only",
+    "labels": [],
+    "matrix": [],
+    "claim": "HTMT ratios were examined to assess discriminant validity, with most ratios falling below the conservative 0.85 threshold, though two ratios approached this boundary (0.83 and 0.84)"
+   },
+   "correlations": {
+    "where": "Table 5 (p. 164; note: '*** p<0.01, ** p<0.05, * p<0.1'; stars wrap onto second line in cells)",
+    "labels": [
+     "1. Dynamic Capabilities (Sensing)",
+     "2. Dynamic Capabilities (Seizing)",
+     "3. Dynamic Capabilities (Reconfiguring)",
+     "4. Generative AI Adoption",
+     "5. Organizational Adaptation",
+     "6. Auditing Performance",
+     "7. Firm Size",
+     "8. Audit Experience"
+    ],
+    "matrix": [
+     [
+      "1.00",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58**",
+      "1.00",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.54**",
+      "0.51**",
+      "1.00",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.43**",
+      "0.46**",
+      "0.41**",
+      "1.00",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.52**",
+      "0.48**",
+      "0.45**",
+      "0.44**",
+      "1.00",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.38**",
+      "0.41**",
+      "0.36**",
+      "0.48**",
+      "0.43**",
+      "1.00",
+      "",
+      ""
+     ],
+     [
+      "0.19*",
+      "0.23**",
+      "0.17*",
+      "0.29**",
+      "0.24**",
+      "0.26**",
+      "1.00",
+      ""
+     ],
+     [
+      "0.22**",
+      "0.20*",
+      "0.19*",
+      "0.15*",
+      "0.18*",
+      "0.14",
+      "0.28**",
+      "1.00"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal 1.00; stars reconstructed from wrapped cell text (second '*' on next line)"
+   },
+   "paths": [
+    {
+     "path": "H1: Dynamic Capabilities -> AI Adoption",
+     "beta": "0.453",
+     "se": null,
+     "t": "6.78",
+     "p": "< 0.001",
+     "ci": "[0.322, 0.584]",
+     "supported": "Yes",
+     "where": "Table 7"
+    },
+    {
+     "path": "H2: AI Adoption -> Adaptation Mechanisms",
+     "beta": "0.312",
+     "se": null,
+     "t": "4.89",
+     "p": "< 0.001",
+     "ci": "[0.187, 0.437]",
+     "supported": "Yes",
+     "where": "Table 7"
+    },
+    {
+     "path": "H3: Adaptation Mechanisms -> Performance",
+     "beta": "0.378",
+     "se": null,
+     "t": "5.67",
+     "p": "< 0.001",
+     "ci": "[0.248, 0.508]",
+     "supported": "Yes",
+     "where": "Table 7"
+    },
+    {
+     "path": "Control: Firm Size -> AI Adoption",
+     "beta": "0.167",
+     "se": null,
+     "t": "2.34",
+     "p": "< 0.05",
+     "ci": "[0.027, 0.307]",
+     "supported": "-",
+     "where": "Table 7"
+    },
+    {
+     "path": "Control: Experience -> Dynamic Capabilities",
+     "beta": "0.134",
+     "se": null,
+     "t": "2.01",
+     "p": "< 0.05",
+     "ci": "[0.005, 0.263]",
+     "supported": "-",
+     "where": "Table 7"
+    },
+    {
+     "path": "Direct: Dynamic Capabilities -> Performance",
+     "beta": "0.234",
+     "se": "0.062",
+     "t": "3.77",
+     "p": "< 0.01",
+     "ci": "[0.112, 0.356]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Direct: Dynamic Capabilities -> Adaptation",
+     "beta": "0.298",
+     "se": "0.065",
+     "t": "4.62",
+     "p": "< 0.001",
+     "ci": "[0.189, 0.407]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Direct: AI Adoption -> Performance",
+     "beta": "0.218",
+     "se": "0.064",
+     "t": "3.41",
+     "p": "< 0.01",
+     "ci": "[0.094, 0.342]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Indirect: DC -> AI -> Adaptation -> Performance",
+     "beta": "0.053",
+     "se": "0.021",
+     "t": "2.15",
+     "p": "< 0.05",
+     "ci": "[0.018, 0.098]",
+     "supported": "partial support for H4",
+     "where": "Table 8"
+    },
+    {
+     "path": "Indirect: DC -> Adaptation -> Performance",
+     "beta": "0.113",
+     "se": "0.026",
+     "t": "4.34",
+     "p": "< 0.01",
+     "ci": "[0.067, 0.168]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Total: Dynamic Capabilities -> Performance",
+     "beta": "0.400",
+     "se": "0.054",
+     "t": "7.42",
+     "p": "< 0.001",
+     "ci": "[0.294, 0.506]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Total: AI Adoption -> Performance",
+     "beta": "0.336",
+     "se": "0.051",
+     "t": "6.58",
+     "p": "< 0.001",
+     "ci": "[0.236, 0.436]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Moderation: Firm size x DC -> AI adoption",
+     "beta": "0.089",
+     "se": null,
+     "t": "2.12",
+     "p": "< 0.05",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.5"
+    },
+    {
+     "path": "Moderation: Audit experience x AI adoption -> performance",
+     "beta": "0.076",
+     "se": null,
+     "t": "1.89",
+     "p": "= 0.061",
+     "ci": null,
+     "supported": null,
+     "where": "text 4.5"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Generative AI adoption",
+     "value": "0.283"
+    },
+    {
+     "construct": "Organizational adaptation mechanisms",
+     "value": "0.357"
+    },
+    {
+     "construct": "Auditing performance",
+     "value": "0.312"
+    }
+   ]
+  }
+ ],
+ "notes": "Major internal inconsistency: Table 3 reports alpha/AVE per construct (Sensing .87/.67, Seizing .85/.64, Reconfiguring .89/.71, GenAI .91/.73, OrgAdapt .88/.68, AuditPerf .86/.66) while Table 6 reports alpha/CR/AVE (.81/.82/.58, .78/.79/.56, .83/.84/.61, .84/.85/.63, .82/.83/.59, .79/.80/.57); text says alpha 0.78-0.86, CR 0.79-0.87, AVE 0.56-0.68. Recorded Table 6 values in fields; Table 3 in 'where'. Text says correlations range 0.14 to 0.52 but Table 5 has 0.58 and 0.54. Table 5 note uses nonstandard star thresholds (*** p<0.01, ** p<0.05, * p<0.1) and no *** appear. Firm size: Control path Firm Size -> AI adoption 0.167; text r=0.29 (Table 5 matches 0.29). Total effect DC->Performance 0.400 = direct .234 + indirects .053 + .113 (consistent); but DC -> AI -> Adaptation -> Performance indirect from H1-H3 product would be .453×.312×.378 ≈ .053 (consistent). Sample size target 350 vs 312 collected. Items: only one sample item per construct printed (Table 3); 32 items total (5+5+5+6+6+5) though text says '15 items total' for DC. Text layer of PDF used for tables 6-8; Table 6-8 not screenshot-verified (low-moderate confidence on column alignment: Table 6 order Items | Loadings Range | α | CR | AVE | MSV inferred from header 'Factor Loadings Range | Cronbach's α | CR | AVE | MSV')."
+}

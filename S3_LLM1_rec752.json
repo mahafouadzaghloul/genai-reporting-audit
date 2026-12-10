@@ -1,0 +1,134 @@
+{
+ "rec": "752",
+ "status": "ok",
+ "source": "https://www.jmir.org/2025/1/e84918 (html; DOM table text + text)",
+ "samples": [
+  {
+   "label": "S1 health care professionals",
+   "n_statements": [
+    {
+     "value": "240",
+     "where": "Table 1",
+     "quote": "Characteristics of health care professionals (HCPs, n=240)"
+    }
+   ],
+   "software": "Python (version 3.12) and R software (version 4.3)",
+   "method": "regression (multivariable logistic regression; XGBoost/random forest ML)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "All survey constructs",
+     "abbr": null,
+     "items": [],
+     "alpha": "> 0.85 (across constructs; no per-construct values)",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Trust in LLMs -> willingness to adopt (logistic OR)",
+     "beta": "OR 3.78",
+     "se": null,
+     "t": null,
+     "p": "<.001",
+     "ci": "2.15‐6.63",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    },
+    {
+     "path": "Previous use of LLMs -> willingness (OR)",
+     "beta": "OR 5.61",
+     "se": null,
+     "t": null,
+     "p": "<.001",
+     "ci": "3.02‐10.44",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    },
+    {
+     "path": "Clarity on legal responsibility -> willingness (OR)",
+     "beta": "OR 1.56",
+     "se": null,
+     "t": null,
+     "p": ".02",
+     "ci": "1.07‐2.27",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    },
+    {
+     "path": "Privacy concerns -> willingness (OR)",
+     "beta": "OR 0.72",
+     "se": null,
+     "t": null,
+     "p": ".03",
+     "ci": "0.53‐0.97",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "label": "S2 patients and caregivers",
+   "n_statements": [
+    {
+     "value": "480",
+     "where": "Table 2",
+     "quote": "Characteristics of patients and caregivers (PCs, n=480)"
+    }
+   ],
+   "software": "Python (version 3.12) and R software (version 4.3)",
+   "method": "regression (multivariable logistic regression; XGBoost/random forest ML)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "All survey constructs",
+     "abbr": null,
+     "items": [],
+     "alpha": "> 0.85 (across constructs; no per-construct values)",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Methods text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Trust in LLMs -> willingness to adopt (logistic OR)",
+     "beta": "OR 36.34",
+     "se": null,
+     "t": null,
+     "p": "<.001",
+     "ci": "18.41‐71.74",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    },
+    {
+     "path": "Perceived usefulness -> willingness (OR)",
+     "beta": "OR 2.01",
+     "se": null,
+     "t": null,
+     "p": "<.001",
+     "ci": "1.52‐2.67",
+     "supported": null,
+     "where": "abstract/results text (full multivariable table in Multimedia Appendix 2, Table S3 - not opened)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Not a SEM study: willingness (binary) predicted by logistic regression and ML; full OR table in Multimedia Appendix 2 (Table S3), only ORs quoted in text recorded. Single-item 1-5 attitude measures; alpha only '>0.85 across constructs'. Many count inconsistencies between descriptive and bivariate tables (PCs): province Medium 202/High 190 (Table 2) vs 97+61=158 / 67+165=232 (Table 4); previous LLM use yes 125 (Table 2) vs 91+120=211 (Table 4); awareness yes 247 vs 102+140=242; education primary 121 vs 19+86=105 etc. HCPs: province Medium 101/High 93 (Table 1) vs 34+59=93 / 71+30=101 (Table 3) - swapped; Emergency 60 (24.0%) of 240 = 25%. PCs privacy concerns SD 1.77 on 1-5 scale (willing group). PC trust OR 36.34 extremely large. AUCs: HCP LR .831, XGB .825, RF .846; PC LR .953, XGB .938, RF .957."
+}

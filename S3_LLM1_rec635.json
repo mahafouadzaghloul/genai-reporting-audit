@@ -1,0 +1,933 @@
+{
+ "rec": "635",
+ "status": "ok",
+ "source": "https://www.tandfonline.com/doi/full/10.1080/2331186X.2026.2624877 (html; table popups, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "270",
+     "where": "Participants",
+     "quote": "The sample comprised 270 educators from Israel"
+    }
+   ],
+   "software": "IBM SPSS Statistics version 29; PROCESS v5.0",
+   "method": "regression (hierarchical binary logistic regression)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Social Influence",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.92",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Hedonic Motivation",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.93",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.89",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.76",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Willingness to use AI",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.88",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Emotions toward AI (Positive Emotions)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.92",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "AI literacy",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.95",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Physical access",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.80",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 1 (Means, SDs, associations; 13 columns as printed: 'Use of AI', 2..13)",
+    "labels": [
+     "1 Use of AI for professional purposes",
+     "2 Age",
+     "3 Gender",
+     "4 Education",
+     "5 Teaching area",
+     "6 Social Influence",
+     "7 Hedonic Motivation",
+     "8 Performance Expectancy",
+     "9 Effort Expectancy",
+     "10 Willingness to use AI",
+     "11 Positive Emotions",
+     "12 AI literacy",
+     "13 At home",
+     "14 At school"
+    ],
+    "matrix": [
+     [
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.02",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.10",
+      "0.10",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.21***",
+      "0.29***",
+      "0.04",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.08",
+      "0.05",
+      "0.09",
+      "0.12*",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.19**",
+      "0.03",
+      "0.07",
+      "0.00",
+      "0.12*",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.35***",
+      "−0.10",
+      "0.06",
+      "0.05",
+      "0.15*",
+      "0.47***",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.21***",
+      "0.04",
+      "0.06",
+      "0.01",
+      "0.06",
+      "0.5***",
+      "0.52***",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.14*",
+      "0.06",
+      "0.06",
+      "−0.10",
+      "−0.02",
+      "0.35***",
+      "0.03",
+      "0.29***",
+      "–",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.31***",
+      "−0.01",
+      "−0.01",
+      "0.16**",
+      "0.16**",
+      "0.28***",
+      "0.66***",
+      "0.37***",
+      "−0.06",
+      "–",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.30***",
+      "0.02",
+      "0.02",
+      "0.06",
+      "0.11",
+      "0.31***",
+      "0.49***",
+      "0.34***",
+      "0.03",
+      "0.50***",
+      "–",
+      "",
+      ""
+     ],
+     [
+      "0.40***",
+      "−0.10",
+      "0.00",
+      "0.14*",
+      "0.16**",
+      "0.23***",
+      "0.59***",
+      "0.30***",
+      "−0.17**",
+      "0.58***",
+      "0.42***",
+      "",
+      ""
+     ],
+     [
+      "0.23***",
+      "0.15*",
+      "−0.03",
+      "0.19**",
+      "0.02",
+      "0.06",
+      "0.19**",
+      "0.06",
+      "−0.06",
+      "0.17**",
+      "0.15*",
+      "0.24***",
+      "–"
+     ],
+     [
+      "0.23***",
+      "0.07",
+      "0.07",
+      "0.26***",
+      "0.03",
+      "0.10",
+      "0.15*",
+      "0.09",
+      "−0.01",
+      "0.2**",
+      "0.15*",
+      "0.20**",
+      "0.22***"
+     ]
+    ],
+    "note": "lower triangle as printed; columns are 1..13 (no column 14); row 12 has no diagonal dash and row 13 diagonal '–' sits in column 13 - column alignment ambiguous in source; stars from 'Table Footnote' markers"
+   },
+   "paths": [
+    {
+     "path": "Model 1: Intercept -> AI use for professional purposes",
+     "beta": "−0.47",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.63*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Intercept -> AI use for professional purposes",
+     "beta": "−0.39",
+     "se": "0.20",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.67*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Intercept -> AI use for professional purposes",
+     "beta": "−0.37",
+     "se": "0.20",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.69; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Intercept -> AI use for professional purposes",
+     "beta": "−0.60",
+     "se": "0.26",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.55*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Intercept -> AI use for professional purposes",
+     "beta": "−0.59",
+     "se": "0.26",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.56*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 1: Gender -> AI use for professional purposes",
+     "beta": "0.44",
+     "se": "0.28",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.55; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Gender -> AI use for professional purposes",
+     "beta": "0.44",
+     "se": "0.30",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.55; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Gender -> AI use for professional purposes",
+     "beta": "0.45",
+     "se": "0.31",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.57; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Gender -> AI use for professional purposes",
+     "beta": "0.47",
+     "se": "0.32",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.60; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Gender -> AI use for professional purposes",
+     "beta": "0.46",
+     "se": "0.32",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.59; stars on Exp(B))"
+    },
+    {
+     "path": "Model 1: Gender (a; second row, probably Age) -> AI use for professional purposes",
+     "beta": "−0.02",
+     "se": "0.01",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.98; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Gender (a; second row, probably Age) -> AI use for professional purposes",
+     "beta": "−0.01",
+     "se": "0.01",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.99; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Gender (a; second row, probably Age) -> AI use for professional purposes",
+     "beta": "−0.01",
+     "se": "0.01",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.99; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Gender (a; second row, probably Age) -> AI use for professional purposes",
+     "beta": "−0.01",
+     "se": "0.01",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.99; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Gender (a; second row, probably Age) -> AI use for professional purposes",
+     "beta": "−0.01",
+     "se": "0.01",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.99; stars on Exp(B))"
+    },
+    {
+     "path": "Model 1: Education -> AI use for professional purposes",
+     "beta": "1.02",
+     "se": "0.29",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.78***; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Education -> AI use for professional purposes",
+     "beta": "0.97",
+     "se": "0.31",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.63**; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Education -> AI use for professional purposes",
+     "beta": "0.92",
+     "se": "0.32",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.51**; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Education -> AI use for professional purposes",
+     "beta": "0.74",
+     "se": "0.33",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.10*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Education -> AI use for professional purposes",
+     "beta": "0.73",
+     "se": "0.34",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.07*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 1: Teaching area -> AI use for professional purposes",
+     "beta": "0.27",
+     "se": "0.34",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.31; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Teaching area -> AI use for professional purposes",
+     "beta": "−0.07",
+     "se": "0.38",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.93; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Teaching area -> AI use for professional purposes",
+     "beta": "−0.11",
+     "se": "0.39",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.89; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Teaching area -> AI use for professional purposes",
+     "beta": "−0.08",
+     "se": "0.41",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.93; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Teaching area -> AI use for professional purposes",
+     "beta": "0.66",
+     "se": "0.58",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.93; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Social influence -> AI use for professional purposes",
+     "beta": "0.20",
+     "se": "0.16",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.22; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Social influence -> AI use for professional purposes",
+     "beta": "0.19",
+     "se": "0.17",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.21; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Social influence -> AI use for professional purposes",
+     "beta": "0.19",
+     "se": "0.17",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.21; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Social influence -> AI use for professional purposes",
+     "beta": "0.21",
+     "se": "0.17",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.23; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Hedonic motivation -> AI use for professional purposes",
+     "beta": "0.37",
+     "se": "0.21",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.45; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Hedonic motivation -> AI use for professional purposes",
+     "beta": "0.21",
+     "se": "0.22",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.23; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Hedonic motivation -> AI use for professional purposes",
+     "beta": "0.17",
+     "se": "0.22",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.19; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Hedonic motivation -> AI use for professional purposes",
+     "beta": "0.21",
+     "se": "0.22",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.23; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Performance expectancy -> AI use for professional purposes",
+     "beta": "0.18",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.20; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Performance expectancy -> AI use for professional purposes",
+     "beta": "0.16",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.17; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Performance expectancy -> AI use for professional purposes",
+     "beta": "0.18",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.20; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Performance expectancy -> AI use for professional purposes",
+     "beta": "0.17",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.18; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Effort expectancy -> AI use for professional purposes",
+     "beta": "−0.48",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.62**; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Effort expectancy -> AI use for professional purposes",
+     "beta": "−0.37",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.69*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Effort expectancy -> AI use for professional purposes",
+     "beta": "−0.37",
+     "se": "0.19",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.69*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Effort expectancy -> AI use for professional purposes",
+     "beta": "−0.38",
+     "se": "0.19",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.69*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Willingness to use AI -> AI use for professional purposes",
+     "beta": "0.11",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.12; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Willingness to use AI -> AI use for professional purposes",
+     "beta": "−0.03",
+     "se": "0.19",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.97; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Willingness to use AI -> AI use for professional purposes",
+     "beta": "−0.03",
+     "se": "0.20",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.97; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Willingness to use AI -> AI use for professional purposes",
+     "beta": "−0.02",
+     "se": "0.20",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 0.98; stars on Exp(B))"
+    },
+    {
+     "path": "Model 2: Positive emotions -> AI use for professional purposes",
+     "beta": "0.36",
+     "se": "0.17",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.43*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: Positive emotions -> AI use for professional purposes",
+     "beta": "0.30",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.35; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Positive emotions -> AI use for professional purposes",
+     "beta": "0.29",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.34; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Positive emotions -> AI use for professional purposes",
+     "beta": "0.26",
+     "se": "0.18",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.29; stars on Exp(B))"
+    },
+    {
+     "path": "Model 3: AI literacy -> AI use for professional purposes",
+     "beta": "0.88",
+     "se": "0.30",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.41**; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: AI literacy -> AI use for professional purposes",
+     "beta": "0.77",
+     "se": "0.30",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.17*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: AI literacy -> AI use for professional purposes",
+     "beta": "0.78",
+     "se": "0.31",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 2.17*; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Physical access at home -> AI use for professional purposes",
+     "beta": "0.12",
+     "se": "0.06",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.12; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Physical access at home -> AI use for professional purposes",
+     "beta": "0.11",
+     "se": "0.06",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.12; stars on Exp(B))"
+    },
+    {
+     "path": "Model 4: Physical access at school -> AI use for professional purposes",
+     "beta": "0.08",
+     "se": "0.05",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.08; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Physical access at school -> AI use for professional purposes",
+     "beta": "0.03",
+     "se": "0.05",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.03; stars on Exp(B))"
+    },
+    {
+     "path": "Model 5: Physical access at school x Teaching area -> AI use for professional purposes",
+     "beta": "0.31",
+     "se": "0.14",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (logistic; B, SE B; Exp(B) 1.36*; stars on Exp(B))"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Model 1 (Nagelkerke)",
+     "value": "0.08**"
+    },
+    {
+     "construct": "Model 2 (Nagelkerke)",
+     "value": "0.28***"
+    },
+    {
+     "construct": "Model 3 (Nagelkerke)",
+     "value": "0.32***"
+    },
+    {
+     "construct": "Model 4 (Nagelkerke)",
+     "value": "0.34***"
+    },
+    {
+     "construct": "Model 5 (Nagelkerke)",
+     "value": "0.36***"
+    }
+   ]
+  }
+ ],
+ "notes": "Logistic regression; no loadings/CR/AVE. Table 2 prints 'Gender' twice; second row (footnote a, B −0.02, SE 0.01) is probably Age. Table 1 descriptives inconsistent with Participants text: Gender 58.5% vs female 69.6%; Education 65.9% vs 66.3% bachelor; Teaching area 60.0% vs 16.7% science/83.3% other; use of AI for professional purposes 51%. Table 1 has 14 variable rows but 13 columns; diagonal placement shifted from row 12 on. Model 5 teaching-area B jumps to 0.66 with interaction. ΔR2: .08, .20, .04, .02, .02; χ2(df): 17.55(4), 63.81(10), 73.01(11), 80.38(13), 85.86(14); H-L p .82 .58 .09 .60 .71. Model 2 adds 6 predictors but df rises 4->10 (ok); Model 1 df 4 with 4 predictors (gender, age, education, teaching area). Positive emotions alpha assumed to be 6th subscale (emotions)."
+}

@@ -1,0 +1,521 @@
+{
+ "rec": "748",
+ "status": "ok",
+ "source": "https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2448053 (html; table popups via Display Table, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "230",
+     "where": "Table 1",
+     "quote": "Amount | 230 | 100"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Actual behavior to use AI",
+     "abbr": "Behavior",
+     "items": [
+      {
+       "code": "Behavior1",
+       "wording": null,
+       "loading": "0.812"
+      },
+      {
+       "code": "Behavior2",
+       "wording": null,
+       "loading": "0.732"
+      },
+      {
+       "code": "Behavior3",
+       "wording": null,
+       "loading": "0.756"
+      }
+     ],
+     "alpha": "0.718",
+     "cr": "0.747",
+     "rho_a": "0.745",
+     "ave": "0.501",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Competence of IT",
+     "abbr": "CoIT",
+     "items": [
+      {
+       "code": "CoIT1",
+       "wording": "I have adequate information technology competency.",
+       "loading": "0.925"
+      },
+      {
+       "code": "CoIT2",
+       "wording": "I have mastered applications that can utilize artificial intelligence in learning.",
+       "loading": "0.929"
+      },
+      {
+       "code": "CoIT3",
+       "wording": "I have attended training/seminars/workshops on developing information technology-based learning.",
+       "loading": "0.839"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.926",
+     "rho_a": "0.885",
+     "ave": "0.807",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "Leveraging artificial intelligence in accounting learning is not a difficult thing for me to do.",
+       "loading": "0.926"
+      },
+      {
+       "code": "EE2",
+       "wording": "I did not experience any significant obstacles in utilizing artificial intelligence in accounting learning.",
+       "loading": "0.920"
+      },
+      {
+       "code": "EE3",
+       "wording": "I can utilize artificial intelligence in accounting learning.",
+       "loading": "0.929"
+      }
+     ],
+     "alpha": "0.916",
+     "cr": "0.947",
+     "rho_a": "0.921",
+     "ave": "0.856",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Experience of IT",
+     "abbr": "EoIT",
+     "items": [
+      {
+       "code": "EoIT1",
+       "wording": "My information technology experience is sufficient to utilize artificial intelligence in learning.",
+       "loading": "0.898"
+      },
+      {
+       "code": "EoIT2",
+       "wording": "So far, I have experience utilizing information technology for learning.",
+       "loading": "0.919"
+      },
+      {
+       "code": "EoIT3",
+       "wording": "I have experience in developing information technology-based learning methods/media.",
+       "loading": "0.832"
+      }
+     ],
+     "alpha": "0.862",
+     "cr": "0.914",
+     "rho_a": "0.899",
+     "ave": "0.781",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Facilitating condition",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "My hardware (laptop or smartphone) can be used to utilize artificial intelligence in accounting learning.",
+       "loading": "0.947"
+      },
+      {
+       "code": "FC2",
+       "wording": "The internet support that I have can support the use of artificial intelligence in accounting learning.",
+       "loading": "0.939"
+      },
+      {
+       "code": "FC3",
+       "wording": "Classroom learning facilities can support accounting learning that utilizes artificial intelligence.",
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.880",
+     "cr": "0.927",
+     "rho_a": "0.895",
+     "ave": "0.809",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Intention to use AI",
+     "abbr": "Intention",
+     "items": [
+      {
+       "code": "Intention1",
+       "wording": "I will utilize artificial intelligence in my accounting courses in the next few months.",
+       "loading": "0.934"
+      },
+      {
+       "code": "Intention2",
+       "wording": "I will utilize artificial intelligence in my accounting courses in the coming semester.",
+       "loading": "0.959"
+      },
+      {
+       "code": "Intention3",
+       "wording": "I will continue to utilize artificial intelligence in my accounting courses.",
+       "loading": "0.948"
+      }
+     ],
+     "alpha": "0.943",
+     "cr": "0.963",
+     "rho_a": "0.946",
+     "ave": "0.897",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "Utilizing artificial intelligence is very beneficial in learning accounting.",
+       "loading": "0.895"
+      },
+      {
+       "code": "PE2",
+       "wording": "By utilizing artificial intelligence, the accounting lessons I teach will be higher quality.",
+       "loading": "0.956"
+      },
+      {
+       "code": "PE3",
+       "wording": "My productivity in learning accounting will be better by utilizing artificial intelligence.",
+       "loading": "0.938"
+      }
+     ],
+     "alpha": "0.922",
+     "cr": "0.951",
+     "rho_a": "0.932",
+     "ave": "0.865",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "My leadership fully supports the use of artificial intelligence in learning.",
+       "loading": "0.785"
+      },
+      {
+       "code": "SI2",
+       "wording": "My colleagues provide help and support in utilizing intelligence for learning.",
+       "loading": "0.906"
+      },
+      {
+       "code": "SI3",
+       "wording": "An IT team assists/services in utilizing artificial intelligence in learning.",
+       "loading": "0.876"
+      }
+     ],
+     "alpha": "0.782",
+     "cr": "0.866",
+     "rho_a": "0.880",
+     "ave": "0.686",
+     "where": "Table 3 (outer loadings), Table 4 (reliability; rho_c as cr), Appendix items"
+    },
+    {
+     "name": "Age",
+     "abbr": "Age",
+     "items": [
+      {
+       "code": "Age",
+       "wording": null,
+       "loading": "1.000"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 3"
+    },
+    {
+     "name": "Gender",
+     "abbr": "Gender",
+     "items": [
+      {
+       "code": "Gender",
+       "wording": null,
+       "loading": "1.000"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Age -> actual behavior to use AI",
+     "beta": "0.008",
+     "se": "0.116",
+     "t": "0.071",
+     "p": "0.943",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.005; STDEV as se)"
+    },
+    {
+     "path": "Age -> intention to use AI",
+     "beta": "−0.086",
+     "se": "0.069",
+     "t": "1.234",
+     "p": "0.217",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.077; STDEV as se)"
+    },
+    {
+     "path": "competence of IT -> actual behavior to use AI",
+     "beta": "0.456",
+     "se": "0.138",
+     "t": "3.298",
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.449; STDEV as se)"
+    },
+    {
+     "path": "Competence of IT -> intention to use AI",
+     "beta": "−0.099",
+     "se": "0.105",
+     "t": "0.947",
+     "p": "0.343",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.115; STDEV as se)"
+    },
+    {
+     "path": "Effort expectancy -> intention to use AI",
+     "beta": "0.116",
+     "se": "0.114",
+     "t": "1.023",
+     "p": "0.306",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.124; STDEV as se)"
+    },
+    {
+     "path": "Experience of IT -> actual behavior to use AI",
+     "beta": "−0.054",
+     "se": "0.168",
+     "t": "0.324",
+     "p": "0.746",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.059; STDEV as se)"
+    },
+    {
+     "path": "Experience of IT -> intention to use AI",
+     "beta": "0.120",
+     "se": "0.137",
+     "t": "0.879",
+     "p": "0.380",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.131; STDEV as se)"
+    },
+    {
+     "path": "Facilitating condition -> Intention to use AI",
+     "beta": "0.067",
+     "se": "0.095",
+     "t": "0.700",
+     "p": "0.484",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.040; STDEV as se)"
+    },
+    {
+     "path": "Gender -> intention to use AI",
+     "beta": "−0.130",
+     "se": "0.057",
+     "t": "2.273",
+     "p": "0.023",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.129; STDEV as se)"
+    },
+    {
+     "path": "Intention to use AI -> actual behavior to use AI",
+     "beta": "0.259",
+     "se": "0.135",
+     "t": "1.928",
+     "p": "0.050",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.249; STDEV as se)"
+    },
+    {
+     "path": "Performance expectancy -> intention to use AI",
+     "beta": "0.667",
+     "se": "0.086",
+     "t": "7.731",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.677; STDEV as se)"
+    },
+    {
+     "path": "Social influence -> actual behavior to use AI",
+     "beta": "−0.043",
+     "se": "0.119",
+     "t": "0.364",
+     "p": "0.716",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.016; STDEV as se)"
+    },
+    {
+     "path": "Gender × performance Expectancy -> intention to use AI",
+     "beta": "0.055",
+     "se": "0.101",
+     "t": "0.546",
+     "p": "0.585",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.05; STDEV as se)"
+    },
+    {
+     "path": "Age × performance Expectancy -> intention to use AI",
+     "beta": "−0.043",
+     "se": "0.104",
+     "t": "0.418",
+     "p": "0.676",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.055; STDEV as se)"
+    },
+    {
+     "path": "Gender × effort expectancy -> intention to use AI",
+     "beta": "0.091",
+     "se": "0.097",
+     "t": "0.943",
+     "p": "0.346",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.102; STDEV as se)"
+    },
+    {
+     "path": "Age × effort expectancy -> intention to use AI",
+     "beta": "−0.021",
+     "se": "0.096",
+     "t": "0.216",
+     "p": "0.829",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.019; STDEV as se)"
+    },
+    {
+     "path": "Experience of IT × effort expectancy -> intention to use AI",
+     "beta": "−0.021",
+     "se": "0.100",
+     "t": "0.206",
+     "p": "0.837",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.015; STDEV as se)"
+    },
+    {
+     "path": "Competence of IT × effort expectancy -> intention to use AI",
+     "beta": "0.007",
+     "se": "0.118",
+     "t": "0.063",
+     "p": "0.950",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.009; STDEV as se)"
+    },
+    {
+     "path": "Gender × facilitating Condition -> intention to use AI",
+     "beta": "−0.012",
+     "se": "0.101",
+     "t": "0.122",
+     "p": "0.903",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.033; STDEV as se)"
+    },
+    {
+     "path": "Age × facilitating condition -> intention to use AI",
+     "beta": "0.121",
+     "se": "0.094",
+     "t": "1.290",
+     "p": "0.197",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.126; STDEV as se)"
+    },
+    {
+     "path": "Experience of IT × facilitating condition -> Intention to use AI",
+     "beta": "−0.009",
+     "se": "0.084",
+     "t": "0.106",
+     "p": "0.916",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.027; STDEV as se)"
+    },
+    {
+     "path": "Competence of IT × facilitating condition -> intention to use AI",
+     "beta": "−0.023",
+     "se": "0.105",
+     "t": "0.220",
+     "p": "0.826",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.008; STDEV as se)"
+    },
+    {
+     "path": "Age × social influence -> Actual behavior to use AI",
+     "beta": "0.035",
+     "se": "0.099",
+     "t": "0.358",
+     "p": "0.720",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.035; STDEV as se)"
+    },
+    {
+     "path": "Experience of IT × social influence -> actual behavior to use AI",
+     "beta": "0.272",
+     "se": "0.169",
+     "t": "1.610",
+     "p": "0.107",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean 0.208; STDEV as se)"
+    },
+    {
+     "path": "Competence of IT × social influence -> actual behavior to use AI",
+     "beta": "−0.140",
+     "se": "0.170",
+     "t": "0.821",
+     "p": "0.412",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (sample mean −0.086; STDEV as se)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Behavior3 loading 0.756 in Table 3 (outer loadings) but 0.556 in Table 5 (cross-loadings); Table 4 AVE 0.501 and rho_c 0.747 are consistent with 0.556, not 0.756 - Table 3 value likely wrong. Behavior items wording not in appendix (actual behavior scale 1 very rarely - 7 very often). SI rho_c 0.866 < rho_a 0.880. Software not named in text, Table 6 format is SmartPLS output ('Original sample (O)...'). No FL/HTMT matrix (cross-loadings table only, not transcribed into matrix fields), no R2, no CMB found by keyword search. Intention -> behavior p 0.050 with t 1.928. Moderation hypotheses tested via interaction terms. Item codes in cross-loadings: CoIT (competence), EoIT (experience)."
+}

@@ -1,0 +1,542 @@
+{
+ "rec": "561",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1007/s10639-025-13393-z (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "400",
+     "where": "Method (sample)",
+     "quote": "the final sample comprised 400 usable responses (12.2% response rate)"
+    },
+    {
+     "value": "432",
+     "where": "Method",
+     "quote": "Initially, 432 respondents participated in the survey"
+    }
+   ],
+   "software": null,
+   "method": "CB-SEM (CFA + SEM; regression weights with C.R.)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Exposure to AI information",
+     "abbr": "EXP",
+     "items": [
+      {
+       "code": "EXP1",
+       "wording": "Information provided through the Ministry of Education, such as circulars from the Director General, publicity about training opportunities, the teachers' portal, etc",
+       "loading": ".640**"
+      },
+      {
+       "code": "EXP2",
+       "wording": "Mass media such as television, radio, newspaper, etc",
+       "loading": ".608**"
+      },
+      {
+       "code": "EXP3",
+       "wording": "Personal conversations with family, friends or colleagues at work, etc",
+       "loading": ".684**"
+      },
+      {
+       "code": "EXP4",
+       "wording": "Social networks such as Facebook, Instagram, X, etc",
+       "loading": ".884**"
+      },
+      {
+       "code": "EXP5",
+       "wording": "Digital media such as the internet, podcasts, etc",
+       "loading": ".839**"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.55",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Credibility of AI information source – Ministry of Education and school administration",
+     "abbr": "CRED_MOE",
+     "items": [
+      {
+       "code": "CRED_MOE1",
+       "wording": "Accurate information",
+       "loading": ".963**"
+      },
+      {
+       "code": "CRED_MOE2",
+       "wording": "Fair information",
+       "loading": ".972**"
+      },
+      {
+       "code": "CRED_MOE3",
+       "wording": "Information that can be relied upon",
+       "loading": ".964**"
+      },
+      {
+       "code": "CRED_MOE4",
+       "wording": "Factual and unbiased information",
+       "loading": ".922**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.91",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Credibility of AI information source – media",
+     "abbr": "CRED_MEDIA",
+     "items": [
+      {
+       "code": "CRED_MEDIA1",
+       "wording": "Accurate information",
+       "loading": ".967**"
+      },
+      {
+       "code": "CRED_MEDIA2",
+       "wording": "Fair information",
+       "loading": ".962**"
+      },
+      {
+       "code": "CRED_MEDIA3",
+       "wording": "Information that can be relied upon",
+       "loading": ".946**"
+      },
+      {
+       "code": "CRED_MEDIA4",
+       "wording": "Factual and unbiased information",
+       "loading": ".899**"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.89",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Credibility of AI information source – word-of-mouth",
+     "abbr": "CRED_WOM",
+     "items": [
+      {
+       "code": "CRED_WOM1",
+       "wording": "Accurate information",
+       "loading": ".965**"
+      },
+      {
+       "code": "CRED_WOM2",
+       "wording": "Fair information",
+       "loading": ".972**"
+      },
+      {
+       "code": "CRED_WOM3",
+       "wording": "Information that can be relied upon",
+       "loading": ".976**"
+      },
+      {
+       "code": "CRED_WOM4",
+       "wording": "Factual and unbiased information",
+       "loading": ".908**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.91",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Credibility of AI information source – social networks",
+     "abbr": "CRED_SN",
+     "items": [
+      {
+       "code": "CRED_SN1",
+       "wording": "Accurate information",
+       "loading": ".974**"
+      },
+      {
+       "code": "CRED_SN2",
+       "wording": "Fair information",
+       "loading": ".971**"
+      },
+      {
+       "code": "CRED_SN3",
+       "wording": "Information that can be relied upon",
+       "loading": ".978**"
+      },
+      {
+       "code": "CRED_SN4",
+       "wording": "Factual and unbiased information",
+       "loading": ".923**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.92",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Using artificial intelligence (AI) in my work will enable me to accomplish tasks more quickly",
+       "loading": ".934**"
+      },
+      {
+       "code": "PU2",
+       "wording": "The use of artificial intelligence (AI) will improve my work performance",
+       "loading": ".944**"
+      },
+      {
+       "code": "PU3",
+       "wording": "Using artificial intelligence (AI) in my work will increase my productivity",
+       "loading": ".95**"
+      },
+      {
+       "code": "PU4",
+       "wording": "Using artificial intelligence (AI) will enhance my efficiency at work",
+       "loading": ".948**"
+      },
+      {
+       "code": "PU5",
+       "wording": "Using artificial intelligence (AI) will make performing my work easier",
+       "loading": ".935**"
+      },
+      {
+       "code": "PU6",
+       "wording": "I find artificial intelligence (AI) useful in my work",
+       "loading": ".887**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.87",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": "It is easy for me to learn to operate artificial intelligence (AI)",
+       "loading": ".909**"
+      },
+      {
+       "code": "PEOU2",
+       "wording": "I can easily operate artificial intelligence (AI) according to my needs",
+       "loading": ".941**"
+      },
+      {
+       "code": "PEOU3",
+       "wording": "My interaction with artificial intelligence (AI) is clear and understandable",
+       "loading": ".974**"
+      },
+      {
+       "code": "PEOU4",
+       "wording": "My interaction with the artificial intelligence (AI) system is flexible and convenient",
+       "loading": ".959**"
+      },
+      {
+       "code": "PEOU5",
+       "wording": "It is easy to become proficient in using artificial intelligence (AI)",
+       "loading": ".909**"
+      },
+      {
+       "code": "PEOU6",
+       "wording": "To my understanding, artificial intelligence (AI) is easy to use",
+       "loading": ".895**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.87",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Intrinsic motivation",
+     "abbr": "IM",
+     "items": [
+      {
+       "code": "IM1",
+       "wording": "I am drawn to new technological topics (like AI) that arouse my curiosity, even if they are complex",
+       "loading": ".856**"
+      },
+      {
+       "code": "IM2",
+       "wording": "I look for up-to-date teaching tools (like AI) that will challenge me and enable me to learn and develop",
+       "loading": ".871**"
+      },
+      {
+       "code": "IM3",
+       "wording": "Using artificial intelligence (AI) tools brings me satisfaction",
+       "loading": ".939**"
+      },
+      {
+       "code": "IM4",
+       "wording": "I enjoy using artificial intelligence (AI) tools for educational purposes",
+       "loading": ".948**"
+      },
+      {
+       "code": "IM5",
+       "wording": "I will try to search for new artificial intelligence (AI) tools to implement in my teaching",
+       "loading": ".908**"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.82",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Self-efficacy",
+     "abbr": "SE",
+     "items": [
+      {
+       "code": "SE1",
+       "wording": "I feel confident in my ability to use artificial intelligence (AI) tools to support my teaching activities",
+       "loading": ".954**"
+      },
+      {
+       "code": "SE2",
+       "wording": "I have the skills to use different artificial intelligence (AI) tools for teaching purposes",
+       "loading": ".935**"
+      },
+      {
+       "code": "SE3",
+       "wording": "I believe I can learn how to use new artificial intelligence (AI) technologies for teaching",
+       "loading": ".806**"
+      },
+      {
+       "code": "SE4",
+       "wording": "I have the required skills to integrate artificial intelligence (AI) into planning and delivering my lessons",
+       "loading": ".846**"
+      }
+     ],
+     "alpha": "0.94",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.79",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Environmental and institutional support",
+     "abbr": "IS",
+     "items": [
+      {
+       "code": "IS1",
+       "wording": "The availability and accessibility of technological tools and equipment at my school meet my needs",
+       "loading": ".783**"
+      },
+      {
+       "code": "IS2",
+       "wording": "I am satisfied with the level of technical support provided by the school when using artificial intelligence (AI) tools",
+       "loading": ".848**"
+      },
+      {
+       "code": "IS3",
+       "wording": "The school administration encourages me to explore and use artificial intelligence (AI) in my teaching methods",
+       "loading": ".766**"
+      },
+      {
+       "code": "IS4",
+       "wording": "The school updates and introduces new tools and technologies in artificial intelligence (AI)",
+       "loading": ".765**"
+      },
+      {
+       "code": "IS5",
+       "wording": "Using artificial intelligence (AI) positively impacts my professional development and growth at school",
+       "loading": ".766**"
+      },
+      {
+       "code": "IS6",
+       "wording": "I am satisfied with the level of technical support provided by the Ministry of Education when using artificial intelligence (AI) tools",
+       "loading": ".768**"
+      },
+      {
+       "code": "IS7",
+       "wording": "The Ministry of Education offers professional development opportunities specially related to integrating artificial intelligence (AI) in teaching",
+       "loading": ".76**"
+      },
+      {
+       "code": "IS8",
+       "wording": "The Ministry of Education updates and presents new tools and technologies in artificial intelligence (AI)",
+       "loading": ".878**"
+      }
+     ],
+     "alpha": "0.93",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 2 (CFA)"
+    },
+    {
+     "name": "Intention to Use AI",
+     "abbr": "INT",
+     "items": [
+      {
+       "code": "INT1",
+       "wording": "I intend to actively learn practical applications of artificial intelligence (AI) to implement them in teaching",
+       "loading": ".919**"
+      },
+      {
+       "code": "INT2",
+       "wording": "I intend to use artificial intelligence (AI) tools soon",
+       "loading": ".969**"
+      },
+      {
+       "code": "INT3",
+       "wording": "I intend to frequently use artificial intelligence (AI) tools in my teaching activities",
+       "loading": ".934**"
+      },
+      {
+       "code": "INT4",
+       "wording": "I expect that my use of artificial intelligence (AI) tools will continue in the future",
+       "loading": ".919**"
+      },
+      {
+       "code": "INT5",
+       "wording": "I will try to search for new artificial intelligence (AI) tools to implement in my teaching",
+       "loading": ".949**"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.88",
+     "where": "Table 2 (CFA)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Usefulness -> intention to use AI",
+     "beta": ".317",
+     "se": null,
+     "t": "7.210",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .317, indirect .000; unstd estimate .325; t = C.R.)"
+    },
+    {
+     "path": "Ease of use -> intention to use AI",
+     "beta": ".351",
+     "se": null,
+     "t": "7.359",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .351, indirect .000; unstd estimate .357; t = C.R.)"
+    },
+    {
+     "path": "Credibility of information -> Usefulness",
+     "beta": ".347",
+     "se": null,
+     "t": "6.245",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .347, indirect .000; unstd estimate .649; t = C.R.)"
+    },
+    {
+     "path": "Exposure to AI information Sources -> Credibility of information",
+     "beta": ".599",
+     "se": null,
+     "t": "6.559",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .599, indirect .000; unstd estimate .776; t = C.R.)"
+    },
+    {
+     "path": "Intrinsic motivation -> Usefulness",
+     "beta": ".447",
+     "se": null,
+     "t": "8.427",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .447, indirect .000; unstd estimate .458; t = C.R.)"
+    },
+    {
+     "path": "Self-efficacy -> Ease of use",
+     "beta": ".846",
+     "se": null,
+     "t": "20.351",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .846, indirect .000; unstd estimate .776; t = C.R.)"
+    },
+    {
+     "path": "Institutional support -> Usefulness",
+     "beta": ".019",
+     "se": null,
+     "t": "0.391",
+     "p": "> .05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .255, indirect .236; unstd estimate .023; t = C.R.)"
+    },
+    {
+     "path": "Institutional support -> Ease of use",
+     "beta": ".031",
+     "se": null,
+     "t": "0.842",
+     "p": "> .05",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .524, indirect .493; unstd estimate .038; t = C.R.)"
+    },
+    {
+     "path": "Institutional support -> intention to use AI",
+     "beta": ".260",
+     "se": null,
+     "t": "5.877",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .524, indirect .264; unstd estimate .329; t = C.R.)"
+    },
+    {
+     "path": "Institutional support -> Intrinsic motivation",
+     "beta": ".528",
+     "se": null,
+     "t": "9.640",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .528, indirect .000; unstd estimate .639; t = C.R.)"
+    },
+    {
+     "path": "Institutional support -> Self-efficacy",
+     "beta": ".583",
+     "se": null,
+     "t": "11.142",
+     "p": "< .01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 4 (std direct; total .583, indirect .000; unstd estimate .822; t = C.R.)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Software not named in fetched text (C.R./Regression Weights suggest AMOS). No FL/HTMT matrix, no R2, no CMB found. PU and PEOU: CR 0.92 < alpha 0.98 with AVE 0.87 (implausible combination; CR for 6 loadings ~.89-.97 would exceed .97). Item 5 of Intrinsic motivation is identical in wording to item 5 of Intention to Use AI. Credibility measured per 4 sources (4 blocks) but modelled as single 'Credibility of information'. '400 usable responses (12.2% response rate)'. Fit: χ2(1360) = 3399.54, CFI .942, NFI .903, RMSEA .058, SRMR .049. Item codes assigned by collector."
+}

@@ -1,0 +1,600 @@
+{
+ "rec": "1016",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1497705/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "425",
+     "where": "abstract",
+     "quote": "This paper explores the beliefs of 425 university teachers"
+    }
+   ],
+   "software": "SmartPLS",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Attitude Toward Use",
+     "abbr": "ATT",
+     "items": [
+      {
+       "code": "ATT1",
+       "wording": "Once you start using AIEd in learning, I find it difficult to stop using it.",
+       "loading": "0.903"
+      },
+      {
+       "code": "ATT2",
+       "wording": "The study is more interesting in using AIEd in learning.",
+       "loading": "0.964"
+      },
+      {
+       "code": "ATT3",
+       "wording": "Learning content using AIEd is a pleasant activity",
+       "loading": "0.945"
+      }
+     ],
+     "alpha": "0.931",
+     "cr": "0.938",
+     "rho_a": null,
+     "ave": "0.880",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I intend to continue using AIEd in future learning.",
+       "loading": "0.961"
+      },
+      {
+       "code": "BI2",
+       "wording": "I will insist on using AIEd in my courses.",
+       "loading": "0.928"
+      },
+      {
+       "code": "BI3",
+       "wording": "I plan to use the AIEd system in the future.",
+       "loading": "0.937"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.937",
+     "rho_a": null,
+     "ave": "0.888",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "My interaction with the AIEd is clear and understandable",
+       "loading": "0.790"
+      },
+      {
+       "code": "EE2",
+       "wording": "It would be easy for me to use AIEd proficiently.",
+       "loading": "0.938"
+      },
+      {
+       "code": "EE3",
+       "wording": "I think it would be easy for me to understand how the AIEd programs are used.",
+       "loading": "0.943"
+      },
+      {
+       "code": "EE4",
+       "wording": "Learning to trade with AIEd would be easy for me",
+       "loading": "0.920"
+      }
+     ],
+     "alpha": "0.920",
+     "cr": "0.930",
+     "rho_a": null,
+     "ave": "0.810",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "I have the necessary resources to use the AIEd.",
+       "loading": "0.817"
+      },
+      {
+       "code": "FC2",
+       "wording": "I have the necessary knowledge to use the AIEd.",
+       "loading": "0.807"
+      },
+      {
+       "code": "FC3",
+       "wording": "AIEd is not compatible with other learning systems that I use",
+       "loading": "0.701"
+      },
+      {
+       "code": "FC4",
+       "wording": "A particular person (or group) can help me with AIEd difficulties.",
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.729",
+     "cr": "0.780",
+     "rho_a": null,
+     "ave": "0.555",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Hedonic Motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": "Seeing the information in the AIEd is nice.",
+       "loading": "0.892"
+      },
+      {
+       "code": "HM2",
+       "wording": "Seeing the information in the AIEd is entertaining.",
+       "loading": "0.971"
+      },
+      {
+       "code": "HM3",
+       "wording": "Seeing the information in the AIEd is fun.",
+       "loading": "0.959"
+      }
+     ],
+     "alpha": "0.936",
+     "cr": "0.945",
+     "rho_a": null,
+     "ave": "0.886",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "I find that AIEd is helpful for learning",
+       "loading": "0.882"
+      },
+      {
+       "code": "PE2",
+       "wording": "Using AIEd for learning increases productivity",
+       "loading": "0.936"
+      },
+      {
+       "code": "PE3",
+       "wording": "Using AIEd for learning improves effectiveness",
+       "loading": "0.937"
+      },
+      {
+       "code": "PE4",
+       "wording": "Using AIEd for learning improves academic performance",
+       "loading": "0.913"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.938",
+     "rho_a": null,
+     "ave": "0.841",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "People who influence my behaviour think I should use AIEd to develop learning.",
+       "loading": "0.845"
+      },
+      {
+       "code": "SI2",
+       "wording": "People who are important to me think I should use AIEd to develop learning.",
+       "loading": "0.831"
+      },
+      {
+       "code": "SI3",
+       "wording": "In general, university authorities have supported the use of AIEd for the development of learning.",
+       "loading": "0.787"
+      },
+      {
+       "code": "SI4",
+       "wording": "In general, I am very supportive of using AIEd for learning.",
+       "loading": "0.804"
+      }
+     ],
+     "alpha": "0.835",
+     "cr": "0.847",
+     "rho_a": null,
+     "ave": "0.667",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Transmissive Pedagogical Beliefs",
+     "abbr": "TPB",
+     "items": [
+      {
+       "code": "TPB1",
+       "wording": "Keeping students confined to textbooks and desks is essential during the lesson.",
+       "loading": "0.869"
+      },
+      {
+       "code": "TPB2",
+       "wording": "Learning to teach means practicing teachers’ ideas without questioning them.",
+       "loading": "0.934"
+      },
+      {
+       "code": "TPB3",
+       "wording": "Teaching is simply telling, presenting or explaining the topic.",
+       "loading": "0.904"
+      },
+      {
+       "code": "TPB4",
+       "wording": "Good teaching occurs when there are mainly explanations from teachers in the classroom.",
+       "loading": "0.840"
+      },
+      {
+       "code": "TPB5",
+       "wording": "Teaching is about providing students with accurate and complete knowledge rather than encouraging them to discover it.",
+       "loading": "0.901"
+      }
+     ],
+     "alpha": "0.935",
+     "cr": "0.947",
+     "rho_a": null,
+     "ave": "0.793",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    },
+    {
+     "name": "Constructivist Pedagogical Beliefs",
+     "abbr": "CPB",
+     "items": [
+      {
+       "code": "CPB1",
+       "wording": "Learning means students have ample opportunities to explore, discuss and express their ideas.",
+       "loading": "0.753"
+      },
+      {
+       "code": "CPB2",
+       "wording": "Each student is unique or special and deserves an education adapted to their needs.",
+       "loading": "0.846"
+      },
+      {
+       "code": "CPB3",
+       "wording": "The teacher needs to understand the student’s feelings.",
+       "loading": "0.808"
+      },
+      {
+       "code": "CPB4",
+       "wording": "Good teachers always encourage students to think for themselves for answers.",
+       "loading": "0.846"
+      },
+      {
+       "code": "CPB5",
+       "wording": "In good classrooms, there is a democratic and free environment that encourages students to think and interact.",
+       "loading": "0.801"
+      }
+     ],
+     "alpha": "0.871",
+     "cr": "0.880",
+     "rho_a": null,
+     "ave": "0.658",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE; wording Table 1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 8",
+    "labels": [
+     "ATT",
+     "BI",
+     "CPB",
+     "EE",
+     "FC",
+     "HM",
+     "PE",
+     "SI",
+     "TPB"
+    ],
+    "matrix": [
+     [
+      "0.938",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.848",
+      "0.942",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.365",
+      "0.404",
+      "0.811",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.408",
+      "0.419",
+      "0.316",
+      "0.900",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.546",
+      "0.552",
+      "0.258",
+      "0.616",
+      "0.745",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.778",
+      "0.773",
+      "0.384",
+      "0.413",
+      "0.612",
+      "0.942",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.804",
+      "0.815",
+      "0.417",
+      "0.443",
+      "0.476",
+      "0.658",
+      "0.917",
+      "",
+      ""
+     ],
+     [
+      "0.791",
+      "0.766",
+      "0.347",
+      "0.476",
+      "0.656",
+      "0.678",
+      "0.757",
+      "0.817",
+      ""
+     ],
+     [
+      "0.270",
+      "0.129",
+      "−0.061",
+      "0.127",
+      "0.391",
+      "0.257",
+      "0.124",
+      "0.293",
+      "0.890"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "the values on the diagonal, which correspond to the square root of the average extracted variance, are more significant than the values off the diagonal ... This condition is met in all observed cases."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "ATT -> BI",
+     "beta": "0.626",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "CPB -> EE",
+     "beta": "0.325",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "CPB -> FC",
+     "beta": "0.281",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "CPB -> HM",
+     "beta": "0.401",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "CPB -> PE",
+     "beta": "0.426",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "CPB -> SI",
+     "beta": "0.366",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "EE -> ATT",
+     "beta": "−0.028",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "FC -> ATT",
+     "beta": "−0.031",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "HM -> ATT",
+     "beta": "0.363",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "HM -> BI",
+     "beta": "0.286",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "PE -> ATT",
+     "beta": "0.362",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "SI -> ATT",
+     "beta": "0.305",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "TPB -> EE",
+     "beta": "0.146",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "TPB -> FC",
+     "beta": "0.411",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "TPB -> HM",
+     "beta": "0.281",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "TPB -> PE",
+     "beta": "0.150",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    },
+    {
+     "path": "TPB -> SI",
+     "beta": "0.316",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 'Standardized regression coefficients (path coefficients)' matrix (row -> column); no t/p per path printed"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "75.2%"
+    },
+    {
+     "construct": "ATT",
+     "value": "78.6%"
+    }
+   ]
+  }
+ ],
+ "notes": "Path table (Table 9) gives only coefficients; text claims 'All coefficients show significance p < 0.005' but also '16 of the 17 ... with the exception of EE -> ATT' and EE->ATT = −0.028, FC->ATT = −0.031 (both tiny, cannot both be p<.005). Text calls Table 9 'cross-factor loadings'. Diagonal of FL equals CR for ATT (0.938) and is sqrt(AVE)? sqrt(.880)=.938 ok; BI sqrt(.888)=.942 ok. FC3 item negatively worded but loading +0.701. Item code 'SIl' and 'HM: 1' printed (typos) normalised to SI1/HM1 in wording keys. Table 6 printed 'SI 2','SI 3'. No CMB. R2 only in text (BI 75.2%, ATT 78.6%); R2 for EE/FC/HM/PE/SI in Figure 3 (image, not read). SRMR 0.061."
+}

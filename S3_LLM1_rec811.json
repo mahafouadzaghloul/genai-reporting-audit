@@ -1,0 +1,947 @@
+{
+ "rec": "811",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-328X/15/12/1659 (html; DOM table text + table notes)",
+ "samples": [
+  {
+   "label": "S1 Study 1",
+   "n_statements": [
+    {
+     "value": "306",
+     "where": "3.1.1 / Table notes",
+     "quote": "yielding 306 complete responses for analysis"
+    },
+    {
+     "value": "306",
+     "where": "Table 3 note",
+     "quote": "Note. N = 306."
+    }
+   ],
+   "software": "R (version 4.3.2) and the lavaan package (version 0.6-19)",
+   "method": "CB-SEM/path analysis (lavaan)",
+   "cmb_assessed": true,
+   "cmb_how": "common latent factor (CLF) approach; compared models with and without unmeasured latent method factor",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Job Complexity",
+     "abbr": null,
+     "items": [],
+     "alpha": "—",
+     "cr": "1.00",
+     "rho_a": null,
+     "ave": "1.00",
+     "where": "Table 5 (CR/AVE); alpha from Table 3 diagonal"
+    },
+    {
+     "name": "AI Efficacy (AI Self-Efficacy)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.90",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.76",
+     "where": "Table 5 (CR/AVE); alpha from Table 3 diagonal"
+    },
+    {
+     "name": "AI Readiness",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.90",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.76",
+     "where": "Table 5 (CR/AVE); alpha from Table 3 diagonal"
+    },
+    {
+     "name": "AI Use",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.91",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.78",
+     "where": "Table 5 (CR/AVE); alpha from Table 3 diagonal"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 5",
+    "labels": [
+     "Job Complexity",
+     "AI Efficacy",
+     "AI Readiness",
+     "AI Use"
+    ],
+    "matrix": [
+     [
+      "—",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.03",
+      "0.87",
+      "",
+      ""
+     ],
+     [
+      "−0.03",
+      "0.72 ***",
+      "0.87",
+      ""
+     ],
+     [
+      "0.08",
+      "0.61 ***",
+      "0.71 ***",
+      "0.88"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Bold values on the diagonal represent the square root of AVE ... All validity criteria were met."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 3",
+    "labels": [
+     "AI Self-Efficacy",
+     "AI Readiness",
+     "AI Use",
+     "Job Complexity",
+     "Learning Sources",
+     "Age",
+     "Race",
+     "Academic Role",
+     "Tenure"
+    ],
+    "matrix": [
+     [
+      "0.90",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.70 ***",
+      "0.90",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.57 ***",
+      "0.66 ***",
+      "0.91",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.00",
+      "−0.02",
+      "0.09",
+      "—",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.27 ***",
+      "0.31 ***",
+      "0.37 ***",
+      "0.15 **",
+      "—",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.09",
+      "−0.03",
+      "0.05",
+      "0.00",
+      "0.05",
+      "—",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.06",
+      "0.02",
+      "0.02",
+      "0.03",
+      "0.06",
+      "0.02",
+      "—",
+      "",
+      ""
+     ],
+     [
+      "0.03",
+      "−0.04",
+      "0.19 ***",
+      "−0.03",
+      "0.18 **",
+      "0.21 ***",
+      "0.09",
+      "—",
+      ""
+     ],
+     [
+      "−0.06",
+      "−0.06",
+      "0.05",
+      "0.18 **",
+      "0.07",
+      "0.51 ***",
+      "0.13 *",
+      "0.17 **",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal = Cronbach's alpha; M/SD not transcribed"
+   },
+   "paths": [
+    {
+     "path": "AI Efficacy -> AI Readiness",
+     "beta": "0.699",
+     "se": "0.063",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.712; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "AI Efficacy -> AI Use",
+     "beta": "0.211",
+     "se": "0.078",
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.198; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "AI Readiness -> AI Use",
+     "beta": "0.537",
+     "se": "0.073",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.497; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Efficacy",
+     "beta": "−0.076",
+     "se": "0.089",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.108; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Readiness",
+     "beta": "0.006",
+     "se": "0.074",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.009; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Use",
+     "beta": "0.065",
+     "se": "0.059",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.087; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Efficacy",
+     "beta": "−0.167",
+     "se": "0.075",
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.205; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Readiness",
+     "beta": "0.115",
+     "se": "0.068",
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.143; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Use",
+     "beta": "−0.043",
+     "se": "0.047",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.050; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Efficacy",
+     "beta": "−0.051",
+     "se": "0.051",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.035; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Readiness",
+     "beta": "0.050",
+     "se": "0.035",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.035; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Use",
+     "beta": "0.037",
+     "se": "0.037",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.023; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Efficacy",
+     "beta": "−0.088",
+     "se": "0.143",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.206; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Readiness",
+     "beta": "0.089",
+     "se": "0.103",
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.213; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Use",
+     "beta": "−0.018",
+     "se": "0.091",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.040; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Efficacy",
+     "beta": "0.012",
+     "se": "0.116",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.023; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Readiness",
+     "beta": "−0.051",
+     "se": "0.092",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.098; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Use",
+     "beta": "0.143",
+     "se": "0.085",
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.253; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Efficacy",
+     "beta": "−0.009",
+     "se": "0.008",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.001; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Readiness",
+     "beta": "−0.057",
+     "se": "0.006",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = −0.007; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Use",
+     "beta": "0.037",
+     "se": "0.006",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.004; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Efficacy",
+     "beta": "0.273",
+     "se": "0.065",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.271; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Readiness",
+     "beta": "0.160",
+     "se": "0.048",
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.162; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Use",
+     "beta": "0.086",
+     "se": "0.043",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6; B = 0.080; SE is bootstrap SE of B; p as stars on B"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AI Efficacy",
+     "value": "0.136"
+    },
+    {
+     "construct": "AI Readiness",
+     "value": "0.558"
+    },
+    {
+     "construct": "AI Use",
+     "value": "0.582"
+    }
+   ]
+  },
+  {
+   "label": "S2 Study 2",
+   "n_statements": [
+    {
+     "value": "246",
+     "where": "3.2.1 / Table notes",
+     "quote": "Study 2 yielded 246 complete responses from 319 initial respondents"
+    }
+   ],
+   "software": "R (version 4.3.2) and the lavaan package (version 0.6-19)",
+   "method": "CB-SEM/path analysis (lavaan)",
+   "cmb_assessed": true,
+   "cmb_how": "common latent factor (CLF) approach; compared models with and without unmeasured latent method factor (described under Study 1)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Job Complexity",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.89",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.74",
+     "where": "Table 9 (CR/AVE); alpha from Table 7 diagonal"
+    },
+    {
+     "name": "AI Efficacy (AI Self-Efficacy)",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.93",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.82",
+     "where": "Table 9 (CR/AVE); alpha from Table 7 diagonal"
+    },
+    {
+     "name": "AI Readiness",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.95",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.85",
+     "where": "Table 9 (CR/AVE); alpha from Table 7 diagonal"
+    },
+    {
+     "name": "AI Use",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.95",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.87",
+     "where": "Table 9 (CR/AVE); alpha from Table 7 diagonal"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 9",
+    "labels": [
+     "Job Complexity",
+     "AI Efficacy",
+     "AI Readiness",
+     "AI Use"
+    ],
+    "matrix": [
+     [
+      "0.86",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.04",
+      "0.91",
+      "",
+      ""
+     ],
+     [
+      "−0.07",
+      "0.89 ***",
+      "0.92",
+      ""
+     ],
+     [
+      "0.00",
+      "0.79 ***",
+      "0.79 ***",
+      "0.93"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Bold values on the diagonal represent the square root of AVE ... All validity criteria were met."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 7",
+    "labels": [
+     "AI Self-Efficacy",
+     "AI Readiness",
+     "AI Use",
+     "Job Complexity",
+     "Learning Sources",
+     "Age",
+     "Race",
+     "Academic Role",
+     "Tenure"
+    ],
+    "matrix": [
+     [
+      "0.93",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.84 ***",
+      "0.95",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.74 ***",
+      "0.74 ***",
+      "0.95",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.06",
+      "−0.11",
+      "−0.02",
+      "0.89",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.30 ***",
+      "0.27 ***",
+      "0.30 ***",
+      "0.11",
+      "—",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.08",
+      "−0.02",
+      "−0.03",
+      "0.12",
+      "−0.02",
+      "—",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.06",
+      "−0.08",
+      "−0.10",
+      "0.08",
+      "0.07",
+      "0.02",
+      "—",
+      "",
+      ""
+     ],
+     [
+      "−0.26 ***",
+      "−0.28 ***",
+      "−0.13 *",
+      "0.33 ***",
+      "0.07",
+      "0.12",
+      "0.05",
+      "—",
+      ""
+     ],
+     [
+      "−0.04",
+      "0.01",
+      "0.00",
+      "0.14 *",
+      "0.05",
+      "0.55 ***",
+      "0.10",
+      "0.13 *",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal = Cronbach's alpha"
+   },
+   "paths": [
+    {
+     "path": "AI Efficacy -> AI Readiness",
+     "beta": "0.794",
+     "se": "0.041",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.846; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "AI Efficacy -> AI Use",
+     "beta": "0.404",
+     "se": "0.071",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.344; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "AI Readiness -> AI Use",
+     "beta": "0.424",
+     "se": "0.071",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.340; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Efficacy",
+     "beta": "−0.100",
+     "se": "0.115",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.152; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Readiness",
+     "beta": "−0.078",
+     "se": "0.072",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.127; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity (linear) -> AI Use",
+     "beta": "0.065",
+     "se": "0.064",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.085; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Efficacy",
+     "beta": "−0.175",
+     "se": "0.089",
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.204; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Readiness",
+     "beta": "−0.047",
+     "se": "0.054",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.059; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Job Complexity² (quadratic; printed 'Job Complexity 1') -> AI Use",
+     "beta": "0.075",
+     "se": "0.054",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.074; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Efficacy",
+     "beta": "−0.056",
+     "se": "0.067",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.054; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Readiness",
+     "beta": "0.037",
+     "se": "0.042",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.038; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Age -> AI Use",
+     "beta": "0.007",
+     "se": "0.040",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.006; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Efficacy",
+     "beta": "−0.071",
+     "se": "0.172",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.218; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Readiness",
+     "beta": "−0.034",
+     "se": "0.113",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.112; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Race -> AI Use",
+     "beta": "−0.048",
+     "se": "0.115",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.125; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Efficacy",
+     "beta": "−0.256",
+     "se": "0.153",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.654; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Readiness",
+     "beta": "−0.062",
+     "se": "0.108",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.169; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Academic Role -> AI Use",
+     "beta": "0.070",
+     "se": "0.099",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.152; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Efficacy",
+     "beta": "0.029",
+     "se": "0.011",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.005; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Readiness",
+     "beta": "0.036",
+     "se": "0.007",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.006; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Tenure -> AI Use",
+     "beta": "−0.005",
+     "se": "0.006",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = −0.001; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Efficacy",
+     "beta": "0.328",
+     "se": "0.077",
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.424; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Readiness",
+     "beta": "0.044",
+     "se": "0.051",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.060; SE is bootstrap SE of B; p as stars on B"
+    },
+    {
+     "path": "Learning Sources -> AI Use",
+     "beta": "0.055",
+     "se": "0.044",
+     "t": null,
+     "p": "ns (no star)",
+     "ci": null,
+     "supported": null,
+     "where": "Table 10; B = 0.060; SE is bootstrap SE of B; p as stars on B"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AI Efficacy",
+     "value": "0.206"
+    },
+    {
+     "construct": "AI Readiness",
+     "value": "0.715"
+    },
+    {
+     "construct": "AI Use",
+     "value": "0.621"
+    }
+   ]
+  }
+ ],
+ "notes": "Item-level loadings not reported (notes give ranges: S1 0.74-1.00, S2 0.76-0.95). Item counts not in tables. 'Job Complexity 1' row = superscript footnote 1 = quadratic term. Paths: beta field = standardized β; B and stars in where; SE is SE of B. S1 Job Complexity single indicator (O*NET coded) CR/AVE 1.00. S2 AI Efficacy-Readiness latent r 0.89 with sqrtAVE 0.91/0.92 (MSV 0.79) - borderline. Text says CLF showed 'possible indication of common method variance in Study 1'. S2 Table 7 note lists only * and *** but table also uses no ** (consistent). CFA fit: S1 χ2 100.72 df30 RMSEA .087 CFI .97; S2 χ2 107.90 df48 RMSEA .070 CFI .98."
+}

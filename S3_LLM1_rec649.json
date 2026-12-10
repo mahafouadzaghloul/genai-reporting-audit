@@ -1,0 +1,641 @@
+{
+ "rec": "649",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1007/s10639-026-13901-9 (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "225",
+     "where": "Table 1 (sum male 38 + female 187)",
+     "quote": "Male 38 (16.89%); Female 187 (83.11%)"
+    },
+    {
+     "value": "120",
+     "where": "pilot",
+     "quote": "a pilot study was conducted with a separate sample of 120 teachers"
+    }
+   ],
+   "software": "SPSS 29 and Mplus 8.3",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "My principal would want me to utilize GenAI in daily learning.",
+       "loading": "0.94"
+      },
+      {
+       "code": "SI2",
+       "wording": "My principal would prefer that I utilize GenAI in my daily learning.",
+       "loading": "0.94"
+      },
+      {
+       "code": "SI3",
+       "wording": "My principal would encourage me to utilize GenAI in my daily learning.",
+       "loading": "0.90"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.86",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "Hedonic motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": "I have fun interacting with GenAI.",
+       "loading": "0.92"
+      },
+      {
+       "code": "HM2",
+       "wording": "Interacting with GenAI is interesting.",
+       "loading": "0.95"
+      },
+      {
+       "code": "HM3",
+       "wording": "Interacting with GenAI is entertaining.",
+       "loading": "0.97"
+      },
+      {
+       "code": "HM4",
+       "wording": "Interaction with GenAI is enjoyable.",
+       "loading": "0.96"
+      },
+      {
+       "code": "HM5",
+       "wording": "The actual process of interacting with GenAI in my daily learning would be pleasant.",
+       "loading": "0.95"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.90",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "Anthropomorphism",
+     "abbr": "AN",
+     "items": [
+      {
+       "code": "AN1",
+       "wording": "GenAI have a mind of their own.",
+       "loading": "0.89"
+      },
+      {
+       "code": "AN2",
+       "wording": "GenAI have consciousness.",
+       "loading": "0.93"
+      },
+      {
+       "code": "AN3",
+       "wording": "GenAI have their own free will.",
+       "loading": "0.94"
+      },
+      {
+       "code": "AN4",
+       "wording": "GenAI experience emotions.",
+       "loading": "0.91"
+      }
+     ],
+     "alpha": "0. 96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.84",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "GenAI can help my daily learning at any time, surpassing the availability of human beings (e.g., mentors, friends).",
+       "loading": "0.84"
+      },
+      {
+       "code": "PE2",
+       "wording": "GenAI can ensure my daily learning efficiency by preventing time wastage caused by misunderstandings between human beings,",
+       "loading": "0.88"
+      },
+      {
+       "code": "PE3",
+       "wording": "GenAI provide can help my daily learning more consistently than human beings.",
+       "loading": "0.96"
+      },
+      {
+       "code": "PE4",
+       "wording": "Information provided by GenAI is relevant to my daily learning.",
+       "loading": "0.96"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.83",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "Using GenAI in my daily learning takes too much of my time.",
+       "loading": "0.93"
+      },
+      {
+       "code": "EE2",
+       "wording": "GenAI is difficult to understand and use in support of my daily learning.",
+       "loading": "0.90"
+      },
+      {
+       "code": "EE3",
+       "wording": "It takes me too long to learn how to interact with GenAI.",
+       "loading": "0.90"
+      }
+     ],
+     "alpha": "0. 93",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.83",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "Emotion",
+     "abbr": "EMO",
+     "items": [
+      {
+       "code": "EMO1",
+       "wording": "Bored-relaxed",
+       "loading": "0.87"
+      },
+      {
+       "code": "EMO2",
+       "wording": "Melancholic-contented",
+       "loading": "0.94"
+      },
+      {
+       "code": "EMO3",
+       "wording": "Despairing-hopeful",
+       "loading": "0.95"
+      },
+      {
+       "code": "EMO4",
+       "wording": "Unsatisfied-satisfied",
+       "loading": "0.93"
+      },
+      {
+       "code": "EMO5",
+       "wording": "Annoyed-pleased",
+       "loading": "0.94"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.86",
+     "where": "Table 2 (alpha in construct label)"
+    },
+    {
+     "name": "GenAI-facilitated workplace learning",
+     "abbr": "GenAI-WL",
+     "items": [
+      {
+       "code": "GenAI-WL1",
+       "wording": "I used GenAI to access subject resources.",
+       "loading": "0.75"
+      },
+      {
+       "code": "GenAI-WL2",
+       "wording": "I used GenAI to access pedagogical resources.",
+       "loading": "0.78"
+      },
+      {
+       "code": "GenAI-WL3",
+       "wording": "I used GenAI to access educational policy.",
+       "loading": "0.76"
+      },
+      {
+       "code": "GenAI-WL4",
+       "wording": "I used GenAI to access general work-related information (e.g. how ot prepare parent meeting).",
+       "loading": "0.79"
+      },
+      {
+       "code": "GenAI-WL5",
+       "wording": "Through GenAI, I got feedback on my teaching (e.g. comments on a shared lesson plan).",
+       "loading": "0.93"
+      },
+      {
+       "code": "GenAI-WL6",
+       "wording": "Through GenAI, I got feedback on my daily learning.",
+       "loading": "0.96"
+      },
+      {
+       "code": "GenAI-WL7",
+       "wording": "Through GenAI, I got feedback on my non-teaching task performance (e.g. comments on emails to colleagues)",
+       "loading": "0.97"
+      },
+      {
+       "code": "GenAI-WL8",
+       "wording": "When using GenAI, I reflect on my teaching advantages.",
+       "loading": "0.98"
+      },
+      {
+       "code": "GenAI-WL9",
+       "wording": "When using GenAI, I reflect on my teaching problems.",
+       "loading": "0.98"
+      },
+      {
+       "code": "GenAI-WL10",
+       "wording": "When using GenAI, I reflect on my educational beliefs.",
+       "loading": "0.98"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.80",
+     "where": "Table 2 (alpha in construct label)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 3",
+    "labels": [
+     "SI",
+     "HM",
+     "AN",
+     "PE",
+     "EE",
+     "EMO",
+     "GenAI-WL"
+    ],
+    "matrix": [
+     [
+      "0.93",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.69",
+      "0.95",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.55",
+      "0.67",
+      "0.92",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.68",
+      "0.77",
+      "0.76",
+      "0.91",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.50",
+      "0.51",
+      "0.66",
+      "0.62",
+      "0.91",
+      "",
+      ""
+     ],
+     [
+      "0.48",
+      "0.62",
+      "0.52",
+      "0.59",
+      "0.34",
+      "0.93",
+      ""
+     ],
+     [
+      "0.61",
+      "0.72",
+      "0.57",
+      "0.70",
+      "0.56",
+      "0.64",
+      "0.89"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Following the Fornell-Larcker criterion (Fornell & Larcker, 1981), discriminant validity is supported when the square root of AVE exceeds all associated inter-construct correlations (see Table 3)."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Social influence -> Performance expectancy",
+     "beta": "0.205**",
+     "se": null,
+     "t": "2.808",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H2: Social influence -> Effort expectancy",
+     "beta": "0.184*",
+     "se": null,
+     "t": "2.140",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H3: Hedonic motivation -> Performance expectancy",
+     "beta": "0.336***",
+     "se": null,
+     "t": "3.953",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H4: Hedonic motivation -> Effort expectancy",
+     "beta": "− 0.038",
+     "se": null,
+     "t": "− 0.365",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H5: Hedonic motivation -> Positive emotion",
+     "beta": "0.408**",
+     "se": null,
+     "t": "3.429",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H6: Hedonic motivation -> GenAI-WL",
+     "beta": "0.307**",
+     "se": null,
+     "t": "3.010",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H7: Anthropomorphism -> Performance expectancy",
+     "beta": "0.433***",
+     "se": null,
+     "t": "5.481",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H8: Anthropomorphism -> Effort expectancy",
+     "beta": "0.632***",
+     "se": null,
+     "t": "7.264",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H9: Anthropomorphism -> GenAI-WL",
+     "beta": "− 0.206*",
+     "se": null,
+     "t": "−1.120",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H10: Performance expectancy -> Positive emotion",
+     "beta": "0.313**",
+     "se": null,
+     "t": "2.630",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H11: Performance expectancy -> GenAI-WL",
+     "beta": "0.305**",
+     "se": null,
+     "t": "2.629",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H12: Effort expectancy -> Positive emotion",
+     "beta": "− 0.058",
+     "se": null,
+     "t": "− 0.866",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H13: Effort expectancy -> GenAI-WL",
+     "beta": "0.310***",
+     "se": null,
+     "t": "3.974",
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "H14: Positive emotion -> GenAI-WL",
+     "beta": "0.237**",
+     "se": null,
+     "t": "2.604",
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (stars: *p<.05 **p<.01 ***p<.001)"
+    },
+    {
+     "path": "indirect: SI -> PE -> GenAI-WL",
+     "beta": "0.063",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.01, 0.14]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: HM -> PE -> GenAI-WL",
+     "beta": "0.102*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.02, 0.22]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: AN -> PE -> GenAI-WL",
+     "beta": "0.132*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.03, 0.25]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: SI -> EE -> GenAI-WL",
+     "beta": "0.057",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.01, 0.13]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: HM -> EE -> GenAI-WL",
+     "beta": "− 0.012",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.08, 0.05]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: AN -> EE -> GenAI-WL",
+     "beta": "0.196**",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.10, 0.34]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: HM -> Positive emotion -> GenAI-WL",
+     "beta": "0.097",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.02, 0.24]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: PE -> Positive emotion -> GenAI-WL",
+     "beta": "0.074",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.02, 0.18]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: EE -> Positive emotion -> GenAI-WL",
+     "beta": "− 0.014",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.06, 0.01]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: SI total indirect -> GenAI-WL",
+     "beta": "0.132*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.04, 0.24]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: HM total indirect -> GenAI-WL",
+     "beta": "0.213*",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.07, 0.39]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: AN total indirect -> GenAI-WL",
+     "beta": "0.351***",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.22, 0.56]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: PE total indirect -> GenAI-WL",
+     "beta": "0.074",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.02, 0.18]",
+     "supported": null,
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: EE total indirect -> GenAI-WL",
+     "beta": "− 0.014",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.06, 0.01]",
+     "supported": null,
+     "where": "Table 5"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "N = 225 from Table 1 counts (text N statement not captured by keyword search). Alphas printed with space 'α = 0. 96' (AN), 'α = 0. 93' (EE). Table 4 inconsistencies: H9 β −0.206 marked * (p<.05) but t −1.120 (n.s.) and 'Not supported'; H13 0.310*** t 3.974 labelled 'Not supported' (positive effect of an effort/difficulty construct, presumably opposite to hypothesised sign). Table 5: several indirect effects not starred despite CIs excluding zero (e.g., SI->PE 0.063 [0.01, 0.14]; HM->EMO 0.097 [0.02, 0.24]; PE->EMO 0.074 [0.02, 0.18]). Table 2 CR footnote formula misprinted. GenAI-WL AVE 0.80 with first four loadings 0.75-0.79. EE items are negatively worded (difficulty). No R2 and no CMB found in keyword search. Item codes assigned by collector."
+}

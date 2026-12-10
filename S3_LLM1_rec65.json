@@ -1,0 +1,542 @@
+{
+ "rec": "65",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2075-4698/16/11/389 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "838",
+     "where": "method",
+     "quote": "A total of 838 completed questionnaires were received and included in the analyses."
+    },
+    {
+     "value": "821",
+     "where": "Table 9 text df",
+     "quote": "Fchange (3, 821) = 177.66"
+    }
+   ],
+   "software": "IBM SPSS Statistics (Version 25; IBM Corp., Armonk, NY, USA)",
+   "method": "regression (hierarchical multiple regression with HC3 robust standard errors)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "GenAI Tool Use",
+     "abbr": "GTU",
+     "items": [
+      {
+       "code": null,
+       "wording": "Text-to-Text: Translating, summarizing, information retrieval, general learning support, text correction (e.g., ChatGPT, Perplexity, Copilot)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-Image: Image generation, creative inspiration, avatars, logos (e.g., Midjourney, DALL·E, Firefly)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-Video: Video generation, editing, translation (e.g., Synthesia)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-Code: Code generation or improvement (e.g., GitHub Copilot)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-Science: AI-assisted academic search and synthesis (e.g., Elicit, Scite)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-3D: 3D object or scene generation (e.g., DreamFusion)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Image-to-Text: Image description and interpretation (e.g., Flamingo, VisualGPT)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Text-to-Audio: Audio generation, speech, music (e.g., AudioLM, Whisper, Jukebox, Murf, Mubert, Audioshiel)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Other GenAI Applications",
+       "loading": null
+      }
+     ],
+     "alpha": "0.827",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "alpha: method 2.x text; items: Tables 2-5"
+    },
+    {
+     "name": "Perceived GenAI Knowledge",
+     "abbr": "GKN",
+     "items": [
+      {
+       "code": null,
+       "wording": "I am familiar with the basic principles of GenAI",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I know how to use GenAI tools",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I stay updated on recent GenAI developments",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I understand the ethical implications of GenAI use",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I evaluate the quality of GenAI-generated results",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I have discussed GenAI’s educational impact with colleagues",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I have explored GenAI as a student learning resource",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I understand GenAI for personalized content creation",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I have used GenAI to develop educational materials",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I have read academic research on GenAI in education",
+       "loading": null
+      }
+     ],
+     "alpha": "0.930",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "alpha: method 2.x text; items: Tables 2-5"
+    },
+    {
+     "name": "Perceptions and Attitudes toward GenAI",
+     "abbr": "PAG",
+     "items": [
+      {
+       "code": null,
+       "wording": "Students benefit from the use of GenAI in their learning process",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI contributes positively to the development of student skills (cognitive, emotional, social, collaborative)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI adapts to the individual needs of students, such as the diversity of learning styles or the learning preferences and paces of each student.",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI is a valuable tool for promoting student autonomy and self-regulated learning",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI enhances student motivation",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI is a useful resource for fostering student creativity",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI positively contributes to the development of critical thinking",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI helps address linguistic barriers among students",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI plays an important role in preparing students for workplace challenges",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Educational quality has improved with GenAI compared to traditional resources (e.g., textbooks, manipulatives, blackboard and chalk, notebooks and paper, etc.)",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Teachers play an active role in the implementation and supervision of GenAI models in the classroom",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I reference educational resources created using GenAI",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI-based technologies will replace the teacher’s role in the future",
+       "loading": null
+      }
+     ],
+     "alpha": "0.896",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "alpha: method 2.x text; items: Tables 2-5"
+    },
+    {
+     "name": "GenAI Training Level",
+     "abbr": "GTL",
+     "items": [
+      {
+       "code": null,
+       "wording": "I have received specific training in GenAI during my teaching career",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I have participated in professional development activities related to GenAI",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Current GenAI training opportunities for teachers are adequate",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training opportunities are limited",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should be mandatory for all teachers",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should be continuous throughout the teaching career",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should be adapted to the needs of each educational level",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should address ethical and responsible educational use",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should include the creation and adaptation of instructional materials",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "I share my GenAI knowledge and experiences with other teachers",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Opportunities for self-directed GenAI learning are available",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "Available GenAI training initiatives are of high quality",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training positively influences my teaching performance",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should include transfer activities with examples of classroom application",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "GenAI training should be included in teacher professional development programs (courses, thematic seminars, projects, etc.)",
+       "loading": null
+      }
+     ],
+     "alpha": "0.873",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "alpha: method 2.x text; items: Tables 2-5"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Predictor -> GTU",
+     "beta": "β",
+     "se": "HC3 SE",
+     "t": "t",
+     "p": "p",
+     "ci": "95% CI",
+     "supported": null,
+     "where": "Table 9B (B = B; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Constant -> GTU",
+     "beta": "—",
+     "se": "0.136",
+     "t": "1.63",
+     "p": "0.105",
+     "ci": "[−0.046, 0.487]",
+     "supported": null,
+     "where": "Table 9B (B = 0.221; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Male -> GTU",
+     "beta": "0.047",
+     "se": "0.035",
+     "t": "1.72",
+     "p": "0.085",
+     "ci": "[−0.008, 0.128]",
+     "supported": null,
+     "where": "Table 9B (B = 0.060; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Age 31–40 years -> GTU",
+     "beta": "0.039",
+     "se": "0.080",
+     "t": "0.80",
+     "p": "0.426",
+     "ci": "[−0.093, 0.221]",
+     "supported": null,
+     "where": "Table 9B (B = 0.064; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Age 41–50 years -> GTU",
+     "beta": "0.049",
+     "se": "0.081",
+     "t": "0.81",
+     "p": "0.420",
+     "ci": "[−0.093, 0.223]",
+     "supported": null,
+     "where": "Table 9B (B = 0.065; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Age 51–60 years -> GTU",
+     "beta": "0.061",
+     "se": "0.092",
+     "t": "0.88",
+     "p": "0.379",
+     "ci": "[−0.100, 0.262]",
+     "supported": null,
+     "where": "Table 9B (B = 0.081; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Age >60 years -> GTU",
+     "beta": "−0.005",
+     "se": "0.105",
+     "t": "−0.12",
+     "p": "0.901",
+     "ci": "[−0.220, 0.193]",
+     "supported": null,
+     "where": "Table 9B (B = −0.013; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Experience 6–10 years -> GTU",
+     "beta": "0.035",
+     "se": "0.062",
+     "t": "0.92",
+     "p": "0.358",
+     "ci": "[−0.064, 0.178]",
+     "supported": null,
+     "where": "Table 9B (B = 0.057; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Experience 11–15 years -> GTU",
+     "beta": "0.008",
+     "se": "0.072",
+     "t": "0.20",
+     "p": "0.838",
+     "ci": "[−0.127, 0.157]",
+     "supported": null,
+     "where": "Table 9B (B = 0.015; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Experience 16–20 years -> GTU",
+     "beta": "0.027",
+     "se": "0.075",
+     "t": "0.72",
+     "p": "0.474",
+     "ci": "[−0.093, 0.201]",
+     "supported": null,
+     "where": "Table 9B (B = 0.054; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Experience >20 years -> GTU",
+     "beta": "−0.004",
+     "se": "0.070",
+     "t": "−0.07",
+     "p": "0.942",
+     "ci": "[−0.142, 0.132]",
+     "supported": null,
+     "where": "Table 9B (B = −0.005; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Secondary education -> GTU",
+     "beta": "−0.053",
+     "se": "0.047",
+     "t": "−1.47",
+     "p": "0.142",
+     "ci": "[−0.162, 0.023]",
+     "supported": null,
+     "where": "Table 9B (B = −0.069; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Vocational education and training -> GTU",
+     "beta": "−0.091",
+     "se": "0.053",
+     "t": "−2.72",
+     "p": "0.007",
+     "ci": "[−0.249, −0.040]",
+     "supported": null,
+     "where": "Table 9B (B = −0.145; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Higher education -> GTU",
+     "beta": "−0.046",
+     "se": "0.051",
+     "t": "−1.39",
+     "p": "0.165",
+     "ci": "[−0.170, 0.029]",
+     "supported": null,
+     "where": "Table 9B (B = −0.071; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "State-funded private/private school -> GTU",
+     "beta": "0.076",
+     "se": "0.056",
+     "t": "2.38",
+     "p": "0.017",
+     "ci": "[0.024, 0.244]",
+     "supported": null,
+     "where": "Table 9B (B = 0.134; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "GKN -> GTU",
+     "beta": "0.540",
+     "se": "0.027",
+     "t": "13.67",
+     "p": "<0.001",
+     "ci": "[0.312, 0.416]",
+     "supported": null,
+     "where": "Table 9B (B = 0.364; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "PAG -> GTU",
+     "beta": "0.247",
+     "se": "0.030",
+     "t": "6.75",
+     "p": "<0.001",
+     "ci": "[0.141, 0.257]",
+     "supported": null,
+     "where": "Table 9B (B = 0.199; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "GTL -> GTU",
+     "beta": "−0.026",
+     "se": "0.038",
+     "t": "−0.63",
+     "p": "0.529",
+     "ci": "[−0.097, 0.050]",
+     "supported": null,
+     "where": "Table 9B (B = −0.024; HC3 SE; β column in beta)"
+    },
+    {
+     "path": "Restricted GKN -> GTU (sensitivity model)",
+     "beta": "0.466",
+     "se": "0.025",
+     "t": "12.04",
+     "p": "<0.001",
+     "ci": "[0.250, 0.348]",
+     "supported": null,
+     "where": "Table 10 (B = 0.299)"
+    },
+    {
+     "path": "PAG -> GTU (sensitivity model)",
+     "beta": "0.251",
+     "se": "0.030",
+     "t": "6.71",
+     "p": "<0.001",
+     "ci": "[0.143, 0.262]",
+     "supported": null,
+     "where": "Table 10 (B = 0.203)"
+    },
+    {
+     "path": "GTL -> GTU (sensitivity model)",
+     "beta": "0.029",
+     "se": "0.038",
+     "t": "0.69",
+     "p": "0.493",
+     "ci": "[−0.048, 0.100]",
+     "supported": null,
+     "where": "Table 10 (B = 0.026)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GTU (Model 1)",
+     "value": "0.023"
+    },
+    {
+     "construct": "GTU (Model 2)",
+     "value": "0.043"
+    },
+    {
+     "construct": "GTU (Model 3)",
+     "value": "0.420"
+    },
+    {
+     "construct": "GTU (sensitivity, restricted GKN)",
+     "value": "0.377"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 9A: Model 3 adj R2 0.408, ΔR2 0.377, F change 177.66; Model1 adjR2 0.013 ΔR2 0.023 Fch 2.20; Model2 adjR2 0.028 ΔR2 0.019 Fch 4.18. Table 10: adj R2 0.364, ΔR2 0.334, Fchange (3, 821) 146.51 ***. Item tables give M, V, SD (Table 2 SD/V columns look swapped in places, e.g. Text-to-Video V 0.840 SD 0.71; SD seems to be V^2 in several rows - printed as is). No correlation matrix; no CMB."
+}

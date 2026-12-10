@@ -1,0 +1,131 @@
+{
+ "rec": "1073",
+ "status": "partial",
+ "source": "https://www.e-iji.net/dosyalar/iji_2026_2_10.pdf (Chrome PDF viewer, visual reading pp.188-193)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "56",
+     "where": "Sample p.188",
+     "quote": "A total of 56 faculty members participated in the study, representing 48% of the population."
+    }
+   ],
+   "software": null,
+   "method": "other (Pearson correlations, ANOVA)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Importance–Planning",
+     "abbr": "IMP-P",
+     "items": [],
+     "alpha": ".91",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Instruments p.189 text"
+    },
+    {
+     "name": "Importance–Evaluation (Assessment)",
+     "abbr": "IMP-A",
+     "items": [],
+     "alpha": ".74",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text"
+    },
+    {
+     "name": "Importance–Feedback",
+     "abbr": "IMP-F",
+     "items": [],
+     "alpha": ".77",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text"
+    },
+    {
+     "name": "Use–Planning (intention)",
+     "abbr": "USE-P",
+     "items": [],
+     "alpha": ".95",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text"
+    },
+    {
+     "name": "Use–Evaluation (intention)",
+     "abbr": "USE-A",
+     "items": [],
+     "alpha": ".92",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text"
+    },
+    {
+     "name": "Use–Feedback (intention)",
+     "abbr": "USE-F",
+     "items": [],
+     "alpha": ".86",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Planning Importance ~ GenAI Use for Planning (r)",
+     "beta": "0.313",
+     "se": null,
+     "t": null,
+     "p": "0.019*",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 heatmap (p.193) / text p.192"
+    },
+    {
+     "path": "Assessment Importance ~ GenAI Use for Assessment (r)",
+     "beta": "0.242",
+     "se": null,
+     "t": null,
+     "p": "0.073",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 heatmap (p.193) / text p.192"
+    },
+    {
+     "path": "Feedback Importance ~ GenAI Use for Feedback (r)",
+     "beta": "0.267",
+     "se": null,
+     "t": null,
+     "p": "0.046*",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 heatmap (p.193) / text p.192"
+    },
+    {
+     "path": "Total Importance ~ Total Intention (r)",
+     "beta": "0.310",
+     "se": null,
+     "t": null,
+     "p": "0.020*",
+     "ci": null,
+     "supported": null,
+     "where": "Figure 3 heatmap (p.193) / text p.192"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Descriptive-correlational study (no SEM/regression). Only pooled Pearson correlations transcribed (as 'paths'); by-department correlations (Figure 4) and years-of-experience correlations not transcribed (hence partial). Tables 1-2 are department Mean/SD of importance and intention (not transcribed in schema). Department percentages (16.4/13.8/14.7/3.4%) sum to 48.3% — they are shares of the population, not of the sample. Alpha values from text only. ANOVA: importance by dept F=3.004 p=0.039; intention by dept F=2.815 p=0.048; repeated-measures F=12.695 p<0.001 (text says Assessment rated higher than Planning/Feedback although Table 1 means show Assessment lowest, 4.468 vs 4.691/4.723 — inconsistent). Worklist status 'no usable statistics'."
+}

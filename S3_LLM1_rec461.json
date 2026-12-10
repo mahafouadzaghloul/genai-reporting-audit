@@ -1,0 +1,1015 @@
+{
+ "rec": "461",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1057/s41599-026-08399-y (html; tables/N pages fetched, DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "515",
+     "where": "abstract; Table 5 title",
+     "quote": "We surveyed employees (N = 515)"
+    },
+    {
+     "value": "337",
+     "where": "PSW robustness",
+     "quote": "After applying PSW, the effective sample size was 337"
+    }
+   ],
+   "software": null,
+   "method": "CB-SEM (moderated-mediation SEM; CFA model comparisons)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (46.13% < 50%) and measured-marker approach using age",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Utilitarian gratification",
+     "abbr": "UG",
+     "items": [],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 2 (7 items)"
+    },
+    {
+     "name": "Hedonic gratification",
+     "abbr": "HG",
+     "items": [],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.95",
+     "where": "Table 2 (3 items)"
+    },
+    {
+     "name": "Extended use",
+     "abbr": "ExtenU",
+     "items": [],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.80",
+     "where": "Table 2 (4 items)"
+    },
+    {
+     "name": "Integrative use",
+     "abbr": "IntegU",
+     "items": [],
+     "alpha": "0.91",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.79",
+     "where": "Table 2 (4 items)"
+    },
+    {
+     "name": "Emergent use",
+     "abbr": "EmergU",
+     "items": [],
+     "alpha": "0.90",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.76",
+     "where": "Table 2 (4 items)"
+    },
+    {
+     "name": "AI-enabled psychological empowerment",
+     "abbr": "AI-E",
+     "items": [],
+     "alpha": "0.94",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 2 (12 items)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "text only (no matrix)",
+    "labels": [],
+    "matrix": [],
+    "diag_is": "unclear",
+    "claim": "Composite Reliability was all above 0.70 and the Fornell–Larcker criterion was satisfied for all constructs (Fornell and Larcker, 1981; Hair et al., 2021)."
+   },
+   "htmt": {
+    "where": "text only",
+    "labels": [],
+    "matrix": [],
+    "claim": "HTMT ratios of the primary constructs ranged between 0.35 and 0.82, below the conservative threshold of 0.85 (Henseler et al., 2015)"
+   },
+   "correlations": {
+    "where": "Table 3",
+    "labels": [
+     "1 Utilitarian gratification",
+     "2 Hedonic gratification",
+     "3 Extended use",
+     "4 Integrative use",
+     "5 Emergent use",
+     "6 AI-enabled psychological empowerment"
+    ],
+    "matrix": [
+     [
+      "-",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.34",
+      "-",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.70",
+      "0.37",
+      "-",
+      "",
+      ""
+     ],
+     [
+      "0.64",
+      "0.45",
+      "0.75",
+      "-",
+      ""
+     ],
+     [
+      "0.63",
+      "0.40",
+      "0.69",
+      "0.70",
+      "-"
+     ],
+     [
+      "0.63",
+      "0.34",
+      "0.57",
+      "0.54",
+      "0.53"
+     ]
+    ],
+    "note": "lower triangle as printed; 5 columns only (row 6 has no diagonal column); no significance marks"
+   },
+   "paths": [
+    {
+     "path": "Constant -> IntegU (M1)",
+     "beta": "–0.09 (0.29)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> IntegU (M2, UG)",
+     "beta": "–0.06(0.26)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> IntegU (M3, HG)",
+     "beta": "0.25(0.28)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> ExtenU (M1)",
+     "beta": "0.13(0.27)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> ExtenU (M2, UG)",
+     "beta": "0.17(0.23)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> ExtenU (M3, HG)",
+     "beta": "0.40(0.23)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> Emergent Use (M1)",
+     "beta": "0.24(0.30)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Constant -> Emergent Use (M2)",
+     "beta": "0.23(0.24)",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> IntegU (M1)",
+     "beta": "0.01",
+     "se": "(0.11)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> IntegU (M2, UG)",
+     "beta": "–0.04",
+     "se": "(0.10)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> IntegU (M3, HG)",
+     "beta": "–0.03",
+     "se": "(0.11)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> ExtenU (M1)",
+     "beta": "–0.05",
+     "se": "(0.12)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> ExtenU (M2, UG)",
+     "beta": "–0.09",
+     "se": "(0.11)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> ExtenU (M3, HG)",
+     "beta": "–0.06",
+     "se": "(0.11)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> Emergent Use (M1)",
+     "beta": "0.10",
+     "se": "(0.11)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Age -> Emergent Use (M2)",
+     "beta": "0.11",
+     "se": "(0.09)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> IntegU (M1)",
+     "beta": "–0.08",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> IntegU (M2, UG)",
+     "beta": "–0.11",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> IntegU (M3, HG)",
+     "beta": "–0.09",
+     "se": "(0.07)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> ExtenU (M1)",
+     "beta": "–0.08",
+     "se": "(0.07)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> ExtenU (M2, UG)",
+     "beta": "–0.12",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> ExtenU (M3, HG)",
+     "beta": "-0.09",
+     "se": "(0.07)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> Emergent Use (M1)",
+     "beta": "–0.10",
+     "se": "(0.08)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Gender -> Emergent Use (M2)",
+     "beta": "-0.05",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> IntegU (M1)",
+     "beta": "–0.03",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> IntegU (M2, UG)",
+     "beta": "–0.01",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> IntegU (M3, HG)",
+     "beta": "–0.05",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> ExtenU (M1)",
+     "beta": "–0.05",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> ExtenU (M2, UG)",
+     "beta": "–0.03",
+     "se": "(0.02)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> ExtenU (M3, HG)",
+     "beta": "–0.06",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> Emergent Use (M1)",
+     "beta": "–0.06",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Employment -> Emergent Use (M2)",
+     "beta": "–0.03",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> IntegU (M1)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> IntegU (M2, UG)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> IntegU (M3, HG)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> ExtenU (M1)",
+     "beta": "0.02",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> ExtenU (M2, UG)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> ExtenU (M3, HG)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> Emergent Use (M1)",
+     "beta": "0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Industry -> Emergent Use (M2)",
+     "beta": "<0.01",
+     "se": "(0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> IntegU (M1)",
+     "beta": "0.08",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> IntegU (M2, UG)",
+     "beta": "0.11*",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> IntegU (M3, HG)",
+     "beta": "0.02",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> ExtenU (M1)",
+     "beta": "0.01",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> ExtenU (M2, UG)",
+     "beta": "0.04",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> ExtenU (M3, HG)",
+     "beta": "–0.04",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> Emergent Use (M1)",
+     "beta": "–0.03",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Education -> Emergent Use (M2)",
+     "beta": "–0.06",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> IntegU (M1)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> IntegU (M2, UG)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> IntegU (M3, HG)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> ExtenU (M1)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> ExtenU (M2, UG)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> ExtenU (M3, HG)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> Emergent Use (M1)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "Tenure -> Emergent Use (M2)",
+     "beta": "<0.01",
+     "se": "( < 0.01)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> IntegU (M1)",
+     "beta": "0.10",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> IntegU (M2, UG)",
+     "beta": "0.05",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> IntegU (M3, HG)",
+     "beta": "0.06",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> ExtenU (M1)",
+     "beta": "0.10",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> ExtenU (M2, UG)",
+     "beta": "0.05",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> ExtenU (M3, HG)",
+     "beta": "0.07",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> Emergent Use (M1)",
+     "beta": "0.08",
+     "se": "(0.06)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI Training & Skill -> Emergent Use (M2)",
+     "beta": "0.01",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> IntegU (M1)",
+     "beta": "0.52***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> IntegU (M2, UG)",
+     "beta": "0.21***",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> IntegU (M3, HG)",
+     "beta": "0.42***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> ExtenU (M1)",
+     "beta": "0.56***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> ExtenU (M2, UG)",
+     "beta": "0.21***",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> ExtenU (M3, HG)",
+     "beta": "0.49***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> Emergent Use (M1)",
+     "beta": "0.52***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E -> Emergent Use (M2)",
+     "beta": "0.14*",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "UG -> IntegU (M2, UG)",
+     "beta": "0.54***",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "UG -> ExtenU (M2, UG)",
+     "beta": "0.58***",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "HG -> IntegU (M3, HG)",
+     "beta": "0.32***",
+     "se": "(0.04)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "HG -> ExtenU (M3, HG)",
+     "beta": "0.23***",
+     "se": "(0.05)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "IntegU -> Emergent Use (M2)",
+     "beta": "0.39***",
+     "se": "(0.07)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "ExtenU -> Emergent Use (M2)",
+     "beta": "0.32***",
+     "se": "(0.07)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E * UG -> IntegU (M2, UG)",
+     "beta": "0.07**",
+     "se": "(0.02)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E * UG -> ExtenU (M2, UG)",
+     "beta": "0.04**",
+     "se": "(0.02)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E * HG -> IntegU (M3, HG)",
+     "beta": "–0.04",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    },
+    {
+     "path": "AI-E * HG -> ExtenU (M3, HG)",
+     "beta": "–0.07**",
+     "se": "(0.03)",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 5 (B (SE); stars *p<0.05 **p<0.01 ***p<0.001; constant printed as 'B (SE)' in one cell)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "IntegU (M1)",
+     "value": "0.30"
+    },
+    {
+     "construct": "IntegU (M2, UG)",
+     "value": "0.47"
+    },
+    {
+     "construct": "IntegU (M3, HG)",
+     "value": "0.38"
+    },
+    {
+     "construct": "ExtenU (M1)",
+     "value": "0.33"
+    },
+    {
+     "construct": "ExtenU (M2, UG)",
+     "value": "0.53"
+    },
+    {
+     "construct": "ExtenU (M3, HG)",
+     "value": "0.38"
+    },
+    {
+     "construct": "Emergent Use (M1)",
+     "value": "0.29"
+    },
+    {
+     "construct": "Emergent Use (M2)",
+     "value": "0.47"
+    }
+   ]
+  }
+ ],
+ "notes": "Software not found in text. Table 5 column-to-model labels (M1/M2/M3) assigned by collector from header spans (IntegU 3 cols, ExtenU 3 cols, Emergent 2 cols). Table 5 SE '( < 0.01)' for Education col1 while B=0.08 (odd); Gender col1 SE (0.03) vs others ~0.06-0.07. Table 3 correlations: matrix has 5 columns, row 6 (AI-E) lacks diagonal. Table 4 CFA M0 chi2 374.3766 df 151 CFI 0.98 TLI 0.97 RMSEA 0.05. Item loadings not reported. Time 2 wave mentioned (synthetic cross-wave sample) - not separately tabulated."
+}

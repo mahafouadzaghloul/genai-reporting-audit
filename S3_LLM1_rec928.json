@@ -1,0 +1,632 @@
+{
+ "rec": "928",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1007/s10758-025-09830-0 (html; /tables/1-6 read in-page)",
+ "samples": [
+  {
+   "label": "S1 full sample",
+   "n_statements": [
+    {
+     "value": "249",
+     "where": "abstract/method",
+     "quote": "resulting in a sample of 249 valid responses"
+    }
+   ],
+   "software": null,
+   "method": "regression (multiple linear regression)",
+   "cmb_assessed": false,
+   "cmb_how": "procedural remedies only (Podsakoff et al.)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Anxiety about the future of the academic profession",
+     "abbr": "ANXP",
+     "items": [
+      {
+       "code": "ANXP1",
+       "wording": "I am worried that ChatGPT and other artificial intelligence systems will make me less useful as a teacher",
+       "loading": null
+      },
+      {
+       "code": "ANXP2",
+       "wording": "I am afraid that ChatGPT and other artificial intelligence systems will replace teachers",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.911*",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "Anxiety about using ChatGPT",
+     "abbr": "ANXU",
+     "items": [
+      {
+       "code": "ANXU1",
+       "wording": "I am afraid to use ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "ANXU2",
+       "wording": "I am afraid that the information I generate with ChatGPT will be misused",
+       "loading": null
+      },
+      {
+       "code": "ANXU3",
+       "wording": "I am afraid to use ChatGPT for fear of making mistakes that I cannot correct",
+       "loading": null
+      },
+      {
+       "code": "ANXU4",
+       "wording": "Using ChatGPT intimidates me",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.892",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "anxiety about student learning",
+     "abbr": "ANXS",
+     "items": [
+      {
+       "code": "ANXS1",
+       "wording": "I am afraid that my students will use ChatGPT in their assignments without my knowledge",
+       "loading": null
+      },
+      {
+       "code": "ANXS2",
+       "wording": "I worry that my students’ learning will be of lower quality if they use ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "ANXS3",
+       "wording": "I am afraid that my students will put less effort into learning if they use ChatGPT",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.912",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "I can interact with ChatGPT easily",
+       "loading": null
+      },
+      {
+       "code": "EE2",
+       "wording": "I find it easy to use ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "EE3",
+       "wording": "ChatGPT does not require much effort",
+       "loading": null
+      },
+      {
+       "code": "EE4",
+       "wording": "I find it easy to understand the different ways to use ChatGPT",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.888",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "I have a device (computer, tablet, mobile phone) to use ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "FC2",
+       "wording": "I know how to use ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "FC3",
+       "wording": "ChatGPT is compatible with the devices I have",
+       "loading": null
+      },
+      {
+       "code": "FC4",
+       "wording": "I have help if I have problems using ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "FC5",
+       "wording": "I know how to use ChatGPT in my teaching activity",
+       "loading": null
+      },
+      {
+       "code": "FC6",
+       "wording": "I understand how to use ChatGPT in my research activity",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.840",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "ChatGPT will be very useful for my professional future",
+       "loading": null
+      },
+      {
+       "code": "PE2",
+       "wording": "Knowing how to use ChatGPT will positively affect my career opportunities",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.935*",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    },
+    {
+     "name": "BI",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I will continue to use ChatGPT in the near future",
+       "loading": null
+      },
+      {
+       "code": "BI2",
+       "wording": "I will recommend ChatGPT to my friends and colleagues",
+       "loading": null
+      },
+      {
+       "code": "BI3",
+       "wording": "I have a positive perception of ChatGPT",
+       "loading": null
+      },
+      {
+       "code": "BI4",
+       "wording": "I intend to use or continue to use ChatGPT for teaching purposes",
+       "loading": null
+      },
+      {
+       "code": "BI5",
+       "wording": "I intend to use or continue to use ChatGPT for researching",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": "0.965",
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1; value is McDonald’s Omega placed in cr field (* = inter-item correlation for 2-item scales)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 3",
+    "labels": [
+     "BI",
+     "ANXP",
+     "ANXU",
+     "ANXS",
+     "EE",
+     "FC",
+     "PE",
+     "Age",
+     "Gender"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-0.109",
+      "--",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-0.303**",
+      "0.458**",
+      "--",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-0.380**",
+      "0.304**",
+      "0.404**",
+      "--",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.523**",
+      "-0.081",
+      "-0.192**",
+      "-0.226**",
+      "--",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.586**",
+      "-0.033",
+      "-0.236**",
+      "-0.306**",
+      "0.677**",
+      "--",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.876**",
+      "-0.108",
+      "-0.209**",
+      "-0.287**",
+      "0.477**",
+      "0.468**",
+      "--",
+      "",
+      ""
+     ],
+     [
+      "-0.012",
+      "-0.036",
+      "-0.109",
+      "-0.002",
+      "-0.065",
+      "-0.131",
+      "-0.088",
+      "--",
+      ""
+     ],
+     [
+      "-0.311**",
+      "0.070",
+      "0.173*",
+      "0.110",
+      "-0.075",
+      "-0.194**",
+      "-0.246**",
+      "-0.094",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal '--'; BI diagonal blank; **p < 0.01; *p < 0.05"
+   },
+   "paths": [
+    {
+     "path": "ANXP -> BI",
+     "beta": "0.026",
+     "se": null,
+     "t": null,
+     "p": "0.490",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.739; VIF 1.353; B column, text says standardized"
+    },
+    {
+     "path": "ANXU -> BI",
+     "beta": "-0.065",
+     "se": null,
+     "t": null,
+     "p": "0.101",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.670; VIF 1.493; B column, text says standardized"
+    },
+    {
+     "path": "ANXS -> BI",
+     "beta": "-0.077",
+     "se": null,
+     "t": null,
+     "p": "0.040",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.762; VIF 1.313; B column, text says standardized"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "0.020",
+     "se": null,
+     "t": null,
+     "p": "0.662",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.511; VIF 1.956; B column, text says standardized"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "0.154",
+     "se": null,
+     "t": null,
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.482; VIF 2.073; B column, text says standardized"
+    },
+    {
+     "path": "PE -> BI",
+     "beta": "0.739",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.702; VIF 1.424; B column, text says standardized"
+    },
+    {
+     "path": "Gender -> BI",
+     "beta": "-0.113",
+     "se": null,
+     "t": null,
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.872; VIF 1.147; B column, text says standardized"
+    },
+    {
+     "path": "Age -> BI",
+     "beta": "0.048",
+     "se": null,
+     "t": null,
+     "p": "0.160",
+     "ci": null,
+     "supported": null,
+     "where": "Table 5; Tolerance 0.921; VIF 1.085; B column, text says standardized"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.826"
+    }
+   ]
+  },
+  {
+   "label": "S2 men",
+   "n_statements": [
+    {
+     "value": "132",
+     "where": "Table 2",
+     "quote": "Gender|Man|132|53.0"
+    }
+   ],
+   "software": null,
+   "method": "regression (multiple linear regression)",
+   "cmb_assessed": false,
+   "cmb_how": "procedural remedies only",
+   "items_reported": true,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "ANXP -> BI",
+     "beta": "0.009",
+     "se": null,
+     "t": null,
+     "p": "0.846",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.745; VIF 1.343; B column, text says standardized"
+    },
+    {
+     "path": "ANXU -> BI",
+     "beta": "-0.008",
+     "se": null,
+     "t": null,
+     "p": "0.864",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.637; VIF 1.569; B column, text says standardized"
+    },
+    {
+     "path": "ANXS -> BI",
+     "beta": "-0.035",
+     "se": null,
+     "t": null,
+     "p": "0.424",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.788; VIF 1.268; B column, text says standardized"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "0.005",
+     "se": null,
+     "t": null,
+     "p": "0.940",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.427; VIF 2.341; B column, text says standardized"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "0.155",
+     "se": null,
+     "t": null,
+     "p": "0.016",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.390; VIF 2.565; B column, text says standardized"
+    },
+    {
+     "path": "PE -> BI",
+     "beta": "0.832",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.690; VIF 1.450; B column, text says standardized"
+    },
+    {
+     "path": "Age -> BI",
+     "beta": "0.037",
+     "se": null,
+     "t": null,
+     "p": "0.365",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Men; Tolerance 0.952; VIF 1.051; B column, text says standardized"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.857"
+    }
+   ]
+  },
+  {
+   "label": "S3 women",
+   "n_statements": [
+    {
+     "value": "117",
+     "where": "Table 2",
+     "quote": "Gender|Woman|117|47.0"
+    }
+   ],
+   "software": null,
+   "method": "regression (multiple linear regression)",
+   "cmb_assessed": false,
+   "cmb_how": "procedural remedies only",
+   "items_reported": true,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "ANXP -> BI",
+     "beta": "0.069",
+     "se": null,
+     "t": null,
+     "p": "0.337",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.734; VIF 1.362; B column, text says standardized"
+    },
+    {
+     "path": "ANXU -> BI",
+     "beta": "-0.148",
+     "se": null,
+     "t": null,
+     "p": "0.049",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.695; VIF 1.440; B column, text says standardized"
+    },
+    {
+     "path": "ANXS -> BI",
+     "beta": "-0.183",
+     "se": null,
+     "t": null,
+     "p": "0.019",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.653; VIF 1.532; B column, text says standardized"
+    },
+    {
+     "path": "EE -> BI",
+     "beta": "0.026",
+     "se": null,
+     "t": null,
+     "p": "0.752",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.573; VIF 1.746; B column, text says standardized"
+    },
+    {
+     "path": "FC -> BI",
+     "beta": "0.167",
+     "se": null,
+     "t": null,
+     "p": "0.045",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.569; VIF 1.758; B column, text says standardized"
+    },
+    {
+     "path": "PE -> BI",
+     "beta": "0.636",
+     "se": null,
+     "t": null,
+     "p": "< 0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.742; VIF 1.347; B column, text says standardized"
+    },
+    {
+     "path": "Age -> BI",
+     "beta": "0.045",
+     "se": null,
+     "t": null,
+     "p": "0.503",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 Women; Tolerance 0.861; VIF 1.162; B column, text says standardized"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI",
+     "value": "0.750"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression study, no CFA/AVE. Reliability is McDonald's omega (put in cr field); for 2-item ANXP and PE the value is inter-item correlation (footnote *). Item-level N varies 180-218 though sample 249 (missing data). Text: 'correlation matrix did not show any values higher than 0.7' but BI-PE r=0.876. Regression R2 0.826 (F 98.395); men R2 0.857 (F 79.818), women R2 0.750 (F 28.354). Constructs for S2/S3 same as S1 (not repeated). t-test table 4: ANXU t -2.512**, FC 2.916**, PE 3.606***, BI 4.830***. Software not named."
+}

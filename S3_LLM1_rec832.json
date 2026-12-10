@@ -1,0 +1,513 @@
+{
+ "rec": "832",
+ "status": "ok",
+ "source": "https://www.tandfonline.com/doi/full/10.1080/23311975.2026.2706234 (html text; tables via in-page Display Table popups)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "368",
+     "where": "method; table captions",
+     "quote": "resulting in a final sample of 368 valid questionnaires used for analysis"
+    }
+   ],
+   "software": "SPSS and AMOS",
+   "method": "CB-SEM (+ANN)",
+   "cmb_assessed": true,
+   "cmb_how": "full collinearity VIF < 3.3 (Table 2) and Harman’s single-factor test",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "GenAI Intensity (Perceived Generative AI Intensity)",
+     "abbr": "PAI/GenAI",
+     "items": [
+      {
+       "code": "PAI1",
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": "PAI2",
+       "wording": null,
+       "loading": "0.896"
+      },
+      {
+       "code": "PAI3",
+       "wording": null,
+       "loading": "0.919"
+      },
+      {
+       "code": "PAI4",
+       "wording": null,
+       "loading": "0.934"
+      },
+      {
+       "code": "PAI5",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.940",
+     "rho_a": null,
+     "ave": "0.759",
+     "where": "Table 4 loadings; CR/AVE Table 5"
+    },
+    {
+     "name": "Perceived Work Productivity",
+     "abbr": "PWP",
+     "items": [
+      {
+       "code": "PWP1",
+       "wording": null,
+       "loading": "0.750"
+      },
+      {
+       "code": "PWP2",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "PWP3",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "PWP4",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "PWP5",
+       "wording": null,
+       "loading": "0.777"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.915",
+     "rho_a": null,
+     "ave": "0.683",
+     "where": "Table 4 loadings; CR/AVE Table 5 (row 'Work Productivity')"
+    },
+    {
+     "name": "Intention to Use GenAI",
+     "abbr": "ITU",
+     "items": [
+      {
+       "code": "ITU1",
+       "wording": null,
+       "loading": "0.757"
+      },
+      {
+       "code": "ITU2",
+       "wording": null,
+       "loading": "0.736"
+      },
+      {
+       "code": "ITU3",
+       "wording": null,
+       "loading": "0.765"
+      },
+      {
+       "code": "ITU4",
+       "wording": null,
+       "loading": "0.771"
+      },
+      {
+       "code": "ITU5",
+       "wording": null,
+       "loading": "0.600"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.849",
+     "rho_a": null,
+     "ave": "0.531",
+     "where": "Table 4 loadings; CR/AVE Table 5"
+    },
+    {
+     "name": "Perceived Job Disruption",
+     "abbr": "PJD",
+     "items": [
+      {
+       "code": "PJD2",
+       "wording": null,
+       "loading": "0.714"
+      },
+      {
+       "code": "PJD3",
+       "wording": null,
+       "loading": "0.743"
+      },
+      {
+       "code": "PJD4",
+       "wording": null,
+       "loading": "0.721"
+      },
+      {
+       "code": "PJD5",
+       "wording": null,
+       "loading": "0.712"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.813",
+     "rho_a": null,
+     "ave": "0.521",
+     "where": "Table 4 loadings; CR/AVE Table 5; CR/AVE from last Table 5 row which is printed as 'Training Support' (duplicate label; matches PJD SMCs)"
+    },
+    {
+     "name": "Employee Anxiety",
+     "abbr": "EAX",
+     "items": [
+      {
+       "code": "EAX1",
+       "wording": null,
+       "loading": "0.645"
+      },
+      {
+       "code": "EAX2",
+       "wording": null,
+       "loading": "0.865"
+      },
+      {
+       "code": "EAX3",
+       "wording": null,
+       "loading": "0.760"
+      },
+      {
+       "code": "EAX4",
+       "wording": null,
+       "loading": "0.753"
+      },
+      {
+       "code": "EAX5",
+       "wording": null,
+       "loading": "0.762"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.872",
+     "rho_a": null,
+     "ave": "0.578",
+     "where": "Table 4 loadings; CR/AVE Table 5"
+    },
+    {
+     "name": "AI Skills Readiness",
+     "abbr": "ASR",
+     "items": [
+      {
+       "code": "ASR4",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "ASR5",
+       "wording": null,
+       "loading": "0.869"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.863",
+     "rho_a": null,
+     "ave": "0.759",
+     "where": "Table 4 loadings; CR/AVE Table 5"
+    },
+    {
+     "name": "Training Support",
+     "abbr": "PTS",
+     "items": [
+      {
+       "code": "PTS1",
+       "wording": null,
+       "loading": "0.713"
+      },
+      {
+       "code": "PTS2",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "PTS3",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "PTS4",
+       "wording": null,
+       "loading": "0.701"
+      }
+     ],
+     "alpha": null,
+     "cr": "0.879",
+     "rho_a": null,
+     "ave": "0.647",
+     "where": "Table 4 loadings; CR/AVE Table 5"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 5",
+    "labels": [
+     "AI Skills Readiness",
+     "GenAI Intensity",
+     "Employee Anxiety",
+     "Training Support",
+     "Work Productivity",
+     "Intention to Use GenAI",
+     "Training Support [sic; = PJD]"
+    ],
+    "matrix": [
+     [
+      "0.871",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.209",
+      "0.871",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.325",
+      "0.346",
+      "0.760",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.213",
+      "0.537",
+      "0.236",
+      "0.804",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.215",
+      "0.486",
+      "0.515",
+      "0.360",
+      "0.826",
+      "",
+      ""
+     ],
+     [
+      "0.212",
+      "0.578",
+      "0.393",
+      "0.740",
+      "0.502",
+      "0.729",
+      ""
+     ],
+     [
+      "0.388",
+      "0.300",
+      "0.392",
+      "0.184",
+      "0.312",
+      "0.281",
+      "0.722"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "discriminant validity is established when the square root of AVE for each construct is greater than its correlations with other constructs. ... The results indicate that these conditions are satisfied for all constructs"
+   },
+   "htmt": {
+    "where": "Table 6",
+    "labels": [
+     "GenAI",
+     "PWP",
+     "ITU",
+     "PJD",
+     "EAX",
+     "ASR",
+     "PTS"
+    ],
+    "matrix": [
+     [
+      "—",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.451",
+      "—",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.510",
+      "0.447",
+      "—",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.295",
+      "0.322",
+      "0.284",
+      "—",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.305",
+      "0.478",
+      "0.347",
+      "0.459",
+      "—",
+      "",
+      ""
+     ],
+     [
+      "0.200",
+      "0.217",
+      "0.188",
+      "0.414",
+      "0.333",
+      "—",
+      ""
+     ],
+     [
+      "0.466",
+      "0.323",
+      "0.657",
+      "0.173",
+      "0.169",
+      "0.155",
+      "—"
+     ]
+    ],
+    "claim": "All HTMT values are below the recommended thresho[ld] (text truncated in my read)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: GenAI -> PWP",
+     "beta": "0.576",
+     "se": "0.056",
+     "t": "10.203",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H2: GenAI -> PJD",
+     "beta": "0.346",
+     "se": "0.055",
+     "t": "6.321",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H3: GenAI -> Perceived Training Support",
+     "beta": "0.515",
+     "se": "0.043",
+     "t": "11.960",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H4: PWP -> ITU",
+     "beta": "0.127",
+     "se": "0.027",
+     "t": "4.753",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H5: GenAI -> ITU",
+     "beta": "0.129",
+     "se": "0.038",
+     "t": "3.427",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H6: PJD -> EAX",
+     "beta": "0.496",
+     "se": "0.046",
+     "t": "10.660",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H7: PTS -> ITU",
+     "beta": "0.470",
+     "se": "0.035",
+     "t": "13.448",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H8: GenAI -> ASR",
+     "beta": "0.002",
+     "se": "0.024",
+     "t": "0.098",
+     "p": "0.922",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 7"
+    },
+    {
+     "path": "H9: GenAI -> ITU (direct effect, mediation model via PWP)",
+     "beta": "0.330",
+     "se": "0.040",
+     "t": "8.259",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Yes; Partial Mediation",
+     "where": "Table 8 (specific indirect 0.114, indirect p 0.000)"
+    },
+    {
+     "path": "H10: GenAI × Training Support -> PWP",
+     "beta": "−0.167",
+     "se": "0.077",
+     "t": "−2.175",
+     "p": "0.030",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 9"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "items_reported=true means item codes/loadings only (no wording in tables). Table 5 last row label duplicated as 'Training Support' — its CR .813/AVE .521 match PJD SMC mean, so it is PJD; transcribed as printed in FL labels. Table 5 also gives MSV and MaxR(H) (not transcribed: ASR .151/.863, GenAI .334/.945, EAX .265/.886, PTS .548/.907, PWP .265/.923, ITU .548/.856, last .154/.814). ITU MSV .548 > ... fine but FL: PTS-ITU r=.740 > sqrtAVE ITU .729 -> Fornell-Larcker violated though text claims satisfied. Text says 'AVE values reported in Table 4 range from 0.521 to 0.759' (they are in Table 5). Items ASR1-3 and PTS5 removed; PJD1 missing from Table 4 without mention. ITU5 loading 0.600, EAX1 0.645. No Cronbach alpha, no R2 reported. Harman % not reported."
+}

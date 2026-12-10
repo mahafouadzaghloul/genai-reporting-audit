@@ -1,0 +1,632 @@
+{
+ "rec": "546",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2227-7102/14/10/1090 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "358",
+     "where": "abstract",
+     "quote": "to collect data from 358 faculty members from different countries in the Middle East"
+    }
+   ],
+   "software": "Smart PLS software 4",
+   "method": "PLS-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I intend to continue using Gen AI for assessment in the future",
+       "loading": "0.96"
+      },
+      {
+       "code": "BI2",
+       "wording": "I will always try to use Gen AI in my teaching and assessment",
+       "loading": "0.96"
+      },
+      {
+       "code": "BI3",
+       "wording": "I plan to continue to use Gen AI for assessment frequently",
+       "loading": "0.97"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.92",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "Learning how to use Gen AI in assessment is easy for me",
+       "loading": "0.96"
+      },
+      {
+       "code": "EE2",
+       "wording": "My interaction with Gen AI is clear and understandable",
+       "loading": "0.95"
+      },
+      {
+       "code": "EE3",
+       "wording": "I find Gen AI easy to design rubrics for assessing my students’ projects",
+       "loading": "0.96"
+      },
+      {
+       "code": "EE4",
+       "wording": "It is easy for me to become skillful at using Gen AI in assessment",
+       "loading": "0.96"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.92",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Hedonic motivation",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": "Using Gen AI for assessment is fun",
+       "loading": "0.97"
+      },
+      {
+       "code": "HM2",
+       "wording": "Using Gen AI for assessment is enjoyable",
+       "loading": "0.97"
+      },
+      {
+       "code": "HM3",
+       "wording": "Using Gen AI for assessment is very entertaining",
+       "loading": "0.98"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.95",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Habit",
+     "abbr": "HT",
+     "items": [
+      {
+       "code": "HT1",
+       "wording": "The use of Gen AI for students’ assessment has become a habit for me",
+       "loading": "0.93"
+      },
+      {
+       "code": "HT2",
+       "wording": "I am addicted to using Gen AI in teaching and assessment",
+       "loading": "0.9"
+      },
+      {
+       "code": "HT3",
+       "wording": "I must use Gen AI for students’ assessment",
+       "loading": "0.92"
+      },
+      {
+       "code": "HT4",
+       "wording": "Using Gen AI for assessment has become natural for me",
+       "loading": "0.95"
+      }
+     ],
+     "alpha": "0.95",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.86",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "I believe that Gen AI is useful in assessing students’ assignments",
+       "loading": "0.96"
+      },
+      {
+       "code": "PE2",
+       "wording": "Using Gen AI increases my chances to evaluate my students’ assignments professionally",
+       "loading": "0.97"
+      },
+      {
+       "code": "PE3",
+       "wording": "Using Gen AI helps students get tasks and projects done faster",
+       "loading": "0.97"
+      },
+      {
+       "code": "PE4",
+       "wording": "Using Gen AI increases students’ productivity in their assignments",
+       "loading": "0.95"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.93",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "People who are important to me think I should Gen AI in assessment",
+       "loading": "0.95"
+      },
+      {
+       "code": "SI2",
+       "wording": "People who influence my behavior believe that I should use Gen AI",
+       "loading": "0.93"
+      },
+      {
+       "code": "SI3",
+       "wording": "People whose opinions I value prefer me to use Gen AI for students’ assessment",
+       "loading": "0.94"
+      }
+     ],
+     "alpha": "0.94",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.88",
+     "where": "Table 2 (loadings), Table 3 (alpha/CR/AVE), Table 1 (wording)"
+    },
+    {
+     "name": "Facilitating conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "I have the resources necessary to use Gen AI in assessing my students",
+       "loading": null
+      },
+      {
+       "code": "FC2",
+       "wording": "I have the knowledge necessary to use Gen AI for students’ assessment",
+       "loading": null
+      },
+      {
+       "code": "FC3",
+       "wording": "Gen AI is compatible with the technologies I use in teaching",
+       "loading": null
+      },
+      {
+       "code": "FC4",
+       "wording": "I can get help from others when I have difficulties using Gen AI",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 only (not in Tables 2-4)"
+    },
+    {
+     "name": "Price value",
+     "abbr": "PV",
+     "items": [
+      {
+       "code": "PV1",
+       "wording": "Gen AI is reasonably priced",
+       "loading": null
+      },
+      {
+       "code": "PV2",
+       "wording": "Gen AI is good value for the money",
+       "loading": null
+      },
+      {
+       "code": "PV3",
+       "wording": "At the current price, Gen AI provides good value",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 only (not in Tables 2-4)"
+    },
+    {
+     "name": "Personal innovativeness",
+     "abbr": "PI",
+     "items": [
+      {
+       "code": "PI1",
+       "wording": "I like experimenting with new information technologies",
+       "loading": null
+      },
+      {
+       "code": "PI2",
+       "wording": "If I heard about a new information technology, I would look for ways to experiment with it",
+       "loading": null
+      },
+      {
+       "code": "PI3",
+       "wording": "Among my family/friends, I am usually the first to try out new information technologies",
+       "loading": null
+      },
+      {
+       "code": "PI4",
+       "wording": "In general, I do not hesitate to try out new information technologies",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1 only (not in Tables 2-4)"
+    },
+    {
+     "name": "Use behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "UB1",
+       "wording": "Please choose your usage frequency for Gen AI: 1. Never; 2. Once a month; 3. Several times a month; 4. Once a week; 5. Several times a week; 6. Once a day; 7. Several times a day",
+       "loading": ""
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 1/2 (single item; loading cell empty)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4 (combined: diagonal + lower triangle = Fornell-Larcker; upper triangle presumably HTMT)",
+    "labels": [
+     "BI",
+     "EE",
+     "HM",
+     "HT",
+     "PE",
+     "SI"
+    ],
+    "matrix": [
+     [
+      "0.96",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.85",
+      "0.96",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.86",
+      "0.83",
+      "0.97",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.85",
+      "0.85",
+      "0.81",
+      "0.93",
+      "",
+      ""
+     ],
+     [
+      "0.85",
+      "0.84",
+      "0.84",
+      "0.77",
+      "0.96",
+      ""
+     ],
+     [
+      "0.84",
+      "0.85",
+      "0.85",
+      "0.83",
+      "0.85",
+      "0.94"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "we used the criterion and HTMT proposed by [66], which states that the square root of the average variance that is extracted by a construct must be larger than its correlation with any other construct."
+   },
+   "htmt": {
+    "where": "Table 4 upper triangle (assumed HTMT; table not explicitly labelled per triangle)",
+    "labels": [
+     "BI",
+     "EE",
+     "HM",
+     "HT",
+     "PE",
+     "SI"
+    ],
+    "matrix": [
+     [
+      "",
+      "0.89",
+      "0.89",
+      "0.82",
+      "0.9",
+      "0.85"
+     ],
+     [
+      "",
+      "",
+      "0.83",
+      "0.82",
+      "0.84",
+      "0.83"
+     ],
+     [
+      "",
+      "",
+      "",
+      "0.78",
+      "0.88",
+      "0.81"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "0.74",
+      "0.79"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "0.81"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "claim": "It is recommended to use the HTMT threshold of 0.90 when the constructs are conceptually comparable. A lower requirement of 0.85 is suggested by [65] for more distinct entities."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H2a: BI -> UB",
+     "beta": "0.99",
+     "se": null,
+     "t": "30.83",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H1d: EE -> BI",
+     "beta": "0.19",
+     "se": null,
+     "t": "3.92",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2b: EE -> UB",
+     "beta": "−0.14",
+     "se": null,
+     "t": "3.72",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H1a: HM -> BI",
+     "beta": "0.14",
+     "se": null,
+     "t": "2.49",
+     "p": "0.01",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H1b: HT -> BI",
+     "beta": "0.07",
+     "se": null,
+     "t": "2.02",
+     "p": "0.04",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H1c: PE -> BI",
+     "beta": "0.3",
+     "se": null,
+     "t": "6.83",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H1e: SI -> BI",
+     "beta": "0.26",
+     "se": null,
+     "t": "4.73",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2c: SI -> UB",
+     "beta": "0.11",
+     "se": null,
+     "t": "3.51",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3: SI -> EE",
+     "beta": "0.83",
+     "se": null,
+     "t": "40.7",
+     "p": "0.00",
+     "ci": null,
+     "supported": "supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "indirect: EE -> BI -> UB",
+     "beta": "0.19",
+     "se": null,
+     "t": "3.79",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: HM -> BI -> UB",
+     "beta": "0.14",
+     "se": null,
+     "t": "2.49",
+     "p": "0.01",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: SI -> EE -> BI",
+     "beta": "0.16",
+     "se": null,
+     "t": "3.89",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: HT -> BI -> UB",
+     "beta": "0.07",
+     "se": null,
+     "t": "2.04",
+     "p": "0.04",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: SI -> EE -> UB",
+     "beta": "−0.12",
+     "se": null,
+     "t": "3.73",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: PE -> BI -> UB",
+     "beta": "0.29",
+     "se": null,
+     "t": "6.64",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: SI -> BI -> UB",
+     "beta": "0.25",
+     "se": null,
+     "t": "4.71",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: SI -> EE -> BI -> UB",
+     "beta": "0.15",
+     "se": null,
+     "t": "3.78",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Exp × PE -> BI",
+     "beta": "0.19",
+     "se": null,
+     "t": "4.30",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (R2 change 0.02; f2 0.153)"
+    },
+    {
+     "path": "Exp × SI -> BI",
+     "beta": "−0.25",
+     "se": null,
+     "t": "5.17",
+     "p": "0.00",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 (R2 change 0.04; f2 0.304)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "EE",
+     "value": "0.52"
+    },
+    {
+     "construct": "BI",
+     "value": "0.87"
+    },
+    {
+     "construct": "UB",
+     "value": "0.89"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 4 is a single combined matrix (diag sqrtAVE, lower = correlations, upper presumably HTMT) - split by collector; HTMT values up to 0.9 (BI–PE) and 0.89 (BI–EE, BI–HM). Correlations 0.84-0.86 very high but below diagonals. FC, PV, PI listed in Table 1 but absent from loadings/reliability/paths tables (no explanation found). EE -> UB β −0.14 with positive t 3.72. Habit loading HT2 printed '0.9'. Table 7 mediation 'habit (… p < 0.04)' in text vs 0.04 in table. Q2 0.69-0.89; SRMR 0.05; GoF 0.69. No CMB found. Moderation f2 0.153/0.304 with R2 change 0.02/0.04 (seems large relative to R2 change)."
+}

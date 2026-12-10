@@ -1,0 +1,412 @@
+{
+ "rec": "110",
+ "status": "ok",
+ "source": "https://www.sciencedirect.com/science/article/pii/S0268401225001148 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "304",
+     "where": "abstract / 5.3.1",
+     "quote": "A total of three hundred and four (304) participants who completed the survey and passed the attention checks"
+    },
+    {
+     "value": "304",
+     "where": "Table 3 participants profile",
+     "quote": "Total | 304 | 100 %"
+    }
+   ],
+   "software": null,
+   "method": "CB-SEM (CFA + SEM; χ2/df, TLI, CFI, RMSEA reported; bootstrapping 5000 subsamples for CI)",
+   "cmb_assessed": true,
+   "cmb_how": "correlations < 0.90 (Bagozzi et al., 1991); CFA-based Harman’s single-factor test (χ²/df = 13.7, CFI = 0.673, TLI = 0.608, SRMR = 0.12)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Complexity",
+     "abbr": "CX",
+     "items": [
+      {
+       "code": "Complex 1",
+       "wording": "To what extent do you feel that the implementation of GenAI to existing systems are complex to achieve?",
+       "loading": "0.924***"
+      },
+      {
+       "code": "Complex 2",
+       "wording": "To what extent do you believe the complexity of integrating GenAI into existing work practices is difficult?",
+       "loading": "0.740***"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 6 (DOM table 5); structural-model loadings 0. 973*** / 0.703***"
+    },
+    {
+     "name": "Relative advantage",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "Advantage 1",
+       "wording": "To what degree do you believe GenAI will increase the firms productivity?",
+       "loading": "0.886***"
+      },
+      {
+       "code": "Advantage 2",
+       "wording": "To what extent will the adoption of GenAI improve the efficiency of your organization’s operations?",
+       "loading": "0.915***"
+      },
+      {
+       "code": "Advantage 3",
+       "wording": "To what extent do you think GenAI will enhance the quality of the products or services offered by your organization?",
+       "loading": "0.811***"
+      },
+      {
+       "code": "Advantage 4",
+       "wording": "To what extent do you believe that the adoption of GenAI is advantageous in the existing marketplace?",
+       "loading": "0.753***"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.71",
+     "where": "Table 6; structural loadings 0.889/0.912/0.810/0.757"
+    },
+    {
+     "name": "Staff skills",
+     "abbr": "SC",
+     "items": [
+      {
+       "code": "Skills 1",
+       "wording": "To what extent does your organization recruit personnel with the necessary skills to use GenAI effectively?",
+       "loading": "0.856***"
+      },
+      {
+       "code": "Skills 2",
+       "wording": "How sufficient is the training provided to staff in using GenAI?",
+       "loading": "0.893***"
+      },
+      {
+       "code": "Skills 3",
+       "wording": "Do employees in your organisation have sufficient experience and competency with GenAI?",
+       "loading": "0.791***"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6; structural loadings 0.861/0.896/0.778"
+    },
+    {
+     "name": "Regulatory challenges",
+     "abbr": "RP",
+     "items": [
+      {
+       "code": "Regulatory 1",
+       "wording": "To what extent is the use of GenAI impacted by government procedure?",
+       "loading": "0.879***"
+      },
+      {
+       "code": "Regulatory 2",
+       "wording": "To what extent is the use of GenAI driven by incentives provided by the government?",
+       "loading": "0.765***"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.81",
+     "rho_a": null,
+     "ave": "0.68",
+     "where": "Table 6; structural loadings 0.877/0.767"
+    },
+    {
+     "name": "Change capacity",
+     "abbr": "CC",
+     "items": [
+      {
+       "code": "Change 1",
+       "wording": "To what extent does the organisation possess the transformational abilities to help integrate the necessary processes for GenAI?",
+       "loading": "0.900***"
+      },
+      {
+       "code": "Change 2",
+       "wording": "My organisation has the capacity to easily adapt to changes driven by Generative AI adoption?",
+       "loading": "0.795***"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6; structural loadings 0.898/0.797"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4 (correlation matrix, DOM table 3)",
+    "labels": [
+     "1.Complexity",
+     "2.Relative advantage",
+     "3.Staff skills",
+     "4.Regulatory challenges",
+     "5.Change capacity",
+     "6.GenAI use",
+     "7.Age",
+     "8.Working experience"
+    ],
+    "matrix": [
+     [
+      "(0.83)",
+      "−.19**",
+      "−0.09",
+      "0.09",
+      "−0.18**",
+      "−0.23**",
+      "−0.02",
+      "−0.07"
+     ],
+     [
+      "−0.19**",
+      "(0.84)",
+      ".68**",
+      "0.41**",
+      "0.59**",
+      "0.56**",
+      "−0.19**",
+      "−0.13*"
+     ],
+     [
+      "−0.09",
+      "0.61**",
+      "(0.85)",
+      "0.62**",
+      "0.71**",
+      "0.54**",
+      "−0.27**",
+      "−0.11"
+     ],
+     [
+      "0.09",
+      "0.41**",
+      "0.59**",
+      "(0.82)",
+      "0.33**",
+      "0.28**",
+      "−0.26**",
+      "−0.11*"
+     ],
+     [
+      "−.18**",
+      "0.59**",
+      "0.72**",
+      "0.31**",
+      "(0.85)",
+      "0.47**",
+      "−0.18**",
+      "−0.07"
+     ],
+     [
+      "−.23**",
+      "0.56**",
+      "0.54**",
+      "0.28**",
+      "0.47**",
+      "",
+      "−0.17**",
+      "−0.04"
+     ],
+     [
+      "−0.02",
+      "−0.19**",
+      "−0.28**",
+      "−0.26**",
+      "−0.18**",
+      "−0.17**",
+      "",
+      "0.63**"
+     ],
+     [
+      "−0.07",
+      "−0.13*",
+      "−0.14*",
+      "−0.11*",
+      "−0.07",
+      "−0.04",
+      "0.63**",
+      ""
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As presented in the correlation matrix (Table 4), the square roots of all constructs’ AVE values were higher than the corresponding correlation values between themselves and other constructs, demonstrating satisfactory discriminant validity (Fornell & Larcker, 1981)."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 4 (same matrix as fornell_larcker)",
+    "labels": [
+     "1.Complexity",
+     "2.Relative advantage",
+     "3.Staff skills",
+     "4.Regulatory challenges",
+     "5.Change capacity",
+     "6.GenAI use",
+     "7.Age",
+     "8.Working experience"
+    ],
+    "matrix": [
+     [
+      "(0.83)",
+      "−.19**",
+      "−0.09",
+      "0.09",
+      "−0.18**",
+      "−0.23**",
+      "−0.02",
+      "−0.07"
+     ],
+     [
+      "−0.19**",
+      "(0.84)",
+      ".68**",
+      "0.41**",
+      "0.59**",
+      "0.56**",
+      "−0.19**",
+      "−0.13*"
+     ],
+     [
+      "−0.09",
+      "0.61**",
+      "(0.85)",
+      "0.62**",
+      "0.71**",
+      "0.54**",
+      "−0.27**",
+      "−0.11"
+     ],
+     [
+      "0.09",
+      "0.41**",
+      "0.59**",
+      "(0.82)",
+      "0.33**",
+      "0.28**",
+      "−0.26**",
+      "−0.11*"
+     ],
+     [
+      "−.18**",
+      "0.59**",
+      "0.72**",
+      "0.31**",
+      "(0.85)",
+      "0.47**",
+      "−0.18**",
+      "−0.07"
+     ],
+     [
+      "−.23**",
+      "0.56**",
+      "0.54**",
+      "0.28**",
+      "0.47**",
+      "",
+      "−0.17**",
+      "−0.04"
+     ],
+     [
+      "−0.02",
+      "−0.19**",
+      "−0.28**",
+      "−0.26**",
+      "−0.18**",
+      "−0.17**",
+      "",
+      "0.63**"
+     ],
+     [
+      "−0.07",
+      "−0.13*",
+      "−0.14*",
+      "−0.11*",
+      "−0.07",
+      "−0.04",
+      "0.63**",
+      ""
+     ]
+    ],
+    "note": "full matrix printed (both triangles); diagonal sqrtAVE in parentheses; upper and lower triangles differ in places (e.g. RA-Staff skills .68** vs 0.61**; Staff-Regulatory 0.62** vs 0.59**; Staff-Change 0.71** vs 0.72**; Staff-Age -0.27 vs -0.28; Staff-Exp -0.11 vs -0.14*; Reg-Change 0.33 vs 0.31)"
+   },
+   "paths": [
+    {
+     "path": "H1: Complexity -> GenAI Use",
+     "beta": "−0.135",
+     "se": "0.079",
+     "t": "- 2.267",
+     "p": "0.023",
+     "ci": "[- 0.326, - 0.025]",
+     "supported": "Yes",
+     "where": "Table 7 (DOM table 6; VIF 1.15)"
+    },
+    {
+     "path": "H2: RelativeAdvantg -> GenAI Use",
+     "beta": "0.340",
+     "se": "0.101",
+     "t": "4.864",
+     "p": "0.000",
+     "ci": "[0.306, 0.704]",
+     "supported": "Yes",
+     "where": "Table 7 (DOM table 6; VIF 2.14)"
+    },
+    {
+     "path": "H3: StaffSkills -> GenAI Use",
+     "beta": "0.390",
+     "se": "0.115",
+     "t": "3.521",
+     "p": "0.000",
+     "ci": "[0.185, 0.634]",
+     "supported": "Yes",
+     "where": "Table 7 (DOM table 6; VIF 3.95)"
+    },
+    {
+     "path": "H4: RegltryChllngs -> GenAI Use",
+     "beta": "−0.123",
+     "se": "0.100",
+     "t": "- 1.183",
+     "p": "0.237",
+     "ci": "[- 0.339, 0.055]",
+     "supported": "No",
+     "where": "Table 7 (DOM table 6; VIF 2.79)"
+    },
+    {
+     "path": "H5: (Complexity× change) -> GenAI Use",
+     "beta": "0.12",
+     "se": "0.042",
+     "t": "2.388",
+     "p": "0.017",
+     "ci": "[0.018, 0.183]",
+     "supported": "Yes",
+     "where": "Table 7 (DOM table 6; VIF 1.04)"
+    },
+    {
+     "path": "H6: (Staffskills × change) -> GenAI Use",
+     "beta": "−0.147",
+     "se": "0.051",
+     "t": "−2.029",
+     "p": "0.043",
+     "ci": "[−0.201, −0.003]",
+     "supported": "Yes",
+     "where": "Table 7 (DOM table 6; VIF 2.00)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GenAI use",
+     "value": "0.419"
+    }
+   ]
+  }
+ ],
+ "notes": "Model fit table: measurement χ2/df 2.13, TLI 0.965, CFI 0.975, RMSEA 0.061, SRMR 0.043; structural χ2/df 2.32, TLI 0.943, CFI 0.957, RMSEA 0.066, SRMR 0.078. R2 inconsistent: table 0.419, text 'R² ... was 0.412', discussion 'R² = 0.68'. ΔR2 (Complexity×change) = 0.025, ΔR2 (Staffskills×change) = 0.018. Text says staff skills measured with four items but 3 items reported. Table numbering in text vs page differs (text refers Table 4/6/7). Structural loading for Complex 1 printed '0. 973***'. CI for H2 [0.306, 0.704] does not centre on β 0.340 (unstandardised?). Simple slopes: b = 0.87, SE=3.238, p = 0.7883; b = 0.611, SE=3.506, p = 0.8618. Controls age, working experience. No software named."
+}

@@ -1,0 +1,650 @@
+{
+ "rec": "364",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-3387/16/8/365 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "302",
+     "where": "method / Table 2",
+     "quote": "302 valid responses were secured after filtering out incomplete or inconsistent entries"
+    }
+   ],
+   "software": "SmartPLS 4",
+   "method": "PLS-SEM + fsQCA",
+   "cmb_assessed": true,
+   "cmb_how": "procedural remedies; inner VIF < 3.3 (Kock, 2015 full-collinearity)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Intention to Adopt",
+     "abbr": "INT",
+     "items": [
+      {
+       "code": "INT1",
+       "wording": "I support the application of generative AI in public organizations.",
+       "loading": "0.938"
+      },
+      {
+       "code": "INT2",
+       "wording": "I will regularly use generative AI in my work in the future.",
+       "loading": "0.928"
+      },
+      {
+       "code": "INT3",
+       "wording": "I will enthusiastically encourage others to use generative AI at work.",
+       "loading": "0.948"
+      }
+     ],
+     "alpha": "0.932",
+     "cr": "0.956",
+     "rho_a": null,
+     "ave": "0.880",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": "Generative AI will help me be more productive.",
+       "loading": "0.901"
+      },
+      {
+       "code": "PE2",
+       "wording": "The adoption of generative AI will help public organizations deliver services in a better way.",
+       "loading": "0.940"
+      },
+      {
+       "code": "PE3",
+       "wording": "The application of generative AI will improve the quality and efficiency of services in public organizations.",
+       "loading": "0.938"
+      }
+     ],
+     "alpha": "0.917",
+     "cr": "0.948",
+     "rho_a": null,
+     "ave": "0.858",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": "I believe I will have all the resources I need to use generative AI at work.",
+       "loading": "0.914"
+      },
+      {
+       "code": "FC2",
+       "wording": "I am provided with the necessary knowledge, guidance, and training to use generative AI.",
+       "loading": "0.920"
+      },
+      {
+       "code": "FC3",
+       "wording": "I will get support from colleagues or experts for the use of generative AI at work.",
+       "loading": "0.935"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.945",
+     "rho_a": null,
+     "ave": "0.852",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Awareness",
+     "abbr": "AW",
+     "items": [
+      {
+       "code": "AW1",
+       "wording": "I am familiar with the functions and applications of generative AI in my field.",
+       "loading": "0.921"
+      },
+      {
+       "code": "AW2",
+       "wording": "I have knowledge and understanding of how generative AI works, its applications, and its benefits.",
+       "loading": "0.944"
+      },
+      {
+       "code": "AW3",
+       "wording": "I can quickly recall information about generative AI that I have received or heard.",
+       "loading": "0.937"
+      }
+     ],
+     "alpha": "0.927",
+     "cr": "0.953",
+     "rho_a": null,
+     "ave": "0.872",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": "I am confident that I can use generative AI applications proficiently.",
+       "loading": "0.925"
+      },
+      {
+       "code": "EE2",
+       "wording": "I feel that systems or services with generative AI integration are easy to use.",
+       "loading": "0.949"
+      },
+      {
+       "code": "EE3",
+       "wording": "I find it quite simple to learn how to use generative AI.",
+       "loading": "0.939"
+      }
+     ],
+     "alpha": "0.931",
+     "cr": "0.956",
+     "rho_a": null,
+     "ave": "0.879",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Perceived Organizational Support",
+     "abbr": "PO",
+     "items": [
+      {
+       "code": "PO1",
+       "wording": "My agency helps me learn how to apply generative AI to my work.",
+       "loading": "0.936"
+      },
+      {
+       "code": "PO2",
+       "wording": "My agency provides the necessary support so that I can change the way I work when adopting generative AI.",
+       "loading": "0.944"
+      }
+     ],
+     "alpha": "0.869",
+     "cr": "0.938",
+     "rho_a": null,
+     "ave": "0.884",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Perceived Risk",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "PR1",
+       "wording": "The use of generative AI may affect privacy, as information I provide may be used without my knowledge.",
+       "loading": "0.852"
+      },
+      {
+       "code": "PR2",
+       "wording": "The development of generative AI may lead to some job positions being replaced.",
+       "loading": "0.882"
+      },
+      {
+       "code": "PR3",
+       "wording": "Overall, I believe that the use of generative AI still entails hidden risks.",
+       "loading": "0.714"
+      }
+     ],
+     "alpha": "0.761",
+     "cr": "0.859",
+     "rho_a": null,
+     "ave": "0.671",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": "The leader of my unit encourages me to use generative AI at work.",
+       "loading": "0.923"
+      },
+      {
+       "code": "SI2",
+       "wording": "My colleagues encourage me to use generative AI at work.",
+       "loading": "0.953"
+      },
+      {
+       "code": "SI3",
+       "wording": "Overall, my department has a positive view of using generative AI to improve public services.",
+       "loading": "0.929"
+      }
+     ],
+     "alpha": "0.928",
+     "cr": "0.954",
+     "rho_a": null,
+     "ave": "0.874",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    },
+    {
+     "name": "Trust in Technology",
+     "abbr": "TR",
+     "items": [
+      {
+       "code": "TR1",
+       "wording": "I think generative AI is easy to understand and provides logical output.",
+       "loading": "0.903"
+      },
+      {
+       "code": "TR2",
+       "wording": "I believe that the results from generative AI are objective and unbiased.",
+       "loading": "0.919"
+      },
+      {
+       "code": "TR3",
+       "wording": "I think the results from generative AI are unlikely to be mistaken.",
+       "loading": "0.759"
+      }
+     ],
+     "alpha": "0.832",
+     "cr": "0.897",
+     "rho_a": null,
+     "ave": "0.745",
+     "where": "Table 4 (outer VIF in notes); items Table 1"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 5 (combined; lower triangle + diagonal)",
+    "labels": [
+     "AW",
+     "EE",
+     "FC",
+     "INT",
+     "PO",
+     "PR",
+     "PE",
+     "SI",
+     "TR"
+    ],
+    "matrix": [
+     [
+      "0.934",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.678",
+      "0.938",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.677",
+      "0.675",
+      "0.923",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.572",
+      "0.578",
+      "0.586",
+      "0.938",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.666",
+      "0.549",
+      "0.613",
+      "0.529",
+      "0.940",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.332",
+      "0.378",
+      "0.299",
+      "0.462",
+      "0.290",
+      "0.819",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.436",
+      "0.620",
+      "0.519",
+      "0.586",
+      "0.361",
+      "0.328",
+      "0.926",
+      "",
+      ""
+     ],
+     [
+      "0.562",
+      "0.629",
+      "0.690",
+      "0.592",
+      "0.612",
+      "0.329",
+      "0.464",
+      "0.935",
+      ""
+     ],
+     [
+      "0.583",
+      "0.577",
+      "0.619",
+      "0.538",
+      "0.517",
+      "0.445",
+      "0.474",
+      "0.582",
+      "0.863"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Discriminant validity was assessed using both the Fornell–Larcker criterion (Fornell & Larcker, 1981) and the Heterotrait–Monotrait (HTMT) ratio, with all HTMT values below the conservative threshold of 0.85"
+   },
+   "htmt": {
+    "where": "Table 5 (combined; upper triangle, transposed here to lower triangle)",
+    "labels": [
+     "AW",
+     "EE",
+     "FC",
+     "INT",
+     "PO",
+     "PR",
+     "PE",
+     "SI",
+     "TR"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.731",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.735",
+      "0.732",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.614",
+      "0.620",
+      "0.635",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.744",
+      "0.611",
+      "0.688",
+      "0.587",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.393",
+      "0.437",
+      "0.329",
+      "0.523",
+      "0.360",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.471",
+      "0.670",
+      "0.566",
+      "0.634",
+      "0.403",
+      "0.357",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.605",
+      "0.676",
+      "0.748",
+      "0.636",
+      "0.682",
+      "0.375",
+      "0.502",
+      "",
+      ""
+     ],
+     [
+      "0.667",
+      "0.652",
+      "0.704",
+      "0.586",
+      "0.607",
+      "0.527",
+      "0.523",
+      "0.642",
+      ""
+     ]
+    ],
+    "claim": "all HTMT values below the conservative threshold of 0.85 (Henseler et al., 2016)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PE -> INT",
+     "beta": "0.269",
+     "se": null,
+     "t": "3.963",
+     "p": "<0.001 **",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H2: EE -> INT",
+     "beta": "−0.027",
+     "se": null,
+     "t": "0.289",
+     "p": "0.772",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H3: EE -> PE",
+     "beta": "0.491",
+     "se": null,
+     "t": "6.390",
+     "p": "<0.001 **",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H4: SI -> INT",
+     "beta": "0.186",
+     "se": null,
+     "t": "2.613",
+     "p": "0.009 **",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H5: SI -> PE",
+     "beta": "0.067",
+     "se": null,
+     "t": "0.923",
+     "p": "0.356",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H6: FC -> INT",
+     "beta": "0.079",
+     "se": null,
+     "t": "1.067",
+     "p": "0.286",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H7: AW -> INT",
+     "beta": "0.155",
+     "se": null,
+     "t": "2.133",
+     "p": "0.033 *",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H8: PR -> INT",
+     "beta": "0.158",
+     "se": null,
+     "t": "3.065",
+     "p": "0.002 **",
+     "ci": null,
+     "supported": "Rejected (significant in opposite direction)",
+     "where": "Table 6 (expected sign (−))"
+    },
+    {
+     "path": "H9: PO -> INT",
+     "beta": "0.104",
+     "se": null,
+     "t": "1.599",
+     "p": "0.110",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H11: TR -> INT",
+     "beta": "0.033",
+     "se": null,
+     "t": "0.490",
+     "p": "0.624",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "H12: TR -> PE",
+     "beta": "0.151",
+     "se": null,
+     "t": "2.065",
+     "p": "0.039 *",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (expected sign (+))"
+    },
+    {
+     "path": "indirect: EE -> PE -> INT",
+     "beta": "0.132",
+     "se": null,
+     "t": "2.960",
+     "p": "0.003",
+     "ci": null,
+     "supported": "Mediated (indirect-only)",
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: SI -> PE -> INT",
+     "beta": "0.018",
+     "se": null,
+     "t": "0.856",
+     "p": "0.392",
+     "ci": null,
+     "supported": "Not mediated",
+     "where": "Table 7"
+    },
+    {
+     "path": "indirect: TR -> PE -> INT",
+     "beta": "0.041",
+     "se": null,
+     "t": "1.817",
+     "p": "0.069",
+     "ci": null,
+     "supported": "Not mediated",
+     "where": "Table 7"
+    },
+    {
+     "path": "H10: PO × PR -> INT",
+     "beta": "−0.082",
+     "se": null,
+     "t": null,
+     "p": "0.025",
+     "ci": null,
+     "supported": "H10 supported",
+     "where": "Table 8"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "INT",
+     "value": "0.550"
+    },
+    {
+     "construct": "PE",
+     "value": "0.401"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 5 combined matrix as printed: rows [['0.934', '0.731', '0.735', '0.614', '0.744', '0.393', '0.471', '0.605', '0.667'], ['0.678', '0.938', '0.732', '0.620', '0.611', '0.437', '0.670', '0.676', '0.652'], ['0.677', '0.675', '0.923', '0.635', '0.688', '0.329', '0.566', '0.748', '0.704'], ['0.572', '0.578', '0.586', '0.938', '0.587', '0.523', '0.634', '0.636', '0.586'], ['0.666', '0.549', '0.613', '0.529', '0.940', '0.360', '0.403', '0.682', '0.607'], ['0.332', '0.378', '0.299', '0.462', '0.290', '0.819', '0.357', '0.375', '0.527'], ['0.436', '0.620', '0.519', '0.586', '0.361', '0.328', '0.926', '0.502', '0.523'], ['0.562', '0.629', '0.690', '0.592', '0.612', '0.329', '0.464', '0.935', '0.642'], ['0.583', '0.577', '0.619', '0.538', '0.517', '0.445', '0.474', '0.582', '0.863']] (lower triangle incl. diagonal = FL; upper = HTMT). Outer VIF 1.414-4.730. Q2 INT 0.479, PE 0.337. H8 PR->INT positive (0.158). No H10 in Table 6 (moderation Table 8). fsQCA Tables 9-11 not transcribed."
+}

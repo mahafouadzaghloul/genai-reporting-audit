@@ -1,0 +1,586 @@
+{
+ "rec": "227",
+ "status": "ok",
+ "source": "https://www.nature.com/articles/s41599-026-08461-9 (html text + /tables/1-9 pages)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "338",
+     "where": "results",
+     "quote": "A total of 338 valid samples were obtained."
+    }
+   ],
+   "software": "SPSS 26.0; AMOS 28.0",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.790"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.755"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.807"
+      }
+     ],
+     "alpha": "0.825",
+     "cr": "0.827",
+     "rho_a": null,
+     "ave": "0.615",
+     "where": "Table 2"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.927"
+      }
+     ],
+     "alpha": "0.897",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.815",
+     "where": "Table 2"
+    },
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.788"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.794"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.694"
+      }
+     ],
+     "alpha": "0.801",
+     "cr": "0.803",
+     "rho_a": null,
+     "ave": "0.577",
+     "where": "Table 2"
+    },
+    {
+     "name": "Innovation Expectation",
+     "abbr": "IE",
+     "items": [
+      {
+       "code": "IE1",
+       "wording": null,
+       "loading": "0.813"
+      },
+      {
+       "code": "IE2",
+       "wording": null,
+       "loading": "0.764"
+      },
+      {
+       "code": "IE3",
+       "wording": null,
+       "loading": "0.817"
+      }
+     ],
+     "alpha": "0.840",
+     "cr": "0.840",
+     "rho_a": null,
+     "ave": "0.637",
+     "where": "Table 2"
+    },
+    {
+     "name": "Cost-benefit",
+     "abbr": "CB",
+     "items": [
+      {
+       "code": "CB1",
+       "wording": null,
+       "loading": "0.797"
+      },
+      {
+       "code": "CB2",
+       "wording": null,
+       "loading": "0.841"
+      },
+      {
+       "code": "CB3",
+       "wording": null,
+       "loading": "0.769"
+      }
+     ],
+     "alpha": "0.845",
+     "cr": "0.845",
+     "rho_a": null,
+     "ave": "0.645",
+     "where": "Table 2"
+    },
+    {
+     "name": "Perceived Risk",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "PR1",
+       "wording": null,
+       "loading": "0.806"
+      },
+      {
+       "code": "PR2",
+       "wording": null,
+       "loading": "0.920"
+      },
+      {
+       "code": "PR3",
+       "wording": null,
+       "loading": "0.851"
+      }
+     ],
+     "alpha": "0.890",
+     "cr": "0.895",
+     "rho_a": null,
+     "ave": "0.740",
+     "where": "Table 2"
+    },
+    {
+     "name": "Attitude to Use",
+     "abbr": "AU",
+     "items": [
+      {
+       "code": "AU1",
+       "wording": null,
+       "loading": "0.803"
+      },
+      {
+       "code": "AU2",
+       "wording": null,
+       "loading": "0.801"
+      },
+      {
+       "code": "AU3",
+       "wording": null,
+       "loading": "0.747"
+      }
+     ],
+     "alpha": "0.825",
+     "cr": "0.827",
+     "rho_a": null,
+     "ave": "0.615",
+     "where": "Table 2"
+    },
+    {
+     "name": "Intention to Use",
+     "abbr": "IU",
+     "items": [
+      {
+       "code": "IU1",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "IU2",
+       "wording": null,
+       "loading": "0.860"
+      },
+      {
+       "code": "IU3",
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": "IU4",
+       "wording": null,
+       "loading": "0.851"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.913",
+     "rho_a": null,
+     "ave": "0.725",
+     "where": "Table 2"
+    },
+    {
+     "name": "Behavioral Intention to Use",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.806"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.634"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.791"
+      }
+     ],
+     "alpha": "0.785",
+     "cr": "0.790",
+     "rho_a": null,
+     "ave": "0.559",
+     "where": "Table 2"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 5",
+    "labels": [
+     "PE",
+     "EE",
+     "SI",
+     "IE",
+     "CB",
+     "PR",
+     "AU",
+     "IU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "0.784",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.400**",
+      "0.903",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.405**",
+      "0.437**",
+      "0.760",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.367**",
+      "0.391**",
+      "0.421**",
+      "0.798",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.292**",
+      "0.327**",
+      "0.333**",
+      "0.379**",
+      "0.803",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-0.278**",
+      "-0.309**",
+      "-0.339**",
+      "-0.377**",
+      "-0.351**",
+      "0.860",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.376**",
+      "0.378**",
+      "0.339**",
+      "0.430**",
+      "0.267**",
+      "-0.178**",
+      "0.784",
+      "",
+      ""
+     ],
+     [
+      "0.317**",
+      "0.227**",
+      "0.301**",
+      "0.418**",
+      "0.343**",
+      "-0.325**",
+      "0.368**",
+      "0.851",
+      ""
+     ],
+     [
+      "0.290**",
+      "0.277**",
+      "0.367**",
+      "0.374**",
+      "0.275**",
+      "-0.180**",
+      "0.421**",
+      "0.394**",
+      "0.748"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "Table 5 tests demonstrate satisfactory discriminant validity, with square root values of the AVE for each construct greater than the correlations between the constructs."
+   },
+   "htmt": null,
+   "correlations": {
+    "where": "Table 5",
+    "labels": [
+     "PE",
+     "EE",
+     "SI",
+     "IE",
+     "CB",
+     "PR",
+     "AU",
+     "IU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "0.784",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.400**",
+      "0.903",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.405**",
+      "0.437**",
+      "0.760",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.367**",
+      "0.391**",
+      "0.421**",
+      "0.798",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.292**",
+      "0.327**",
+      "0.333**",
+      "0.379**",
+      "0.803",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-0.278**",
+      "-0.309**",
+      "-0.339**",
+      "-0.377**",
+      "-0.351**",
+      "0.860",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.376**",
+      "0.378**",
+      "0.339**",
+      "0.430**",
+      "0.267**",
+      "-0.178**",
+      "0.784",
+      "",
+      ""
+     ],
+     [
+      "0.317**",
+      "0.227**",
+      "0.301**",
+      "0.418**",
+      "0.343**",
+      "-0.325**",
+      "0.368**",
+      "0.851",
+      ""
+     ],
+     [
+      "0.290**",
+      "0.277**",
+      "0.367**",
+      "0.374**",
+      "0.275**",
+      "-0.180**",
+      "0.421**",
+      "0.394**",
+      "0.748"
+     ]
+    ],
+    "note": "lower triangle; diagonal sqrtAVE"
+   },
+   "paths": [
+    {
+     "path": "H1: PE -> AU",
+     "beta": "0.205",
+     "se": "0.087",
+     "t": null,
+     "p": "0.005**",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H2: EE -> AU",
+     "beta": "0.155",
+     "se": "0.073",
+     "t": null,
+     "p": "0.029*",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H3: SI -> AU",
+     "beta": "0.067",
+     "se": "0.088",
+     "t": null,
+     "p": "0.396",
+     "ci": null,
+     "supported": "Reject",
+     "where": "Table 7"
+    },
+    {
+     "path": "H4: IE -> AU",
+     "beta": "0.330",
+     "se": "0.077",
+     "t": null,
+     "p": "0.000***",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H5: IE -> IU",
+     "beta": "0.230",
+     "se": "0.081",
+     "t": null,
+     "p": "0.002**",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H6: CB -> IU",
+     "beta": "0.166",
+     "se": "0.078",
+     "t": null,
+     "p": "0.010*",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H7: PR -> IU",
+     "beta": "−0.142",
+     "se": "0.056",
+     "t": null,
+     "p": "0.017*",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H8: aU -> IU",
+     "beta": "0.235",
+     "se": "0.070",
+     "t": null,
+     "p": "0.000***",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    },
+    {
+     "path": "H9: IU -> BI",
+     "beta": "0.486",
+     "se": "0.056",
+     "t": null,
+     "p": "0.000***",
+     "ci": null,
+     "supported": "Support",
+     "where": "Table 7"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Item wordings not in tables. Model fit X2/df 1.394, CFI .976, GFI .917, TLI .972, RMSEA .034. No CMB or R2 found in text paragraphs searched. 'H8: aU' as printed. SE column labelled S.E. alongside standardized β."
+}

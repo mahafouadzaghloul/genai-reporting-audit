@@ -1,0 +1,637 @@
+{
+ "rec": "155",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1782464/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "300",
+     "where": "correlation table note",
+     "quote": "N = 300. Cronbach’s α values are presented in parentheses on the diagonal."
+    }
+   ],
+   "software": "Mplus 8.3",
+   "method": "CB-SEM (MLR; latent interaction modeling)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test and full collinearity variance inflation factors (VIF < 3.3)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.838"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.738"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": "0.715"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": "0.758"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": "0.749"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": "0.690"
+      }
+     ],
+     "alpha": "0.78",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "AI adoption intention",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": null,
+       "loading": "0.791"
+      },
+      {
+       "code": "AAI2",
+       "wording": null,
+       "loading": "0.743"
+      },
+      {
+       "code": "AAI3",
+       "wording": null,
+       "loading": "0.736"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.66",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Challenge technostress",
+     "abbr": "CTS",
+     "items": [
+      {
+       "code": "CTS1",
+       "wording": null,
+       "loading": "0.691"
+      },
+      {
+       "code": "CTS2",
+       "wording": null,
+       "loading": "0.785"
+      },
+      {
+       "code": "CTS3",
+       "wording": null,
+       "loading": "0.629"
+      },
+      {
+       "code": "CTS4",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Hindrance technostress",
+     "abbr": "HTS",
+     "items": [
+      {
+       "code": "HTS1",
+       "wording": null,
+       "loading": "0.748"
+      },
+      {
+       "code": "HTS2",
+       "wording": null,
+       "loading": "0.670"
+      },
+      {
+       "code": "HTS3",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "HTS4",
+       "wording": null,
+       "loading": "0.748"
+      }
+     ],
+     "alpha": "0.84",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.65",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Occupational well-being",
+     "abbr": "OWB",
+     "items": [
+      {
+       "code": "OWB1",
+       "wording": null,
+       "loading": "0.871"
+      },
+      {
+       "code": "OWB2",
+       "wording": null,
+       "loading": "0.660"
+      },
+      {
+       "code": "OWB3",
+       "wording": null,
+       "loading": "0.755"
+      },
+      {
+       "code": "OWB4",
+       "wording": null,
+       "loading": "0.692"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Organizational support",
+     "abbr": "OS",
+     "items": [
+      {
+       "code": "OS1",
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": "OS2",
+       "wording": null,
+       "loading": "0.757"
+      },
+      {
+       "code": "OS3",
+       "wording": null,
+       "loading": "0.767"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.83",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Technology self-efficacy",
+     "abbr": "TSE",
+     "items": [
+      {
+       "code": "TSE1",
+       "wording": null,
+       "loading": "0.645"
+      },
+      {
+       "code": "TSE2",
+       "wording": null,
+       "loading": "0.761"
+      },
+      {
+       "code": "TSE3",
+       "wording": null,
+       "loading": "0.716"
+      }
+     ],
+     "alpha": "0.75",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Workload",
+     "abbr": "WL",
+     "items": [
+      {
+       "code": "WL1",
+       "wording": null,
+       "loading": "0.788"
+      },
+      {
+       "code": "WL2",
+       "wording": null,
+       "loading": "0.760"
+      }
+     ],
+     "alpha": "0.75",
+     "cr": "0.80",
+     "rho_a": null,
+     "ave": "0.67",
+     "where": "Table 3 (DOM table 2)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "correlation table (DOM table 1)",
+    "labels": [
+     "1. PU",
+     "2. PEOU",
+     "3. AAI",
+     "4. CTS",
+     "5. HTS",
+     "6. OWB",
+     "7. OS",
+     "8. TSE",
+     "9. WL"
+    ],
+    "matrix": [
+     [
+      "(0.86)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.51**",
+      "(0.78)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58**",
+      "0.48**",
+      "(0.80)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.32**",
+      "0.28**",
+      "0.38**",
+      "(0.81)",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.22**",
+      "−0.32**",
+      "−0.28**",
+      "−0.12*",
+      "(0.84)",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.38**",
+      "0.33**",
+      "0.42**",
+      "0.28**",
+      "−0.38**",
+      "(0.83)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.42**",
+      "0.38**",
+      "0.32**",
+      "0.22**",
+      "−0.32**",
+      "0.48**",
+      "(0.82)",
+      "",
+      ""
+     ],
+     [
+      "0.48**",
+      "0.52**",
+      "0.42**",
+      "0.36**",
+      "−0.42**",
+      "0.42**",
+      "0.38**",
+      "(0.75)",
+      ""
+     ],
+     [
+      "−0.12*",
+      "−0.18**",
+      "−0.15**",
+      "−0.08",
+      "0.42**",
+      "−0.32**",
+      "−0.22**",
+      "−0.18**",
+      "(0.75)"
+     ]
+    ],
+    "diag_is": "unclear",
+    "claim": "The square root of AVE for each construct exceeded its correlations with other constructs, confirming adequate discriminant validity."
+   },
+   "htmt": {
+    "where": "not printed (text refers to Table 4)",
+    "labels": [],
+    "matrix": [],
+    "claim": "the heterotrait-monotrait ratio (HTMT) values were all below 0.85, further supporting discriminant validity (Henseler et al., 2015) (see Table 4)."
+   },
+   "correlations": {
+    "where": "correlation table (DOM table 1; M, SD columns omitted)",
+    "labels": [
+     "1. PU",
+     "2. PEOU",
+     "3. AAI",
+     "4. CTS",
+     "5. HTS",
+     "6. OWB",
+     "7. OS",
+     "8. TSE",
+     "9. WL"
+    ],
+    "matrix": [
+     [
+      "(0.86)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.51**",
+      "(0.78)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58**",
+      "0.48**",
+      "(0.80)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.32**",
+      "0.28**",
+      "0.38**",
+      "(0.81)",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.22**",
+      "−0.32**",
+      "−0.28**",
+      "−0.12*",
+      "(0.84)",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.38**",
+      "0.33**",
+      "0.42**",
+      "0.28**",
+      "−0.38**",
+      "(0.83)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.42**",
+      "0.38**",
+      "0.32**",
+      "0.22**",
+      "−0.32**",
+      "0.48**",
+      "(0.82)",
+      "",
+      ""
+     ],
+     [
+      "0.48**",
+      "0.52**",
+      "0.42**",
+      "0.36**",
+      "−0.42**",
+      "0.42**",
+      "0.38**",
+      "(0.75)",
+      ""
+     ],
+     [
+      "−0.12*",
+      "−0.18**",
+      "−0.15**",
+      "−0.08",
+      "0.42**",
+      "−0.32**",
+      "−0.22**",
+      "−0.18**",
+      "(0.75)"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal in parentheses = Cronbach's α per table note (not sqrtAVE)"
+   },
+   "paths": [
+    {
+     "path": "H1: PU -> AAI",
+     "beta": "0.365",
+     "se": "0.073",
+     "t": "5.01",
+     "p": "< 0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H2: PEOU -> AAI",
+     "beta": "0.250",
+     "se": "0.078",
+     "t": "3.22",
+     "p": "0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H3a: CTS -> AAI",
+     "beta": "0.136",
+     "se": "0.066",
+     "t": "2.07",
+     "p": "0.039",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H3b: HTS -> AAI",
+     "beta": "−0.187",
+     "se": "0.061",
+     "t": "−3.09",
+     "p": "0.002",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H4a: CTS -> OWB",
+     "beta": "−0.049",
+     "se": "0.064",
+     "t": "−0.76",
+     "p": "0.449",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H4b: HTS -> OWB",
+     "beta": "0.000",
+     "se": "0.084",
+     "t": "−0.00",
+     "p": "0.998",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H5: AAI -> OWB",
+     "beta": "0.193",
+     "se": "0.069",
+     "t": "2.80",
+     "p": "0.005",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H6: OS × HTS -> AAI",
+     "beta": "0.142",
+     "se": "0.067",
+     "t": "2.12",
+     "p": "0.034",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H7: TSE × CTS -> AAI",
+     "beta": "0.098",
+     "se": "0.058",
+     "t": "1.69",
+     "p": "0.091",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table (DOM table 0, path results)"
+    },
+    {
+     "path": "H8: WL × HTS -> OWB",
+     "beta": "−0.163",
+     "se": "0.071",
+     "t": "−2.30",
+     "p": "0.021",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table (DOM table 0, path results)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AAI",
+     "value": "0.436"
+    },
+    {
+     "construct": "OWB",
+     "value": "0.383"
+    },
+    {
+     "construct": "HTS",
+     "value": "0.438"
+    },
+    {
+     "construct": "CTS",
+     "value": "0.113"
+    },
+    {
+     "construct": "PU",
+     "value": "0.260"
+    }
+   ]
+  }
+ ],
+ "notes": "Correlation table diagonal = α, so FL claim cannot be checked from printed diag; HTMT table referenced but not printed. Structural model fit row identical to measurement model (418.13, 383). R2 reported for HTS, CTS, PU though hypotheses table lists no paths into these (except moderation) — model paths not in table. H4b t printed −0.00 with β 0.000. Item wordings not printed. M/SD per construct in correlation table."
+}

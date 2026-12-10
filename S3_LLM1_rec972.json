@@ -1,0 +1,562 @@
+{
+ "rec": "972",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2227-7102/16/1/136 (html; DOM table text + notes; Figure 2 png viewed for R2)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "218",
+     "where": "3.2 Participants",
+     "quote": "A total of 283 responses were collected, of which 218 were retained as valid"
+    }
+   ],
+   "software": "AMOS 24",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (first unrotated factor 26.03%)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "behavioral intention (GAI Teaching Application Intention)",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.733"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.720"
+      }
+     ],
+     "alpha": "0.807",
+     "cr": "0.804",
+     "rho_a": null,
+     "ave": "0.579",
+     "where": "Table 3"
+    },
+    {
+     "name": "Constructivist Pedagogical Beliefs",
+     "abbr": "CPB",
+     "items": [
+      {
+       "code": "CPB1",
+       "wording": null,
+       "loading": "0.744"
+      },
+      {
+       "code": "CPB2",
+       "wording": null,
+       "loading": "0.740"
+      },
+      {
+       "code": "CPB3",
+       "wording": null,
+       "loading": "0.763"
+      }
+     ],
+     "alpha": "0.723",
+     "cr": "0.793",
+     "rho_a": null,
+     "ave": "0.561",
+     "where": "Table 3"
+    },
+    {
+     "name": "Transmissive Pedagogical Beliefs",
+     "abbr": "TPB",
+     "items": [
+      {
+       "code": "TPB1",
+       "wording": null,
+       "loading": "0.614"
+      },
+      {
+       "code": "TPB2",
+       "wording": null,
+       "loading": "0.814"
+      },
+      {
+       "code": "TPB3",
+       "wording": null,
+       "loading": "0.859"
+      }
+     ],
+     "alpha": "0.807",
+     "cr": "0.810",
+     "rho_a": null,
+     "ave": "0.592",
+     "where": "Table 3"
+    },
+    {
+     "name": "perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.865"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.714"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.943"
+      }
+     ],
+     "alpha": "0.870",
+     "cr": "0.881",
+     "rho_a": null,
+     "ave": "0.715",
+     "where": "Table 3"
+    },
+    {
+     "name": "perceived ease of use",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "PEU1",
+       "wording": null,
+       "loading": "0.860"
+      },
+      {
+       "code": "PEU2",
+       "wording": null,
+       "loading": "0.729"
+      },
+      {
+       "code": "PEU3",
+       "wording": null,
+       "loading": "0.930"
+      }
+     ],
+     "alpha": "0.880",
+     "cr": "0.880",
+     "rho_a": null,
+     "ave": "0.712",
+     "where": "Table 3"
+    },
+    {
+     "name": "Perceived Intelligence",
+     "abbr": "PI",
+     "items": [
+      {
+       "code": "PI1",
+       "wording": null,
+       "loading": "0.820"
+      },
+      {
+       "code": "PI2",
+       "wording": null,
+       "loading": "0.670"
+      },
+      {
+       "code": "PI3",
+       "wording": null,
+       "loading": "0.791"
+      }
+     ],
+     "alpha": "0.788",
+     "cr": "0.805",
+     "rho_a": null,
+     "ave": "0.582",
+     "where": "Table 3"
+    },
+    {
+     "name": "GenAI anxiety",
+     "abbr": "GAIA",
+     "items": [
+      {
+       "code": "GAIA1",
+       "wording": null,
+       "loading": "0.835"
+      },
+      {
+       "code": "GAIA2",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "GAIA3",
+       "wording": null,
+       "loading": "0.906"
+      }
+     ],
+     "alpha": "0.904",
+     "cr": "0.904",
+     "rho_a": null,
+     "ave": "0.760",
+     "where": "Table 3"
+    },
+    {
+     "name": "Perceived Ethical Risks",
+     "abbr": "PER",
+     "items": [
+      {
+       "code": "PER1",
+       "wording": null,
+       "loading": "0.692"
+      },
+      {
+       "code": "PER2",
+       "wording": null,
+       "loading": "0.841"
+      },
+      {
+       "code": "PER3",
+       "wording": null,
+       "loading": "0.775"
+      }
+     ],
+     "alpha": "0.811",
+     "cr": "0.814",
+     "rho_a": null,
+     "ave": "0.595",
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 4",
+    "labels": [
+     "BI",
+     "CPB",
+     "TPB",
+     "PU",
+     "PEU",
+     "PI",
+     "GAIA",
+     "PER"
+    ],
+    "matrix": [
+     [
+      "0.761",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.244",
+      "0.749",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.237",
+      "0.454",
+      "0.769",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.708",
+      "0.723",
+      "0.443",
+      "0.846",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.686",
+      "0.269",
+      "0.494",
+      "0.776",
+      "0.843",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58",
+      "0.222",
+      "0.716",
+      "0.752",
+      "0.773",
+      "0.763",
+      "",
+      ""
+     ],
+     [
+      "−0.248",
+      "−0.011",
+      "0.04",
+      "−0.307",
+      "−0.265",
+      "−0.163",
+      "0.871",
+      ""
+     ],
+     [
+      "0.017",
+      "−0.005",
+      "0.121",
+      "0.005",
+      "−0.058",
+      "0.102",
+      "0.496",
+      "0.771"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As shown in Table 4, the square root of the AVE for each construct was greater than its correlations with all other constructs, indicating adequate discriminant validity"
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PU -> BI",
+     "beta": "0.357",
+     "se": "0.101",
+     "t": "3.551",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PEU -> BI",
+     "beta": "0.357",
+     "se": "0.105",
+     "t": "3.397",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "CPB -> BI",
+     "beta": "0.256",
+     "se": "0.125",
+     "t": "2.059",
+     "p": "0.039",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "TPB -> BI",
+     "beta": "−0.139",
+     "se": "0.05",
+     "t": "−2.76",
+     "p": "0.006",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PER -> BI",
+     "beta": "0.069",
+     "se": "0.067",
+     "t": "1.038",
+     "p": "0.299",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "GAIA -> BI",
+     "beta": "−0.048",
+     "se": "0.056",
+     "t": "−0.854",
+     "p": "0.393",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PI -> BI",
+     "beta": "0.035",
+     "se": "0.116",
+     "t": "0.304",
+     "p": "0.761",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "CPB -> PU",
+     "beta": "0.275",
+     "se": "0.135",
+     "t": "2.043",
+     "p": "0.041",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "TPB -> PU",
+     "beta": "0.05",
+     "se": "0.054",
+     "t": "0.926",
+     "p": "0.354",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PI -> PU",
+     "beta": "0.793",
+     "se": "0.092",
+     "t": "8.588",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "CPB -> PEU",
+     "beta": "0.112",
+     "se": "0.131",
+     "t": "0.852",
+     "p": "0.394",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "TPB -> PEU",
+     "beta": "0.087",
+     "se": "0.055",
+     "t": "1.566",
+     "p": "0.117",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PI -> PEU",
+     "beta": "0.875",
+     "se": "0.097",
+     "t": "8.985",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PER -> GAIA",
+     "beta": "0.486",
+     "se": "0.094",
+     "t": "5.169",
+     "p": "<0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 6 (C.R. in t field)"
+    },
+    {
+     "path": "PI -> PU -> BI (indirect 1)",
+     "beta": "0.289",
+     "se": null,
+     "t": null,
+     "p": "0.050",
+     "ci": "[0.000, 0.770]",
+     "supported": "Not supported",
+     "where": "Table 7 (bootstrap 5000)"
+    },
+    {
+     "path": "PI -> PEU -> BI (indirect 2)",
+     "beta": "0.229",
+     "se": null,
+     "t": null,
+     "p": "0.205",
+     "ci": "[−0.173, 0.699]",
+     "supported": "Not supported",
+     "where": "Table 7 (bootstrap 5000)"
+    },
+    {
+     "path": "PI -> BI (direct)",
+     "beta": "0.058",
+     "se": null,
+     "t": null,
+     "p": "0.899",
+     "ci": "[−0.626, 0.800]",
+     "supported": "Not supported",
+     "where": "Table 7 (bootstrap 5000)"
+    },
+    {
+     "path": "PI -> BI (total)",
+     "beta": "0.576",
+     "se": null,
+     "t": null,
+     "p": "0.001",
+     "ci": "[0.392, 0.829]",
+     "supported": "Supported",
+     "where": "Table 7 (bootstrap 5000)"
+    },
+    {
+     "path": "Gender moderation PEU -> BI: Male β 0.017 vs Female β 0.422",
+     "beta": null,
+     "se": null,
+     "t": "−3.051",
+     "p": "0.003",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (multigroup difference)"
+    },
+    {
+     "path": "Teaching level moderation CPB -> PU: Primary β 0.413 vs Middle β −0.035",
+     "beta": null,
+     "se": null,
+     "t": "2.753",
+     "p": "0.006",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (multigroup difference)"
+    },
+    {
+     "path": "Educational background moderation CPB -> PU: Bachelor or Blow β 0.018 vs Postgraduate β 0.320",
+     "beta": null,
+     "se": null,
+     "t": "−4.195",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (multigroup difference)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "PU",
+     "value": "0.449"
+    },
+    {
+     "construct": "BI",
+     "value": "0.613"
+    },
+    {
+     "construct": "PEU",
+     "value": "0.498"
+    },
+    {
+     "construct": "GAIA",
+     "value": "0.175"
+    }
+   ]
+  }
+ ],
+ "notes": "Fornell-Larcker violated despite claim: PEU-PI r=0.773 > sqrtAVE(PI)=0.763; CPB-PU 0.723 close to 0.749. Figure 2 arrow labels are p-values (e.g. 0.041*, 0.761) not betas — R2 from Figure 2 (PU .449, BI .613, PEU .498, GAIA .175). Figure 2 marks TPB->BI '0.006**' and CPB->PU '0.041*'; legend '**p<0.005'. Table 7 indirect 1 CI [0.000, 0.770] p=0.050 labelled not supported. TPB1 loading 0.614, PI2 0.670. Item wording not in article tables (no appendix found)."
+}

@@ -1,0 +1,266 @@
+{
+ "rec": "1062",
+ "status": "ok",
+ "source": "https://www.e-iji.net/dosyalar/iji_2026_3_26.pdf (Chrome PDF viewer, visual reading pp.485-489, zoomed)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "561",
+     "where": "Sample p.485",
+     "quote": "Consequently, 561 valid questionnaires were retained for subsequent analysis."
+    }
+   ],
+   "software": "Amos 24.0; SPSS PROCESS",
+   "method": "CB-SEM (+PROCESS mediation)",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "TPACK",
+     "abbr": "TPACK",
+     "items": [
+      {
+       "code": "TPACK1",
+       "wording": null,
+       "loading": "0.947"
+      },
+      {
+       "code": "TPACK2",
+       "wording": null,
+       "loading": "0.891"
+      },
+      {
+       "code": "TPACK3",
+       "wording": null,
+       "loading": "0.848"
+      },
+      {
+       "code": "TPACK4",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "TPACK5",
+       "wording": null,
+       "loading": "0.876"
+      }
+     ],
+     "alpha": "0.954",
+     "cr": "0.9546",
+     "rho_a": null,
+     "ave": "0.808",
+     "where": "Table 5 Std. loadings, AVE, CR (p.487); alpha Table 3 (p.486)"
+    },
+    {
+     "name": "Self-efficacy",
+     "abbr": "SE",
+     "items": [
+      {
+       "code": "SE1",
+       "wording": null,
+       "loading": "0.947"
+      },
+      {
+       "code": "SE2",
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": "SE3",
+       "wording": null,
+       "loading": "0.84"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.8957",
+     "rho_a": null,
+     "ave": "0.7422",
+     "where": "Table 5 Std. loadings, AVE, CR (p.487); alpha Table 3 (p.486)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.855"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.416"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.756",
+     "cr": "0.7489",
+     "rho_a": null,
+     "ave": "0.5179",
+     "where": "Table 5 Std. loadings, AVE, CR (p.487); alpha Table 3 (p.486)"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.941"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.908"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.913"
+      }
+     ],
+     "alpha": "0.942",
+     "cr": "0.9435",
+     "rho_a": null,
+     "ave": "0.8478",
+     "where": "Table 5 Std. loadings, AVE, CR (p.487); alpha Table 3 (p.486)"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.913"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.821"
+      },
+      {
+       "code": "BI4",
+       "wording": null,
+       "loading": "0.791"
+      }
+     ],
+     "alpha": "0.93",
+     "cr": "0.9248",
+     "rho_a": null,
+     "ave": "0.7556",
+     "where": "Table 5 Std. loadings, AVE, CR (p.487); alpha Table 3 (p.486)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "SE -> PE (printed PE1 <--- SE1)",
+     "beta": "0.447",
+     "se": "0.072",
+     "t": "5.836",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "TPACK -> PE (PE1 <--- TPACK1)",
+     "beta": "0.359",
+     "se": "0.08",
+     "t": "4.827",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "SE -> PU (PU1 <--- SE1)",
+     "beta": "-0.335",
+     "se": "0.07",
+     "t": "-4.443",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "TPACK -> PU (PU1 <--- TPACK1)",
+     "beta": "0.387",
+     "se": "0.072",
+     "t": "5.725",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "PE -> PU (PU1 <--- PE1)",
+     "beta": "0.786",
+     "se": "0.071",
+     "t": "10.935",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "TPACK -> BI (BI1 <--- TPACK1)",
+     "beta": "0.259",
+     "se": "0.073",
+     "t": "3.673",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "PU -> BI (BI1 <--- PU1)",
+     "beta": "0.538",
+     "se": "0.074",
+     "t": "7.129",
+     "p": "***",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "SE -> BI (BI1 <--- SE1)",
+     "beta": "-0.155",
+     "se": "0.071",
+     "t": "-1.974",
+     "p": "*",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    },
+    {
+     "path": "PE -> BI (BI1 <--- PE1)",
+     "beta": "0.173",
+     "se": "0.093",
+     "t": "1.805",
+     "p": "0.071",
+     "ci": null,
+     "supported": null,
+     "where": "Table 8 'SEM path relationship test' (p.489; Estimate column; ***p<0.001 **p<0.01 *p<0.05)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "PE = perceived ease of use (abbreviation PE). PE2 std loading 0.416, PE AVE 0.5179, PE CITC 0.465. Table 3 gives CITC per item (TPACK .849 .918 .895 .829 .866; SE .815 .849 .812; PE .572 .465 .742; PU .874 .908 .855; BI .827 .887 .834 .808). 'Discriminant validity' (Table 6) = nested-model chi-square comparison only; no FL/HTMT/correlations. Table 8 path labels printed with item-like suffix '1' (PE1, SE1...) - likely latent names. SE->PU negative (-0.335) despite positive zero-order. BI<-SE t=-1.974 marked * (p≈.048). Five-factor model RMSEA 0.078 in Table 6 vs 0.059 in Table 4 (inconsistent fit for same model). No R2 in Table 8; PROCESS tables (9-11) not transcribed. Items in Appendix 1 (not transcribed). CMB not seen in pages read."
+}

@@ -1,0 +1,716 @@
+{
+ "rec": "852",
+ "status": "ok",
+ "source": "https://www.emerald.com/jeim/article/doi/10.1108/JEIM-12-2025-1303/1399559/ (html; DOM table text; Cloudflare check passed automatically)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "301",
+     "where": "3.x data",
+     "quote": "The final analytic dataset comprised 301 valid responses"
+    }
+   ],
+   "software": "SmartPLS",
+   "method": "PLS-SEM (+ML)",
+   "cmb_assessed": true,
+   "cmb_how": "Total variance explained (Harman-type); first factor 29.591% unrotated / 14.445% rotated (Table 5)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Fairness",
+     "abbr": "FR",
+     "items": [],
+     "alpha": "0.901",
+     "cr": null,
+     "rho_a": "0.924",
+     "ave": "0.671",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI does not perform any favoritism and discrimination against any individuals in our organization",
+     "abbr": "4.01",
+     "items": [],
+     "alpha": "2.74",
+     "cr": null,
+     "rho_a": "0.876",
+     "ave": "1.023",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI outputs are benchmarked and identical for all individuals for specific matters",
+     "abbr": "3.72",
+     "items": [],
+     "alpha": "1.54",
+     "cr": null,
+     "rho_a": "0.670",
+     "ave": "0.997",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI follows the defined process with impartiality and no bias",
+     "abbr": "3.90",
+     "items": [],
+     "alpha": "2.78",
+     "cr": null,
+     "rho_a": "0.860",
+     "ave": "1.093",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI ensures fairness and treats everyone equally in our organization",
+     "abbr": "4.09",
+     "items": [],
+     "alpha": "2.89",
+     "cr": null,
+     "rho_a": "0.871",
+     "ave": "1.005",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI provides consistent and standardized outputs for specific matters",
+     "abbr": "4.03",
+     "items": [],
+     "alpha": "1.94",
+     "cr": null,
+     "rho_a": "0.786",
+     "ave": "0.916",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI adheres to a defined, unbiased process",
+     "abbr": "3.93",
+     "items": [],
+     "alpha": "2.39",
+     "cr": null,
+     "rho_a": "0.834",
+     "ave": "0.999",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Accountability",
+     "abbr": "AB",
+     "items": [],
+     "alpha": "0.633",
+     "cr": null,
+     "rho_a": "0.803",
+     "ave": "0.578",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Someone should monitor GenAI and be accountable for its adverse societal and individual effects",
+     "abbr": "3.87",
+     "items": [],
+     "alpha": "1.35",
+     "cr": null,
+     "rho_a": "0.806",
+     "ave": "1.073",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI algorithms should be designed to enable third parties to scrutinize and assess their responses",
+     "abbr": "3.70",
+     "items": [],
+     "alpha": "1.36",
+     "cr": null,
+     "rho_a": "0.809",
+     "ave": "1.109",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "AI algorithms should allow modifications to a GenAI system's complete configuration through certain manipulations",
+     "abbr": "3.43",
+     "items": [],
+     "alpha": "1.13",
+     "cr": null,
+     "rho_a": "0.655",
+     "ave": "0.989",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Transparency",
+     "abbr": "TR",
+     "items": [],
+     "alpha": "0.759",
+     "cr": null,
+     "rho_a": "0.862",
+     "ave": "0.675",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "The criteria for evaluating GenAI algorithms should be publicly disclosed to ensure understanding",
+     "abbr": "4.26",
+     "items": [],
+     "alpha": "1.58",
+     "cr": null,
+     "rho_a": "0.833",
+     "ave": "0.904",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "The results/decisions made by GenAI should be explainable to the people affected by those results and decisions",
+     "abbr": "4.28",
+     "items": [],
+     "alpha": "1.53",
+     "cr": null,
+     "rho_a": "0.819",
+     "ave": "0.883",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "The GenAI algorithm function should allow people to assess how well the internal states of machine learning models can be understood from their external outputs",
+     "abbr": "4.09",
+     "items": [],
+     "alpha": "1.50",
+     "cr": null,
+     "rho_a": "0.813",
+     "ave": "0.937",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Accuracy",
+     "abbr": "Accuracy",
+     "items": [],
+     "alpha": "0.837",
+     "cr": null,
+     "rho_a": "0.902",
+     "ave": "0.755",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI instantly replies to all individuals in our organization",
+     "abbr": "4.04",
+     "items": [],
+     "alpha": "1.89",
+     "cr": null,
+     "rho_a": "0.850",
+     "ave": "0.932",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI interacts accurately with all individuals in our organization",
+     "abbr": "3.96",
+     "items": [],
+     "alpha": "1.89",
+     "cr": null,
+     "rho_a": "0.849",
+     "ave": "0.905",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI completely replies to all individuals in our organization",
+     "abbr": "4.04",
+     "items": [],
+     "alpha": "2.43",
+     "cr": null,
+     "rho_a": "0.906",
+     "ave": "1.014",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Autonomy",
+     "abbr": "Autonomy",
+     "items": [],
+     "alpha": "0.900",
+     "cr": null,
+     "rho_a": "0.920",
+     "ave": "0.630",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can autonomously provide choices for further courses of action",
+     "abbr": "3.98",
+     "items": [],
+     "alpha": "1.84",
+     "cr": null,
+     "rho_a": "0.739",
+     "ave": "0.856",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can independently offer recommendations for action plans for cited problems and matters",
+     "abbr": "4.08",
+     "items": [],
+     "alpha": "2.27",
+     "cr": null,
+     "rho_a": "0.804",
+     "ave": "0.827",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can autonomously suggest steps for executing a plan for assigned matters/issues",
+     "abbr": "4.00",
+     "items": [],
+     "alpha": "2.13",
+     "cr": null,
+     "rho_a": "0.793",
+     "ave": "0.868",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can autonomously recommend what actions should be taken",
+     "abbr": "4.01",
+     "items": [],
+     "alpha": "2.27",
+     "cr": null,
+     "rho_a": "0.817",
+     "ave": "0.856",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can independently suggest options for our next steps",
+     "abbr": "3.91",
+     "items": [],
+     "alpha": "2.22",
+     "cr": null,
+     "rho_a": "0.784",
+     "ave": "0.946",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can independently recommend action plans for the given problems and matters",
+     "abbr": "3.95",
+     "items": [],
+     "alpha": "2.63",
+     "cr": null,
+     "rho_a": "0.799",
+     "ave": "0.913",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI can independently suggest steps to execute plans for assigned matters or issues",
+     "abbr": "3.98",
+     "items": [],
+     "alpha": "2.30",
+     "cr": null,
+     "rho_a": "0.818",
+     "ave": "0.873",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "GenAI usage",
+     "abbr": "GenAI usage",
+     "items": [],
+     "alpha": "0.850",
+     "cr": null,
+     "rho_a": "0.900",
+     "ave": "0.760",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Our organization proposes to use GenAI in the near future",
+     "abbr": "4.00",
+     "items": [],
+     "alpha": "1.58",
+     "cr": null,
+     "rho_a": "0.848",
+     "ave": "1.013",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Our organization is inclined to increase the use of GenAI",
+     "abbr": "3.83",
+     "items": [],
+     "alpha": "3.12",
+     "cr": null,
+     "rho_a": "0.892",
+     "ave": "1.084",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Our organization has the capacity to use GenAI",
+     "abbr": "3.83",
+     "items": [],
+     "alpha": "2.98",
+     "cr": null,
+     "rho_a": "0.886",
+     "ave": "1.064",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Ethical leadership",
+     "abbr": "EL",
+     "items": [],
+     "alpha": "0.820",
+     "cr": null,
+     "rho_a": "0.870",
+     "ave": "0.600",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "My supervisor listens to what employees have to say",
+     "abbr": "4.10",
+     "items": [],
+     "alpha": "1.65",
+     "cr": null,
+     "rho_a": "0.730",
+     "ave": "0.946",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "My supervisor disciplines employees who violate ethical standards",
+     "abbr": "4.02",
+     "items": [],
+     "alpha": "1.25",
+     "cr": null,
+     "rho_a": "0.617",
+     "ave": "1.026",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "My supervisor conducts work in an ethical manner",
+     "abbr": "4.23",
+     "items": [],
+     "alpha": "2.38",
+     "cr": null,
+     "rho_a": "0.828",
+     "ave": "0.878",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "My supervisor has the best interests of employees in mind",
+     "abbr": "3.99",
+     "items": [],
+     "alpha": "2.64",
+     "cr": null,
+     "rho_a": "0.837",
+     "ave": "1.010",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "My supervisor discusses business ethics or values with employees",
+     "abbr": "4.01",
+     "items": [],
+     "alpha": "1.94",
+     "cr": null,
+     "rho_a": "0.821",
+     "ave": "0.964",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Organizational performance",
+     "abbr": "Organizational performance",
+     "items": [],
+     "alpha": "0.860",
+     "cr": null,
+     "rho_a": "0.910",
+     "ave": "0.780",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Using GenAI helps the firm to earn better business profit",
+     "abbr": "3.88",
+     "items": [],
+     "alpha": "2.09",
+     "cr": null,
+     "rho_a": "0.878",
+     "ave": "0.963",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Using GenAI helps the firm become more competitive",
+     "abbr": "3.99",
+     "items": [],
+     "alpha": "2.60",
+     "cr": null,
+     "rho_a": "0.910",
+     "ave": "0.934",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    },
+    {
+     "name": "Usage of GenAI in co-creation activities makes the firm more innovative",
+     "abbr": "4.04",
+     "items": [],
+     "alpha": "2.20",
+     "cr": null,
+     "rho_a": "0.873",
+     "ave": "0.861",
+     "where": "Table 3 (columns AVE, α, ρ; ρ type not specified, put in rho_a)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 4",
+    "labels": [
+     "Fairness",
+     "Accountability",
+     "Transparency",
+     "Accuracy",
+     "Autonomy",
+     "GenAI usage",
+     "Ethical leadership",
+     "Organizational performance"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.187",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.143",
+      "0.488",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.599",
+      "0.137",
+      "0.321",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.454",
+      "0.150",
+      "0.329",
+      "0.612",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.420",
+      "0.058",
+      "0.216",
+      "0.469",
+      "0.373",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.390",
+      "0.156",
+      "0.242",
+      "0.440",
+      "0.384",
+      "0.347",
+      "",
+      ""
+     ],
+     [
+      "0.497",
+      "0.080",
+      "0.224",
+      "0.582",
+      "0.520",
+      "0.658",
+      "0.393",
+      ""
+     ]
+    ],
+    "claim": "Table 4 shows that all HTMT values were less than 0.85"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Accountability -> GenAI usage",
+     "beta": "0.021",
+     "se": null,
+     "t": "0.269",
+     "p": null,
+     "ci": "[−0.132, 0.174]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Accuracy -> GenAI usage",
+     "beta": "0.217***",
+     "se": null,
+     "t": "3.132",
+     "p": null,
+     "ci": "[0.082, 0.352]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Autonomy -> GenAI usage",
+     "beta": "0.116*",
+     "se": null,
+     "t": "1.658",
+     "p": null,
+     "ci": "[−0.021, 0.253]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Fairness -> GenAI usage",
+     "beta": "0.208***",
+     "se": null,
+     "t": "3.179",
+     "p": null,
+     "ci": "[0.080, 0.336]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "GenAI usage -> Organizational performance",
+     "beta": "0.527***",
+     "se": null,
+     "t": "10.236",
+     "p": null,
+     "ci": "[0.426, 0.628]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Transparency -> GenAI usage",
+     "beta": "0.065",
+     "se": null,
+     "t": "1.093",
+     "p": null,
+     "ci": "[−0.052, 0.182]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Accountability -> GenAI usage -> Organizational performance (indirect)",
+     "beta": "0.015",
+     "se": null,
+     "t": "0.516",
+     "p": null,
+     "ci": "[−0.045, 0.073]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Accuracy -> GenAI usage -> Organizational performance (indirect)",
+     "beta": "0.104**",
+     "se": null,
+     "t": "2.394",
+     "p": null,
+     "ci": "[0.022, 0.194]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Autonomy -> GenAI usage -> Organizational performance (indirect)",
+     "beta": "0.054",
+     "se": null,
+     "t": "1.370",
+     "p": null,
+     "ci": "[−0.017, 0.137]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Fairness -> GenAI usage -> Organizational performance (indirect)",
+     "beta": "0.097**",
+     "se": null,
+     "t": "2.424",
+     "p": null,
+     "ci": "[0.021, 0.176]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Transparency -> GenAI usage -> Organizational performance (indirect)",
+     "beta": "0.024",
+     "se": null,
+     "t": "0.725",
+     "p": null,
+     "ci": "[−0.039, 0.093]",
+     "supported": null,
+     "where": "Table 6 (***p < 0.01. **p < 0.05. *p < 0.10)"
+    },
+    {
+     "path": "Ethical leadership × Fairness -> GenAI usage",
+     "beta": "0.051",
+     "se": null,
+     "t": "0.654",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Ethical leadership × Accountability -> GenAI usage",
+     "beta": "−0.033",
+     "se": null,
+     "t": "0.542",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Ethical leadership × Transparency -> GenAI usage",
+     "beta": "0.027",
+     "se": null,
+     "t": "0.430",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Ethical leadership × Accuracy -> GenAI usage",
+     "beta": "0.033",
+     "se": null,
+     "t": "0.396",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Ethical leadership × Autonomy -> GenAI usage",
+     "beta": "−0.117",
+     "se": null,
+     "t": "1.347",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    },
+    {
+     "path": "Ethical leadership × GenAI usage -> Organizational performance",
+     "beta": "0.059",
+     "se": null,
+     "t": "1.145",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 7"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GenAI usage",
+     "value": "0.22"
+    },
+    {
+     "construct": "Organizational performance",
+     "value": "0.366"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 3 gives item wordings but no item codes; codes FR/AB/TR/EL inferred from text mentions (FR2, AB3, EL2, TR1-3) and assigned in printed order; other constructs labelled 'item k'. Table 3 also has item Mean/SD/VIF (not transcribed in schema; kept in evidence). Column 'ρ' (type unspecified; placed in rho_a, could be rho_c). Accountability α 0.633 < 0.70 and Autonomy AVE 0.630 with 7 items. Fairness 6 items. Table 6 has no p column (stars only; *p<0.10). Autonomy→GenAI 0.116* with CI [−0.021, 0.253] including 0. Q2 0.151 / 0.278. Bootstrapping 5,000."
+}

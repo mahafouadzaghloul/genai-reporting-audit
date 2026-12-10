@@ -1,0 +1,95 @@
+{
+ "rec": "252",
+ "status": "partial",
+ "source": "https://journals.aps.org/prper/abstract/10.1103/7qnc-52m6 (APS html; DOM table text + screenshot img/rec252_table2.png)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "70 participants (78%)",
+     "where": "results",
+     "quote": "as many as 70 participants (78%) report using AI in some form and context"
+    },
+    {
+     "value": "90 (27+31+32, Table I row sum)",
+     "where": "Table I",
+     "quote": "Institution: degree / certificates | 27 | 31 | 32"
+    }
+   ],
+   "software": "psych package in R",
+   "method": "other (EFA + logistic regression; correlations)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "AI pedagogical orientation (single EFA factor, 9 items)",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "text: 'Cronbach’s [math not rendered]'"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table III (usage vs factor)",
+    "labels": [
+     "Research",
+     "Teaching",
+     "Other"
+    ],
+    "matrix": [
+     [
+      "0.594"
+     ],
+     [
+      "0.558"
+     ],
+     [
+      "0.442"
+     ]
+    ],
+    "note": "single column: correlation with factor (not a matrix)"
+   },
+   "paths": [
+    {
+     "path": "AI pedagogical orientation factor -> AI use in Research (logistic)",
+     "beta": "1.61",
+     "se": "0.34",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table II (log-odds; Odds Ratio 5.00; p column not rendered)"
+    },
+    {
+     "path": "AI pedagogical orientation factor -> AI use in Teaching (logistic)",
+     "beta": "1.45",
+     "se": "0.31",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table II (log-odds; Odds Ratio 4.26; p column not rendered)"
+    },
+    {
+     "path": "AI pedagogical orientation factor -> AI use in Other (logistic)",
+     "beta": "1.03",
+     "se": "0.27",
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table II (log-odds; Odds Ratio 2.80; p column not rendered)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Inline MathML/MathJax does not render on the live page (appears blank), so N, Cronbach's alpha, McDonald's omega, factor loadings, p-values and many r values in text are unreadable; status partial. Table II beta header is math (blank). Factor explains 55% variance. Table V: code correlations with factor (Practice 0.467/0.554, Epistemic 0.222/0.232, Affective 0.103/[blank], Structural 0.080/0.070). Not a TAM/SEM study."
+}

@@ -1,0 +1,223 @@
+{
+ "rec": "1076",
+ "status": "ok",
+ "source": "https://journals.sagepub.com/doi/10.1177/13654802261434283 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "302",
+     "where": "abstract / table captions",
+     "quote": "collecting data from 302 Israeli school leaders in primary and secondary schools"
+    }
+   ],
+   "software": "PROCESS macro for SPSS (Model 1; Hayes, 2018)",
+   "method": "regression (moderation, PROCESS Model 1)",
+   "cmb_assessed": true,
+   "cmb_how": "Harman’s single-factor test (largest factor 23.98%)",
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Innovation culture",
+     "abbr": "IC",
+     "items": [],
+     "alpha": ".78",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text"
+    },
+    {
+     "name": "Openness to experience",
+     "abbr": "OE",
+     "items": [],
+     "alpha": ".47",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Measures text (2-item subscale, e.g. 'I have few artistic interests' (R), 'I have an active imagination.')"
+    },
+    {
+     "name": "Integration of GenAI in school leadership work",
+     "abbr": "GenAI",
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "count of tasks used (yes/no) — no reliability"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 1",
+    "labels": [
+     "Integration of GenAI in school leadership work",
+     "Openness to experience",
+     "Innovation culture",
+     "Gender (1-male, 2-female)",
+     "Teaching experience",
+     "Number of teachers in the team managed",
+     "School level (1-primary, 2-secondary)"
+    ],
+    "matrix": [
+     [
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.167*",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.130*",
+      "0.006",
+      "–",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.133*",
+      "0.124*",
+      "0.121*",
+      "–",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.083",
+      "−0.043",
+      "0.139*",
+      "0.061",
+      "–",
+      "",
+      ""
+     ],
+     [
+      "0.003",
+      "−0.124*",
+      "−0.082",
+      "−0.024",
+      "0.157**",
+      "–",
+      ""
+     ],
+     [
+      "−0.126*",
+      "−0.132*",
+      "0.021",
+      "−0.152**",
+      "0.098",
+      "0.053",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; N = 302; Mean/SD: GenAI 8.113/6.010, OE 3.548/0.864, IC 3.200/0.865"
+   },
+   "paths": [
+    {
+     "path": "Constant",
+     "beta": "6.1295",
+     "se": "2.016",
+     "t": "3.0405",
+     "p": "0.0026***",
+     "ci": "[2.162, 10.097]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Gender -> GenAI integration",
+     "beta": "1.9005",
+     "se": "0.8699",
+     "t": "2.1847",
+     "p": "0.0297*",
+     "ci": "[0.1885, 3.6126]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "School level -> GenAI integration",
+     "beta": "−0.9629",
+     "se": "0.6775",
+     "t": "−1.4212",
+     "p": "0.1563",
+     "ci": "[−2.2963, 0.3705]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Openness to experience -> GenAI integration",
+     "beta": "1.0406",
+     "se": "0.3907",
+     "t": "2.6636",
+     "p": "0.0082***",
+     "ci": "[0.2718, 1.8095]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Innovation culture -> GenAI integration",
+     "beta": "−1.1537",
+     "se": "0.3914",
+     "t": "−2.9479",
+     "p": "0.0035***",
+     "ci": "[−1.924, −0.3835]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Openness × Innovation culture -> GenAI integration",
+     "beta": "1.1803",
+     "se": "0.4224",
+     "t": "2.7946",
+     "p": "0.0055***",
+     "ci": "[0.3491, 2.0115]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Conditional effect of Openness at Innovation culture −1SD",
+     "beta": "0.0183",
+     "se": "0.5268",
+     "t": "0.0348",
+     "p": "0.9722",
+     "ci": "[−1.0184, 1.0551]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    },
+    {
+     "path": "Conditional effect of Openness at Innovation culture +1SD",
+     "beta": "2.0629",
+     "se": "0.5435",
+     "t": "3.7956",
+     "p": "0.0002***",
+     "ci": "[0.9933, 3.1325]",
+     "supported": null,
+     "where": "Table 2 PROCESS Model 1 (unstandardized coefficient; Sig. column)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Integration of GenAI",
+     "value": "0.093% (as printed: 'Model (R2 = 0.093%)'); F(5, 295) = 6.06"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression/moderation study. R2 printed as '0.093%' (likely 0.093 = 9.3%). Sig. values with *** for p=.0082/.0055/.0035 (i.e. <.01 marked ***) — star convention inconsistent. Openness alpha .47 (2 items). DV is a task count (Appendix list; not transcribed). Innovation culture negatively related to GenAI integration. Worklist status 'no codeable constructs'."
+}

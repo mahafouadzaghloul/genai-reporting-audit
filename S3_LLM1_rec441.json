@@ -1,0 +1,196 @@
+{
+ "rec": "441",
+ "status": "ok",
+ "source": "https://e-flt.nus.edu.sg/wp-content/uploads/nguyen-2.pdf (PDF viewer, no text layer; transcribed from screenshots; img/rec441_table2.png, img/rec441_p85_data_analysis.png)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "188",
+     "where": "Table 2 title; 3.2 Participants",
+     "quote": "Correlation Matrix and Regression Results for ChatGPT Integration Predictors (N = 188)"
+    },
+    {
+     "value": "F(5, 182)",
+     "where": "4.2 text",
+     "quote": "R² = .583, F(5, 182) = 50.73, p < .001"
+    }
+   ],
+   "software": "SPSS version 27.0",
+   "method": "regression (multiple regression + Pearson correlations)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "content feedback quality",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "organization feedback quality",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "language feedback quality",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "perceived usefulness",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "perceived ease of use",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "institutional support",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "facilitating conditions",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    },
+    {
+     "name": "behavioural intention",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3 Instruments: 'α ranging from .85 to .92' (no per-construct values)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 2 (p. 86)",
+    "labels": [
+     "1. Perceived Usefulness",
+     "2. Institutional Support",
+     "3. Perceived Ease of Use",
+     "4. Facilitating Conditions"
+    ],
+    "matrix": [
+     [
+      "---",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".52***",
+      "---",
+      "",
+      ""
+     ],
+     [
+      ".38***",
+      ".31***",
+      "---",
+      ""
+     ],
+     [
+      ".29***",
+      ".41***",
+      ".35***",
+      "---"
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal '---'; behavioural intention not in matrix"
+   },
+   "paths": [
+    {
+     "path": "Perceived Usefulness -> Behavioural intention",
+     "beta": ".47***",
+     "se": null,
+     "t": "7.23",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (p. 86); DV behavioural intention / integration willingness"
+    },
+    {
+     "path": "Institutional Support -> Behavioural intention",
+     "beta": ".34***",
+     "se": null,
+     "t": "5.18",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (p. 86); DV behavioural intention / integration willingness"
+    },
+    {
+     "path": "Perceived Ease of Use -> Behavioural intention",
+     "beta": ".23**",
+     "se": null,
+     "t": "3.44",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (p. 86); DV behavioural intention / integration willingness"
+    },
+    {
+     "path": "Facilitating Conditions -> Behavioural intention",
+     "beta": ".19*",
+     "se": null,
+     "t": "2.67",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (p. 86); DV behavioural intention / integration willingness"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "behavioural intention",
+     "value": ".583"
+    }
+   ]
+  }
+ ],
+ "notes": "PDF has no text layer; values transcribed from zoomed screenshots (clear print). F(5, 182) implies 5 predictors, but Table 2 lists only 4 (text says controlling for demographic variables) - df/predictor mismatch noted. Table 2 p-values only as stars. 27 items across 8 constructs; only alpha range .85-.92 reported. Participants/instrument details per p. 83-84 (not re-zoomed this session)."
+}

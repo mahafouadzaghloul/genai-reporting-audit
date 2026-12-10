@@ -1,0 +1,333 @@
+{
+ "rec": "36",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1730508/full (html; tables read via DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "747",
+     "where": "Table 1 / results",
+     "quote": "Table 1 summarizes the full analytical sample (N = 747)."
+    },
+    {
+     "value": "424",
+     "where": "method 2.5",
+     "quote": "restricted to participants with at least minimal knowledge of ChatGPT (n = 424)"
+    },
+    {
+     "value": "218–230",
+     "where": "method 2.5",
+     "quote": "smaller complete-case subsets (n = 218–230, depending on the model)"
+    }
+   ],
+   "software": "Python 3.13 using pandas 2.2.3 and statsmodels 0.14.6",
+   "method": "regression (adjusted linear regression with HC3 SE; binary logistic regression)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Ethics domain (ethical acceptance score)",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "revising the language of a scientific manuscript",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "writing text within a scientific manuscript",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "serving as the sole information source for clinical practice",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "method (instrument); no reliability reported"
+    },
+    {
+     "name": "Perceived-risk domain",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": "whether AI could replace the respondent's job in the future",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "whether ChatGPT or similar technologies would play a more important role in the respondent's work",
+       "loading": null
+      },
+      {
+       "code": null,
+       "wording": "whether using AI like ChatGPT in clinical practice raises ethical concerns",
+       "loading": null
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "method (instrument); no reliability reported"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "6–10 years vs ≤5 years -> Perceived risk score",
+     "beta": "−0.01",
+     "se": null,
+     "t": null,
+     "p": "0.935",
+     "ci": "−0.38 to 0.35",
+     "supported": null,
+     "where": "Table 4 (adjusted linear regression; Adj R2 0.028, max VIF 2.05, N 225)"
+    },
+    {
+     "path": ">10 years vs ≤5 years -> Perceived risk score",
+     "beta": "−0.34",
+     "se": null,
+     "t": null,
+     "p": "0.021",
+     "ci": "−0.63 to −0.05",
+     "supported": null,
+     "where": "Table 4 (adjusted linear regression; Adj R2 0.028, max VIF 2.05, N 225)"
+    },
+    {
+     "path": "6–10 years vs ≤5 years -> Ethical acceptance score",
+     "beta": "−0.21",
+     "se": null,
+     "t": null,
+     "p": "0.115",
+     "ci": "−0.48 to 0.05",
+     "supported": null,
+     "where": "Table 4 (adjusted linear regression; Adj R2 0.004, max VIF 1.85, N 395)"
+    },
+    {
+     "path": ">10 years vs ≤5 years -> Ethical acceptance score",
+     "beta": "−0.27",
+     "se": null,
+     "t": null,
+     "p": "0.015",
+     "ci": "−0.49 to −0.05",
+     "supported": null,
+     "where": "Table 4 (adjusted linear regression; Adj R2 0.004, max VIF 1.85, N 395)"
+    },
+    {
+     "path": "Knowledge score -> ChatGPT makes my job easier",
+     "beta": "0.02",
+     "se": null,
+     "t": null,
+     "p": "0.827",
+     "ci": "−0.16 to 0.19",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.023, max VIF 2.23, N 224)"
+    },
+    {
+     "path": "Knowledge score -> ChatGPT can be beneficial in healthcare settings",
+     "beta": "0.18",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.09 to 0.27",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.048, max VIF 2.14, N 394)"
+    },
+    {
+     "path": "Knowledge score -> ChatGPT provides trustworthy healthcare information or guidance",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": "0.049",
+     "ci": "0.00 to 0.23",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.050, max VIF 2.15, N 389)"
+    },
+    {
+     "path": "Knowledge score -> ChatGPT is useful for specific medical questions",
+     "beta": "0.12",
+     "se": null,
+     "t": null,
+     "p": "0.033",
+     "ci": "0.01 to 0.23",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.013, max VIF 2.14, N 391)"
+    },
+    {
+     "path": "Knowledge score -> ChatGPT is useful for searching medical literature",
+     "beta": "0.03",
+     "se": null,
+     "t": null,
+     "p": "0.613",
+     "ci": "−0.09 to 0.15",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.010, max VIF 2.13, N 387)"
+    },
+    {
+     "path": "Perceived risk score -> ChatGPT makes my job easier",
+     "beta": "0.50",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.33 to 0.68",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.139, max VIF 2.25, N 224)"
+    },
+    {
+     "path": "Perceived risk score -> ChatGPT can be beneficial in healthcare settings",
+     "beta": "0.08",
+     "se": null,
+     "t": null,
+     "p": "0.430",
+     "ci": "−0.11 to 0.26",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.054, max VIF 2.26, N 225)"
+    },
+    {
+     "path": "Perceived risk score -> ChatGPT provides trustworthy healthcare information or guidance",
+     "beta": "0.15",
+     "se": null,
+     "t": null,
+     "p": "0.125",
+     "ci": "−0.04 to 0.34",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.043, max VIF 2.25, N 222)"
+    },
+    {
+     "path": "Perceived risk score -> ChatGPT is useful for specific medical questions",
+     "beta": "0.19",
+     "se": null,
+     "t": null,
+     "p": "0.051",
+     "ci": "−0.00 to 0.38",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.021, max VIF 2.26, N 225)"
+    },
+    {
+     "path": "Perceived risk score -> ChatGPT is useful for searching medical literature",
+     "beta": "0.19",
+     "se": null,
+     "t": null,
+     "p": "0.049",
+     "ci": "0.00 to 0.38",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.046, max VIF 2.25, N 222)"
+    },
+    {
+     "path": "Ethical acceptance score -> ChatGPT makes my job easier",
+     "beta": "0.49",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.28 to 0.70",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.124, max VIF 2.25, N 224)"
+    },
+    {
+     "path": "Ethical acceptance score -> ChatGPT can be beneficial in healthcare settings",
+     "beta": "0.30",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.19 to 0.41",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.087, max VIF 2.15, N 394)"
+    },
+    {
+     "path": "Ethical acceptance score -> ChatGPT provides trustworthy healthcare information or guidance",
+     "beta": "0.32",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.20 to 0.44",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.104, max VIF 2.16, N 389)"
+    },
+    {
+     "path": "Ethical acceptance score -> ChatGPT is useful for specific medical questions",
+     "beta": "0.30",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.17 to 0.42",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.058, max VIF 2.16, N 391)"
+    },
+    {
+     "path": "Ethical acceptance score -> ChatGPT is useful for searching medical literature",
+     "beta": "0.26",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "0.13 to 0.39",
+     "supported": null,
+     "where": "Table 5 (adjusted linear regression, Adjusted β; Adj R2 0.051, max VIF 2.15, N 387)"
+    },
+    {
+     "path": "ChatGPT makes my job easier -> intention to use ChatGPT at least weekly (logistic)",
+     "beta": "OR 1.62",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "1.26 to 2.09",
+     "supported": null,
+     "where": "Table 6 (adjusted binary logistic, Adjusted OR; Nagelkerke R2 0.131, N 224)"
+    },
+    {
+     "path": "ChatGPT can be beneficial in healthcare settings -> intention to use ChatGPT at least weekly (logistic)",
+     "beta": "OR 1.95",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "1.39 to 2.76",
+     "supported": null,
+     "where": "Table 6 (adjusted binary logistic, Adjusted OR; Nagelkerke R2 0.131, N 230)"
+    },
+    {
+     "path": "ChatGPT provides trustworthy healthcare information or guidance -> intention to use ChatGPT at least weekly (logistic)",
+     "beta": "OR 1.56",
+     "se": null,
+     "t": null,
+     "p": "0.002",
+     "ci": "1.18 to 2.06",
+     "supported": null,
+     "where": "Table 6 (adjusted binary logistic, Adjusted OR; Nagelkerke R2 0.094, N 227)"
+    },
+    {
+     "path": "ChatGPT is useful for specific medical questions -> intention to use ChatGPT at least weekly (logistic)",
+     "beta": "OR 1.97",
+     "se": null,
+     "t": null,
+     "p": "<0.001",
+     "ci": "1.46 to 2.65",
+     "supported": null,
+     "where": "Table 6 (adjusted binary logistic, Adjusted OR; Nagelkerke R2 0.161, N 230)"
+    },
+    {
+     "path": "ChatGPT is useful for searching medical literature -> intention to use ChatGPT at least weekly (logistic)",
+     "beta": "OR 1.52",
+     "se": null,
+     "t": null,
+     "p": "0.001",
+     "ci": "1.18 to 1.97",
+     "supported": null,
+     "where": "Table 6 (adjusted binary logistic, Adjusted OR; Nagelkerke R2 0.099, N 227)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "No measurement model, reliability or correlation matrix. Single-item attitude outcomes; composite scores for knowledge/risk/ethics. Live article now has 6 tables (earlier evidence said 2). Item wordings paraphrased-as-printed from method text describing domains. R2 per model in 'where'."
+}

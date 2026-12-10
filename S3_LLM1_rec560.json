@@ -1,0 +1,250 @@
+{
+ "rec": "560",
+ "status": "ok",
+ "source": "https://learning-gate.com/index.php/2576-8484/article/view/5933/2131 (OJS pdf.js viewer; text layer extracted via pdf.js getTextContent; screenshot img/rec560_tables2_3.png)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "327",
+     "where": "3.1 Participants",
+     "quote": "This study conducted an online survey with 327 designers in Korea"
+    }
+   ],
+   "software": null,
+   "method": "regression (multiple and stepwise/hierarchical regression)",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "personal innovativeness",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "self-efficacy",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "enjoyment",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "service quality",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "perceived usefulness",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "perceived ease of use",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    },
+    {
+     "name": "intention to continue use",
+     "abbr": null,
+     "items": [],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "3.3: 'Cronbach’s alpha coefficients for all scales exceeded 0.7' (no values)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Personal Innovativeness -> Ease of use",
+     "beta": "0.201",
+     "se": null,
+     "t": "4.349",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H2: Personal Innovativeness -> Usefulness",
+     "beta": "0.037",
+     "se": null,
+     "t": "0.757",
+     "p": "0.449",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H3: Self-efficacy -> Ease of use",
+     "beta": "0.373",
+     "se": null,
+     "t": "7.203",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H4: Self-efficacy -> Usefulness",
+     "beta": "0.151",
+     "se": null,
+     "t": "2.753",
+     "p": "0.006",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H5: Enjoyment -> Ease of use",
+     "beta": "0.022",
+     "se": null,
+     "t": "0.435",
+     "p": "0.664",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H6: Enjoyment -> Usefulness",
+     "beta": "0.240",
+     "se": null,
+     "t": "4.568",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H7: Service Quality -> Ease of use",
+     "beta": "0.364",
+     "se": null,
+     "t": "8.010",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H8: Service Quality -> Usefulness",
+     "beta": "0.495",
+     "se": null,
+     "t": "10.280",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (multiple regression)"
+    },
+    {
+     "path": "H9 (Model 1): Perceived Usefulness -> Continued use intention",
+     "beta": "0.418",
+     "se": null,
+     "t": "7.085",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention); Model 1 ΔR2 0.459, F 137.562, p 0.000"
+    },
+    {
+     "path": "H10 (Model 1): Perceived Ease of Use -> Continued use intention",
+     "beta": "0.312",
+     "se": null,
+     "t": "5.289",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention)"
+    },
+    {
+     "path": "Model 2: Personal Innovativeness -> Continued use intention",
+     "beta": "0.051",
+     "se": null,
+     "t": "0.863",
+     "p": "0.389",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention); Model 2 ΔR2 0.121, F 23.067, p 0.000"
+    },
+    {
+     "path": "Model 2: Self-Efficacy -> Continued use intention",
+     "beta": "0.117",
+     "se": null,
+     "t": "1.676",
+     "p": "0.095",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention)"
+    },
+    {
+     "path": "Model 2: Enjoyment -> Continued use intention",
+     "beta": "0.474",
+     "se": null,
+     "t": "7.420",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention)"
+    },
+    {
+     "path": "Model 2: Perceived Service Quality -> Continued use intention",
+     "beta": "-0.054",
+     "se": null,
+     "t": "-0.790",
+     "p": "0.430",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 (stepwise regression, DV continued use intention)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Ease of use",
+     "value": "0.728"
+    },
+    {
+     "construct": "Usefulness",
+     "value": "0.695"
+    }
+   ]
+  }
+ ],
+ "notes": "Text layer splits numbers (e.g. '0 | .201') - reassembled; cross-checked against screenshot. Table 2 Model row: 'R2 = 0.728 (F=215.40, p<0.001)' for Ease of use and 'R2 = 0.695 (F=183.03, p<0.001)' printed twice (also under usefulness t/p columns). Text claims H1,3,4,6,7,8 supported and H2,H5 not; but 'ease of use directly influences perceived usefulness' claimed in discussion with no such test reported. Discussion says enjoyment enhances ease of use though Table 2 Enjoyment -> Ease of use p 0.664. Table 1 age counts 140+152+50+2 = 344 ≠ 327 (percentages sum ~100); work-experience categories '3~4 yrs' and '3~5 yrs' overlap. No software, no item text, no alpha values, no CMB."
+}

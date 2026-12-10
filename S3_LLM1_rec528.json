@@ -1,0 +1,465 @@
+{
+ "rec": "528",
+ "status": "ok",
+ "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1758074/full (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "365",
+     "where": "2.2 procedure",
+     "quote": "leaving 365 valid responses for the final analysis (Table 1)"
+    },
+    {
+     "value": "368",
+     "where": "Table 2 caption",
+     "quote": "Descriptive statistics correlation coefficient matrix (N = 368)"
+    }
+   ],
+   "software": "SPSS 26 and AMOS 26",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Intrinsic value",
+     "abbr": "Intrinsic",
+     "items": [
+      {
+       "code": "Intrinsic_Item1",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "Intrinsic_Item2",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "Intrinsic_Item3",
+       "wording": null,
+       "loading": "0.66"
+      },
+      {
+       "code": "Intrinsic_Item4",
+       "wording": null,
+       "loading": "0.70"
+      },
+      {
+       "code": "Intrinsic_Item5",
+       "wording": null,
+       "loading": "0.70"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.83",
+     "rho_a": null,
+     "ave": "0.50",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    },
+    {
+     "name": "Utility value",
+     "abbr": "Utility",
+     "items": [
+      {
+       "code": "Utility_Item1",
+       "wording": null,
+       "loading": "0.71"
+      },
+      {
+       "code": "Utility_Item2",
+       "wording": null,
+       "loading": "0.76"
+      },
+      {
+       "code": "Utility_Item3",
+       "wording": null,
+       "loading": "0.75"
+      },
+      {
+       "code": "Utility_Item4",
+       "wording": null,
+       "loading": "0.78"
+      },
+      {
+       "code": "Utility_Item5",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "Utility_Item6",
+       "wording": null,
+       "loading": "0.77"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.56",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    },
+    {
+     "name": "Attainment value",
+     "abbr": "Attainment",
+     "items": [
+      {
+       "code": "Attainment_Item1",
+       "wording": null,
+       "loading": "0.65"
+      },
+      {
+       "code": "Attainment_Item2",
+       "wording": null,
+       "loading": "0.75"
+      },
+      {
+       "code": "Attainment_Item3",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "Attainment_Item4",
+       "wording": null,
+       "loading": "0.72"
+      },
+      {
+       "code": "Attainment_Item5",
+       "wording": null,
+       "loading": "0.72"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.51",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    },
+    {
+     "name": "Gen AI cost",
+     "abbr": "Cost",
+     "items": [
+      {
+       "code": "Cost_Item1",
+       "wording": null,
+       "loading": "0.70"
+      },
+      {
+       "code": "Cost_Item2",
+       "wording": null,
+       "loading": "0.70"
+      },
+      {
+       "code": "Cost_Item3",
+       "wording": null,
+       "loading": "0.69"
+      },
+      {
+       "code": "Cost_Item4",
+       "wording": null,
+       "loading": "0.67"
+      },
+      {
+       "code": "Cost_Item5",
+       "wording": null,
+       "loading": "0.70"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.81",
+     "rho_a": null,
+     "ave": "0.47",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    },
+    {
+     "name": "Gen AI self-efficacy",
+     "abbr": "Efficacy",
+     "items": [
+      {
+       "code": "Efficacy_Item1",
+       "wording": null,
+       "loading": "0.69"
+      },
+      {
+       "code": "Efficacy_Item2",
+       "wording": null,
+       "loading": "0.66"
+      },
+      {
+       "code": "Efficacy_Item3",
+       "wording": null,
+       "loading": "0.57"
+      },
+      {
+       "code": "Efficacy_Item4",
+       "wording": null,
+       "loading": "0.67"
+      },
+      {
+       "code": "Efficacy_Item5",
+       "wording": null,
+       "loading": "0.64"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.78",
+     "rho_a": null,
+     "ave": "0.42",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    },
+    {
+     "name": "Gen AI behavioral intention",
+     "abbr": "Intention",
+     "items": [
+      {
+       "code": "Intention_Item1",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "Intention_Item2",
+       "wording": null,
+       "loading": "0.77"
+      },
+      {
+       "code": "Intention_Item3",
+       "wording": null,
+       "loading": "0.75"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.80",
+     "rho_a": null,
+     "ave": "0.57",
+     "where": "Table 3 (Psychometric properties); see notes on column order"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 2 (Descriptive statistics correlation coefficient matrix (N = 368)); note: diagonal = square root of AVE",
+    "labels": [
+     "1. Intrinsic value",
+     "2. Utility value",
+     "3. Attainment value",
+     "4. Gen AI cost",
+     "5. Gen AI self-efficacy",
+     "6. Gen AI behavioral intention",
+     "7. Frequency of Gen AI usage"
+    ],
+    "matrix": [
+     [
+      "0.71",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.49",
+      "0.75",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.52",
+      "0.55",
+      "0.71",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.40",
+      "−0.43",
+      "−0.45",
+      "0.69",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.57",
+      "0.53",
+      "0.60",
+      "−0.45",
+      "0.65",
+      "",
+      ""
+     ],
+     [
+      "0.47",
+      "0.51",
+      "0.51",
+      "0.34",
+      "0.52",
+      "0.75",
+      ""
+     ],
+     [
+      "0.06",
+      "0.09",
+      "0.14",
+      "−0.39",
+      "0.19",
+      "0.05",
+      "–"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As presented in Table 3, the square root of the AVE for each construct (bold values on the diagonal, ranging from 0.65 to 0.75) exceeded the highest correlation between that construct and any oth[er]"
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Intrinsic value -> Gen AI behavioral intention",
+     "beta": "0.16",
+     "se": "0.08",
+     "t": "1.92",
+     "p": "0.06",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H1: Utility value -> Gen AI behavioral intention",
+     "beta": "0.23",
+     "se": "0.07",
+     "t": "2.97",
+     "p": "0.00",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H1: Attainment value -> Gen AI behavioral intention",
+     "beta": "0.14",
+     "se": "0.09",
+     "t": "1.59",
+     "p": "0.11",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H1: Intrinsic value -> Gen AI usage frequency",
+     "beta": "−0.17",
+     "se": "0.19",
+     "t": "−1.85",
+     "p": "0.07",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H1: Utility value -> Gen AI usage frequency",
+     "beta": "−0.04",
+     "se": "0.17",
+     "t": "−0.54",
+     "p": "0.59",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H1: Attainment value -> Gen AI usage frequency",
+     "beta": "0.10",
+     "se": "0.21",
+     "t": "1.03",
+     "p": "0.30",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H2: Perceived cost -> Gen AI behavioral intention",
+     "beta": "−0.14",
+     "se": "0.06",
+     "t": "−2.17",
+     "p": "0.03",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H2: Perceived cost -> Gen AI usage frequency",
+     "beta": "0.03",
+     "se": "0.15",
+     "t": "0.46",
+     "p": "0.64",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H3: Self-efficacy -> Gen AI behavioral intention",
+     "beta": "0.25",
+     "se": "0.09",
+     "t": "2.50",
+     "p": "0.01",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "H3: Self-efficacy -> Gen AI usage frequency",
+     "beta": "0.21",
+     "se": "0.209",
+     "t": "1.980",
+     "p": "0.05",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "Cov: Sex -> Gen AI behavioral intention",
+     "beta": "0.08",
+     "se": "0.12",
+     "t": "1.58",
+     "p": "0.12",
+     "ci": null,
+     "supported": "–",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "Cov: Sex -> Gen AI usage frequency",
+     "beta": "0.09",
+     "se": "0.29",
+     "t": "1.72",
+     "p": "0.09",
+     "ci": null,
+     "supported": "–",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "Cov: Teaching experience -> Gen AI behavioral intention",
+     "beta": "0.12",
+     "se": "0.06",
+     "t": "1.99",
+     "p": "0.05",
+     "ci": null,
+     "supported": "–",
+     "where": "Table 4 (Structural model path coefficients)"
+    },
+    {
+     "path": "Cov: Teaching experience -> Gen AI usage frequency",
+     "beta": "−0.67",
+     "se": "0.14",
+     "t": "−4.71",
+     "p": "0.00",
+     "ci": null,
+     "supported": "–",
+     "where": "Table 4 (Structural model path coefficients)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Table numbering: DOM table order Table1 demographics, Table2 correlations/sqrtAVE, Table3 psychometrics, Table4 paths. Table 3 header order is 'Cronbach α | AVE | CR', but for the first five constructs the third value matches AVE (text: AVE Cost 0.47, Self-Efficacy 0.42; consistent with sqrtAVE diag) - so recorded as alpha, CR, AVE in printed positional order 1,2,3 for those five; for behavioral intention printed '0.83 | 0.57 | 0.80' recorded as alpha 0.83, AVE 0.57, CR 0.80 (sqrt .57≈.75 diag). Column-order inconsistency in source. N = 365 valid responses vs N = 368 in Table 2 caption. Cost–BI correlation printed +0.34 while cost negatively correlates with all others and path is −0.14 - possible sign error. Teaching-experience categories sum to 365; academic title sums to 305. Table 4 p printed '0.00'. R2 only in Figure 2 (image, not transcribed). No CMB found. Item wordings not in tables."
+}

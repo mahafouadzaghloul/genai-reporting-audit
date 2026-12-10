@@ -1,0 +1,348 @@
+{
+ "rec": "997",
+ "status": "ok",
+ "source": "https://www.mdpi.com/2076-3417/14/16/6902 (html; DOM table text)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "184",
+     "where": "3.x / Table 1",
+     "quote": "Out of these, 14 were invalid, resulting in 184 valid responses."
+    },
+    {
+     "value": "92",
+     "where": "3.1 sample description",
+     "quote": "the final 92 valid samples were characterized as follows: (1) gender distribution: 120 females (34.8%) and 64 mal[es]"
+    }
+   ],
+   "software": "SPSS Statistics 24.0; SPSS AMOS 21.0",
+   "method": "CB-SEM",
+   "cmb_assessed": false,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": "Using Midjourney makes my work more convenient.",
+       "loading": "0.960"
+      },
+      {
+       "code": "PU2",
+       "wording": "Using Midjourney allows me to get some useful information.",
+       "loading": "0.962"
+      },
+      {
+       "code": "PU3",
+       "wording": "Using Midjourney enriches my life and work.",
+       "loading": "0.953"
+      }
+     ],
+     "alpha": "0.978",
+     "cr": "0.9712",
+     "rho_a": null,
+     "ave": "0.9184",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": "I think the operation of the Midjourney is simple.",
+       "loading": "0.954"
+      },
+      {
+       "code": "PEOU2",
+       "wording": "I think learning to use Midjourney is easy.",
+       "loading": "0.973"
+      },
+      {
+       "code": "PEOU3",
+       "wording": "I find it easy to use Midjourney.",
+       "loading": "0.974"
+      }
+     ],
+     "alpha": "0.988",
+     "cr": "0.9774",
+     "rho_a": null,
+     "ave": "0.9352",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Trust",
+     "abbr": "TRU",
+     "items": [
+      {
+       "code": "TRU1",
+       "wording": "AIGC is trustworthy.",
+       "loading": "0.924"
+      },
+      {
+       "code": "TRU2",
+       "wording": "AIGC values the interests of designers.",
+       "loading": "0.968"
+      },
+      {
+       "code": "TRU3",
+       "wording": "AIGC is safer and more reliable than other design tools.",
+       "loading": "0.912"
+      }
+     ],
+     "alpha": "0.954",
+     "cr": "0.9542",
+     "rho_a": null,
+     "ave": "0.8742",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": "I am interested in using AIGC.",
+       "loading": "0.961"
+      },
+      {
+       "code": "BI2",
+       "wording": "I am willing to learn and use more features developed by AIGC.",
+       "loading": "0.793"
+      },
+      {
+       "code": "BI3",
+       "wording": "I am willing to increase the frequency of using AIGC",
+       "loading": "0.868"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.9083",
+     "rho_a": null,
+     "ave": "0.7686",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Emotional risk",
+     "abbr": "ER",
+     "items": [
+      {
+       "code": "ER 1",
+       "wording": "AIGC is a new type of product, and using it creates unnecessary tension.",
+       "loading": "0.662"
+      },
+      {
+       "code": "ER 2",
+       "wording": "Feeling uncomfortable when using AIGC.",
+       "loading": "0.711"
+      },
+      {
+       "code": "ER 3",
+       "wording": "Psychological stress if financial loss occurs.",
+       "loading": "0.899"
+      },
+      {
+       "code": "ER 4",
+       "wording": "When using AIGC, my personal information may be disclosed.",
+       "loading": "0.508"
+      }
+     ],
+     "alpha": "0.748",
+     "cr": "0.7952",
+     "rho_a": null,
+     "ave": "0.5025",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Subjective norm",
+     "abbr": "SN",
+     "items": [
+      {
+       "code": "SN1",
+       "wording": "My customers thinks I should use Midjourney.",
+       "loading": "0.650"
+      },
+      {
+       "code": "SN2",
+       "wording": "My teachers & friends think I should use Midjourney.",
+       "loading": "0.567"
+      },
+      {
+       "code": "SN3",
+       "wording": "My friends and colleagues think I should use Midjourney.",
+       "loading": "0.753"
+      }
+     ],
+     "alpha": "0.705",
+     "cr": "0.7975",
+     "rho_a": null,
+     "ave": "0.5012",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    },
+    {
+     "name": "Functional risk",
+     "abbr": "FR",
+     "items": [
+      {
+       "code": "FR1",
+       "wording": "AIGC protects user information security.",
+       "loading": "0.746"
+      },
+      {
+       "code": "FR 2",
+       "wording": "AIGC authenticates the user’s identity.",
+       "loading": "0.439"
+      },
+      {
+       "code": "FR 3",
+       "wording": "AIGC can ensure that information is transmitted without being tampered with or lost.",
+       "loading": "0.783"
+      },
+      {
+       "code": "FR 4",
+       "wording": "If I use AIGC, my customers, teachers, friends and colleagues may think negatively about my behaviour.",
+       "loading": "0.802"
+      }
+     ],
+     "alpha": "0.806",
+     "cr": "0.7937",
+     "rho_a": null,
+     "ave": "0.5014",
+     "where": "Table 3 loadings/alpha/CR/AVE (cells with <br>-separated values); wording Table 2"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: TRU -> BI",
+     "beta": "0.118",
+     "se": null,
+     "t": "7.294",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2a: FR -> TRU",
+     "beta": "0.138",
+     "se": null,
+     "t": "2.781",
+     "p": "0.047",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2b: ER -> TRU",
+     "beta": "0.201",
+     "se": null,
+     "t": "0.019",
+     "p": "0.985",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3: PU -> TRU",
+     "beta": "0.120",
+     "se": null,
+     "t": "2.675",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H4: PEOU -> TRU",
+     "beta": "0.097",
+     "se": null,
+     "t": "−1.172",
+     "p": "0.241",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5: SN -> TRU",
+     "beta": "0.099",
+     "se": null,
+     "t": "1.717",
+     "p": "0.086",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H6a: PU -> FR",
+     "beta": "0.111",
+     "se": null,
+     "t": "1.005",
+     "p": "0.315",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H6b: PU -> ER",
+     "beta": "0.110",
+     "se": null,
+     "t": "3.456",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H7a: PEOU -> FR",
+     "beta": "0.100",
+     "se": null,
+     "t": "4.863",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H7b: PEOU -> ER",
+     "beta": "0.080",
+     "se": null,
+     "t": "−0.289",
+     "p": "0.772",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H8a: SN -> FR",
+     "beta": "0.122",
+     "se": null,
+     "t": "1.101",
+     "p": "0.271",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H8b: SN -> ER",
+     "beta": "0.116",
+     "se": null,
+     "t": "0.889",
+     "p": "0.374",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Table 5 'β' column values (0.080-0.201) look like standard errors: all positive while t is negative for H4/H7b; β=0.201 with t=0.019 (H2b). H3 p=0.007 labelled Unsupported; H2a t=2.781 p=0.047 inconsistent (t 2.78 -> p≈.005). Column 'CR (Critical Ration)' actually composite reliability values. FR2 loading 0.439, ER4 0.508, SN2 0.567. Sample text contradiction: '92 valid samples' then '120 females (34.8%) and 64 males' (120+64=184; 120/184=65.2% not 34.8%). FR4 wording is a social-risk item. No discriminant validity, CMB, or R2 found. Worklist status 'not eligible'."
+}

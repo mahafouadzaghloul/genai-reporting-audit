@@ -1,0 +1,273 @@
+{
+ "rec": "1085",
+ "status": "ok",
+ "source": "https://link.springer.com/article/10.1186/s43093-026-00940-4 (html; /tables/N fetched in-page)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "315",
+     "where": "method",
+     "quote": "Survey responses from 315 people were collected for analysis"
+    }
+   ],
+   "software": "SPSS and Hayes PROCESS Macro",
+   "method": "regression (OLS + PROCESS moderation)",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "Innovation attitude",
+     "abbr": "IA",
+     "items": [],
+     "alpha": ".799",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (5 items)"
+    },
+    {
+     "name": "Peer influence",
+     "abbr": "PI",
+     "items": [],
+     "alpha": ".812",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (4 items)"
+    },
+    {
+     "name": "Task-Technology Fit",
+     "abbr": "TTF",
+     "items": [],
+     "alpha": ".837",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (4 items)"
+    },
+    {
+     "name": "Employee upskilling",
+     "abbr": "EU",
+     "items": [],
+     "alpha": ".714",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (5 items)"
+    },
+    {
+     "name": "Project success",
+     "abbr": "PS",
+     "items": [],
+     "alpha": ".869",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 2 (8 items)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 3",
+    "labels": [
+     "IA",
+     "PI",
+     "TTF",
+     "EU",
+     "PS"
+    ],
+    "matrix": [
+     [
+      "1",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".200**",
+      "1",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".307**",
+      ".862**",
+      "1",
+      "",
+      ""
+     ],
+     [
+      "− .009",
+      ".130*",
+      ".115*",
+      "1",
+      ""
+     ],
+     [
+      ".431**",
+      ".251**",
+      ".341**",
+      ".037",
+      "1"
+     ]
+    ],
+    "note": "lower triangle as printed; one-tailed significance per footnote"
+   },
+   "paths": [
+    {
+     "path": "H1: IA -> PS (simple regression)",
+     "beta": ".431",
+     "se": "0.074 (SE of B .626)",
+     "t": "8.439",
+     "p": ".000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 6 (B .626; constant 17.902, SE 1.412; R2 0.185)"
+    },
+    {
+     "path": "H2: PI -> PS (simple regression)",
+     "beta": ".251",
+     "se": ".092",
+     "t": "4.581",
+     "p": ".000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 9 (B .423; constant 23.287; R2 0.063)"
+    },
+    {
+     "path": "H3: TTF -> PS (simple regression)",
+     "beta": ".341",
+     "se": ".086",
+     "t": "6.408",
+     "p": ".000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 12 (B .553; constant 21.398; R2 0.116)"
+    },
+    {
+     "path": "IA -> PS (PROCESS model with IA)",
+     "beta": ".6250",
+     "se": ".0744",
+     "t": "8.4065",
+     "p": ".0000",
+     "ci": "[.4787, .7713]",
+     "supported": null,
+     "where": "Table 14 (unstandardized coeff)"
+    },
+    {
+     "path": "EU -> PS (PROCESS model with IA)",
+     "beta": ".0579",
+     "se": ".0744",
+     "t": ".7786",
+     "p": ".4368",
+     "ci": "[− .0885, .2043]",
+     "supported": null,
+     "where": "Table 14 (unstandardized coeff)"
+    },
+    {
+     "path": "IA × EU (Int_1) -> PS (PROCESS model with IA)",
+     "beta": ".0077",
+     "se": ".0229",
+     "t": ".3350",
+     "p": ".7378",
+     "ci": "[− .0374, .0528]",
+     "supported": "H4 Not Supported",
+     "where": "Table 14 (unstandardized coeff)"
+    },
+    {
+     "path": "PI -> PS (PROCESS model with PI)",
+     "beta": ".4664",
+     "se": ".0949",
+     "t": "4.9148",
+     "p": ".0000",
+     "ci": "[.2797, .6531]",
+     "supported": null,
+     "where": "Table 16 (unstandardized coeff)"
+    },
+    {
+     "path": "EU -> PS (PROCESS model with PI)",
+     "beta": "− .0021",
+     "se": ".0800",
+     "t": "-.0261",
+     "p": ".9792",
+     "ci": "[− .1594, .1553]",
+     "supported": null,
+     "where": "Table 16 (unstandardized coeff)"
+    },
+    {
+     "path": "PI × EU (Int_1) -> PS (PROCESS model with PI)",
+     "beta": ".0564",
+     "se": ".0260",
+     "t": "2.1689",
+     "p": ".0308",
+     "ci": "[.0052, .1076]",
+     "supported": "H5 Supported",
+     "where": "Table 16 (unstandardized coeff)"
+    },
+    {
+     "path": "TTF -> PS (PROCESS model with TTF)",
+     "beta": ".5789",
+     "se": ".0865",
+     "t": "6.6925",
+     "p": ".0000",
+     "ci": "[.4087, .7490]",
+     "supported": null,
+     "where": "Table 18 (unstandardized coeff)"
+    },
+    {
+     "path": "EU -> PS (PROCESS model with TTF)",
+     "beta": ".0037",
+     "se": ".0770",
+     "t": ".0482",
+     "p": ".9616",
+     "ci": "[− .1478, .1553]",
+     "supported": null,
+     "where": "Table 18 (unstandardized coeff)"
+    },
+    {
+     "path": "TTF × EU (Int_1) -> PS (PROCESS model with TTF)",
+     "beta": ".0693",
+     "se": ".0239",
+     "t": "2.9025",
+     "p": ".0040",
+     "ci": "[.0223, .1163]",
+     "supported": "H6 Supported",
+     "where": "Table 18 (unstandardized coeff)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "PS ~ IA",
+     "value": "0.185"
+    },
+    {
+     "construct": "PS ~ PI",
+     "value": "0.063"
+    },
+    {
+     "construct": "PS ~ TTF",
+     "value": "0.116"
+    },
+    {
+     "construct": "PS ~ IA*EU model",
+     "value": ".1873"
+    },
+    {
+     "construct": "PS ~ PI*EU model",
+     "value": ".0768"
+    },
+    {
+     "construct": "PS ~ TTF*EU model",
+     "value": ".1393"
+    }
+   ]
+  }
+ ],
+ "notes": "Regression study; alpha only. PI-TTF r=.862 (near collinear). Correlation significance one-tailed. Table 6 layout garbled in HTML (B .626, SE .074, Beta .431). Text refers to EU 'included as a mediator' while tested as moderator. CMB not searched successfully (output truncated) — treat as unknown. Worklist status 'not eligible'."
+}
