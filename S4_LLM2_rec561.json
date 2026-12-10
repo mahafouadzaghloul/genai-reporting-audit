@@ -1,0 +1,420 @@
+{
+ "rec": "561",
+ "status": "ok",
+ "source": "doi -> link.springer.com article /tables/2 (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Exposure to AI information (To what extent are you exposed to information about AI from the following sources)",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".640**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".608**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".684**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".884**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".839**"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.55",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Credibility of AI information source: Ministry of Education and school administration",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".963**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".972**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".964**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".922**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.91",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Credibility of AI information source: media (radio, television, newspaper, internet (Google), podcasts etc.)",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".967**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".962**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".946**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".899**"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.89",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Credibility of AI information source: word-of-mouth from family, friends, and colleagues at work",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".965**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".972**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".976**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".908**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.91",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Credibility of AI information source: social networks (like Facebook, X, Instagram, etc.)",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".974**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".971**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".978**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".923**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.98",
+     "rho_a": null,
+     "ave": "0.92",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".934**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".944**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".95**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".948**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".935**"
+      },
+      {
+       "code": "6",
+       "wording": null,
+       "loading": ".887**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.87",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".909**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".941**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".974**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".959**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".909**"
+      },
+      {
+       "code": "6",
+       "wording": null,
+       "loading": ".895**"
+      }
+     ],
+     "alpha": "0.98",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.87",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Intrinsic motivation",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".856**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".871**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".939**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".948**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".908**"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.82",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Self-efficacy",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".954**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".935**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".806**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".846**"
+      }
+     ],
+     "alpha": "0.94",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.79",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Environmental and institutional support",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".783**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".848**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".766**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".765**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".766**"
+      },
+      {
+       "code": "6",
+       "wording": null,
+       "loading": ".768**"
+      },
+      {
+       "code": "7",
+       "wording": null,
+       "loading": ".76**"
+      },
+      {
+       "code": "8",
+       "wording": null,
+       "loading": ".878**"
+      }
+     ],
+     "alpha": "0.93",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    },
+    {
+     "name": "Intention to Use AI",
+     "abbr": null,
+     "items": [
+      {
+       "code": "1",
+       "wording": null,
+       "loading": ".919**"
+      },
+      {
+       "code": "2",
+       "wording": null,
+       "loading": ".969**"
+      },
+      {
+       "code": "3",
+       "wording": null,
+       "loading": ".934**"
+      },
+      {
+       "code": "4",
+       "wording": null,
+       "loading": ".919**"
+      },
+      {
+       "code": "5",
+       "wording": null,
+       "loading": ".949**"
+      }
+     ],
+     "alpha": "0.97",
+     "cr": "0.97",
+     "rho_a": null,
+     "ave": "0.88",
+     "where": "Table 2 (CFA), Springer /tables/2"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 2 'CFA - Item factor loading and variable reliability and validity measures': columns Variables and Items | Std. Coef(loading) | AVE | CR | Cronbach's alpha. Loadings printed with '**' (footnote begins '** Standardized Coefficient ...', rest not read) and without leading zero. Construct row carries AVE/CR/alpha. Credibility of AI info source is a block header (no values) followed by 4 sub-scales (Ministry, media, word-of-mouth, social networks) each with own AVE/CR/alpha. Item codes = item numbers 1..n as printed. Oddities: Perceived usefulness AVE 0.87, CR 0.92, alpha 0.98 and Perceived ease of use identical (0.87/0.92/0.98): CR (0.92) lower than alpha (0.98) and than implied by loadings; Intrinsic motivation AVE 0.82 vs loadings .856-.948; Self-efficacy CR=alpha=0.94; Environmental support AVE 0.63. Item wording not transcribed."
+}

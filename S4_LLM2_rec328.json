@@ -1,0 +1,363 @@
+{
+ "rec": "328",
+ "status": "partial",
+ "source": "doi -> mdpi.com full text HTML; DOM tables + body text",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "201",
+     "where": "Abstract/Methods",
+     "quote": "A total of 201 UK psychology professionals completed a cross-sectional online survey."
+    },
+    {
+     "value": "201",
+     "where": "Sample Characteristics",
+     "quote": "A final sample of 201 participants was used for data analysis"
+    },
+    {
+     "value": "71 qualified staff (35%)",
+     "where": "Sample Characteristics",
+     "quote": "Across professions, 71 participants (35%) were qualified staff."
+    },
+    {
+     "value": "115",
+     "where": "Current use cases",
+     "quote": "n = 115 participants; see Table 5"
+    },
+    {
+     "value": "146",
+     "where": "Reasons for non-use",
+     "quote": "n = 146 participants; see Table 6"
+    },
+    {
+     "value": "198/189/130/194/197/196",
+     "where": "Table 3 column N",
+     "quote": "N values represent participants with complete data for all items within each composite."
+    }
+   ],
+   "software": null,
+   "method": "SEM (CFA measurement model + path models; software not located)",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": false,
+   "constructs": [
+    {
+     "name": "PU",
+     "abbr": "PU",
+     "items": [],
+     "alpha": "0.956",
+     "cr": "0.957",
+     "rho_a": null,
+     "ave": "0.788",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=198)"
+    },
+    {
+     "name": "PEOU",
+     "abbr": "PEOU",
+     "items": [],
+     "alpha": "0.930",
+     "cr": "0.931",
+     "rho_a": null,
+     "ave": "0.693",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=189)"
+    },
+    {
+     "name": "SI",
+     "abbr": "SI",
+     "items": [],
+     "alpha": "0.796",
+     "cr": "0.815",
+     "rho_a": null,
+     "ave": "0.597",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=130)"
+    },
+    {
+     "name": "TPC",
+     "abbr": "TPC",
+     "items": [],
+     "alpha": "0.931",
+     "cr": "0.932",
+     "rho_a": null,
+     "ave": "0.732",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=194)"
+    },
+    {
+     "name": "ST",
+     "abbr": "ST",
+     "items": [],
+     "alpha": "0.895",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.688",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=197)"
+    },
+    {
+     "name": "BI",
+     "abbr": "BI",
+     "items": [],
+     "alpha": "0.976",
+     "cr": "0.977",
+     "rho_a": null,
+     "ave": "0.934",
+     "where": "Table 3 Descriptive Statistics, Reliability and Convergent Validity (N complete cases=196)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "text only",
+    "labels": null,
+    "matrix": null,
+    "diag_is": "sqrtAVE",
+    "claim": "Discriminant validity was supported by the Fornell-Larcker criterion, with each construct's square-root AVE exceeding its correlations with all other constructs."
+   },
+   "htmt": {
+    "where": "text only (no HTMT table located)",
+    "labels": [
+     "PU",
+     "BI",
+     "TPC",
+     "ST"
+    ],
+    "matrix": null,
+    "claim": "All heterotrait-monotrait (HTMT) ratios fell below the conservative 0.85 threshold, with the exception of perceived usefulness and behavioural intention (0.88), which remained below the more liberal 0.90 threshold (Henseler et al., 2015). The two identity threat constructs were empirically distinguishable (HTMT = 0.77)"
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "Model 1: PU -> BI",
+     "beta": "0.68",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.42, 0.93]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 1: PU -> frequency of clinical use",
+     "beta": "0.45",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.28, 0.63]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 1: PEOU -> BI",
+     "beta": "0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.10, 0.22]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 1: SI -> BI",
+     "beta": "0.21",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.14, 0.56]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 1: SI -> PU -> BI (indirect)",
+     "beta": "0.42",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.28, 0.56]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 1: SI -> PU -> frequency of clinical use (indirect)",
+     "beta": "0.28",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.18, 0.38]",
+     "supported": null,
+     "where": "text 4.4.1"
+    },
+    {
+     "path": "Model 2: TPC -> BI",
+     "beta": "−0.20",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.32, −0.08]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: TPC -> frequency of clinical use",
+     "beta": "−0.14",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[–0.21, −0.06]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: SI -> BI",
+     "beta": "0.07",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.10, 0.24]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: PEOU -> PU -> BI (indirect)",
+     "beta": "0.20",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.04, 0.36]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: SI -> PU -> BI (indirect)",
+     "beta": "0.39",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.25, 0.54]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: PEOU -> PU -> frequency of clinical use (indirect)",
+     "beta": "0.13",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.03, 0.24]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 2: SI -> PU -> frequency of clinical use (indirect)",
+     "beta": "0.26",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.16, 0.37]",
+     "supported": null,
+     "where": "text 4.4.2"
+    },
+    {
+     "path": "Model 3: ST -> BI",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.27, −0.05]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Model 3: ST -> frequency of clinical use",
+     "beta": "−0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.18, −0.03]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Model 3: PU -> BI",
+     "beta": "0.69",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.53, 0.84]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Model 3: PEOU -> BI",
+     "beta": "0.05",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.06, 0.15]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Model 3: SI -> BI",
+     "beta": "0.11",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.10, 0.32]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Model 3: PEOU -> PU -> BI (indirect)",
+     "beta": "0.20",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[0.02, 0.38]",
+     "supported": null,
+     "where": "text 4.4.3"
+    },
+    {
+     "path": "Combined model: TPC -> BI",
+     "beta": "−0.16",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.35, 0.03]",
+     "supported": null,
+     "where": "text 4.4.4"
+    },
+    {
+     "path": "Combined model: ST -> BI",
+     "beta": "−0.06",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": "[−0.22, 0.10]",
+     "supported": null,
+     "where": "text 4.4.4"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI (Model 1)",
+     "value": "0.783"
+    },
+    {
+     "construct": "BI (Model 2)",
+     "value": "0.787"
+    },
+    {
+     "construct": "BI (Model 3)",
+     "value": "0.787"
+    },
+    {
+     "construct": "frequency of clinical use (Model 1) 45.1%",
+     "value": "45.1%"
+    },
+    {
+     "construct": "PU (Model 1) 63%",
+     "value": "63%"
+    }
+   ]
+  }
+ ],
+ "notes": "Control rec. No item-level table (no loadings; text: 'All standardised loadings exceeded the recommended 0.60 threshold'). Table 3 columns: Construct | N | Mean | StDev | alpha | CR | AVE | SQRT_AVE (SQRT_AVE: PU 0.888, PEOU 0.832, SI 0.773, TPC 0.856, ST 0.829, BI 0.966; Mean/SD: PU 3.63/1.02, PEOU 3.80/0.86, SI 2.50/0.84, TPC 2.92/1.08, ST 2.55/1.06, BI 3.42/1.25). Structural results are only given as text (with 95% CIs) and path-diagram figures (Figures 3-5, not read); standardised coefficients without SE/t/p; I transcribed the ones read in text for Models 1-3 and the combined model; text segments truncated by extraction were not read (e.g. Model 1 PEOU indirect, Model 2 PU->BI and PEOU), so path list is incomplete. Table 4 model comparison: Model 1 chi2(339)=693, CFI .936, RMSEA .072, SRMR .079, R2 BI .783; Model 2 chi2(338)=680, d chi2 13 (1), p<.001, CFI .938, R2 .787; Model 3 chi2(338)=684, d chi2 9 (1), p .003, CFI .938, R2 .787. Measurement-model fit: chi2(309)=616, CFI .944, TLI .936, RMSEA .070, SRMR .064. No F-L matrix/HTMT matrix table found (claims only in text). Notable: SI has Cronbach alpha 0.796/CR 0.815 and N 130 (many missing); BI AVE 0.934 / sqrt 0.966."
+}

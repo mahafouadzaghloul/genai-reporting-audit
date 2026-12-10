@@ -1,0 +1,354 @@
+{
+ "rec": "892",
+ "status": "ok",
+ "source": "doi -> oeconomia.pl PDF viewer (pdf.js text layer); PDF pages 40-42",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Generative AI",
+     "abbr": null,
+     "items": [
+      {
+       "code": "GenAI1",
+       "wording": null,
+       "loading": "0.906"
+      },
+      {
+       "code": "GenAI2",
+       "wording": null,
+       "loading": "0.754"
+      },
+      {
+       "code": "GenAI3",
+       "wording": null,
+       "loading": "0.918"
+      },
+      {
+       "code": "GenAI4",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "GenAI5",
+       "wording": null,
+       "loading": "0.837"
+      }
+     ],
+     "alpha": "0.918",
+     "cr": "0.939",
+     "rho_a": "0.918",
+     "ave": "0.757",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Complexity",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Complexity1",
+       "wording": null,
+       "loading": "0.768"
+      },
+      {
+       "code": "Complexity2",
+       "wording": null,
+       "loading": "0.824"
+      },
+      {
+       "code": "Complexity3",
+       "wording": null,
+       "loading": "0.833"
+      },
+      {
+       "code": "Complexity4",
+       "wording": null,
+       "loading": "0.834"
+      }
+     ],
+     "alpha": "0.832",
+     "cr": "0.888",
+     "rho_a": "0.836",
+     "ave": "0.664",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Compatibility",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Compatibility1",
+       "wording": null,
+       "loading": "0.718"
+      },
+      {
+       "code": "Compatibility2",
+       "wording": null,
+       "loading": "0.842"
+      },
+      {
+       "code": "Compatibility3",
+       "wording": null,
+       "loading": "0.823"
+      }
+     ],
+     "alpha": "0.715",
+     "cr": "0.838",
+     "rho_a": "0.740",
+     "ave": "0.634",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Exploitative",
+     "abbr": null,
+     "items": [
+      {
+       "code": "ExploitativeI1",
+       "wording": null,
+       "loading": "0.763"
+      },
+      {
+       "code": "ExploitativeI2",
+       "wording": null,
+       "loading": "0.899"
+      },
+      {
+       "code": "ExploitativeI3",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "ExploitativeI4",
+       "wording": null,
+       "loading": "0.906"
+      }
+     ],
+     "alpha": "0.895",
+     "cr": "0.925",
+     "rho_a": "0.934",
+     "ave": "0.756",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Explorative",
+     "abbr": null,
+     "items": [
+      {
+       "code": "ExplorativeI1",
+       "wording": null,
+       "loading": "0.868"
+      },
+      {
+       "code": "ExplorativeI2",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "ExplorativeI3",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "ExplorativeI4",
+       "wording": null,
+       "loading": "0.928"
+      },
+      {
+       "code": "ExplorativeI5",
+       "wording": null,
+       "loading": "0.924"
+      }
+     ],
+     "alpha": "0.941",
+     "cr": "0.955",
+     "rho_a": "0.941",
+     "ave": "0.809",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Performance",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Performance1",
+       "wording": null,
+       "loading": "0.705"
+      },
+      {
+       "code": "Performance2",
+       "wording": null,
+       "loading": "0.760"
+      },
+      {
+       "code": "Performance3",
+       "wording": null,
+       "loading": "0.715"
+      },
+      {
+       "code": "Performance4",
+       "wording": null,
+       "loading": "0.713"
+      },
+      {
+       "code": "Performance5",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "Performance6",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.806",
+     "cr": "0.860",
+     "rho_a": "0.807",
+     "ave": "0.507",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    },
+    {
+     "name": "Relative Advantage",
+     "abbr": null,
+     "items": [
+      {
+       "code": "RA1",
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": "RA2",
+       "wording": null,
+       "loading": "0.860"
+      },
+      {
+       "code": "RA3",
+       "wording": null,
+       "loading": "0.896"
+      },
+      {
+       "code": "RA4",
+       "wording": null,
+       "loading": "0.887"
+      }
+     ],
+     "alpha": "0.856",
+     "cr": "0.904",
+     "rho_a": "0.856",
+     "ave": "0.704",
+     "where": "Table 2 'Construct validity' (PDF p.40)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Relative Advantage -> GenAI",
+     "beta": "0.386",
+     "se": "0.105",
+     "t": "3.674",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H2: Complexity -> GenAI",
+     "beta": "0.142",
+     "se": "0.096",
+     "t": "1.482",
+     "p": "0.070",
+     "ci": null,
+     "supported": "Not",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H3: Compatibility -> GenAI",
+     "beta": "0.116",
+     "se": "0.070",
+     "t": "1.641",
+     "p": "0.051",
+     "ci": null,
+     "supported": "Not",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H4: GenAI -> Explorative Innovation",
+     "beta": "0.54",
+     "se": "0.072",
+     "t": "7.511",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H5: GenAI -> Exploitative innovation",
+     "beta": "0.301",
+     "se": "0.060",
+     "t": "4.988",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H6: GenAI -> Performance",
+     "beta": "0.441",
+     "se": "0.064",
+     "t": "6.935",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H7: Explorative Innovation -> Performance",
+     "beta": "0.291",
+     "se": "0.073",
+     "t": "4.005",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Pass",
+     "where": "Table 4 (PDF p.41)"
+    },
+    {
+     "path": "H8: Exploitative innovation -> Performance",
+     "beta": "0.053",
+     "se": "0.051",
+     "t": "1.037",
+     "p": "0.150",
+     "ci": null,
+     "supported": "Not",
+     "where": "Table 4 (PDF p.41)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Generative AI",
+     "value": "0.356"
+    },
+    {
+     "construct": "Exploitative innovation",
+     "value": "0.087"
+    },
+    {
+     "construct": "Explorative Innovation",
+     "value": "0.289"
+    },
+    {
+     "construct": "Performance",
+     "value": "0.437"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 2 'Construct validity': columns Constructs | Items | FL | alpha | rho_A | CR | AVE (item rows FL only; construct stats on first item row). Table 4 'Structural equation modeling (SEM)' header text-extracted as 'Path | beta | -value | SD | T Statistics | P Values | Pass or not'; I read cell order as beta, SD, T, P, Pass (column header 'beta -value' is garbled in extraction; values consistent with beta/SD = T). Pass column printed 'Pass' or 'Not' (wrapped, presumably 'Not pass'); H2 p 0.070 and H3 p 0.051 marked 'Not', H8 p 0.150 'Not'; p-values appear one-tailed. R2 from Table 5 'Results of Q2 and f2' (Q2: GenAI 0.247, Exploitative 0.058, Explorative 0.22, Performance 0.199; f2: RA 0.058, Compatibility 0.009, Complexity 0.009, GenAI->Exploitative 0.100, GenAI->Explorative 0.412, GenAI->Performance 0.240, Exploitative->Perf 0.004, Explorative->Perf 0.104). The packet note 'Annex Table 2 (p.40)' matches PDF page 40 (journal page number not checked). Printed codes 'ExploitativeI1...' kept. Item wording not transcribed. Also Table 3 (Discriminant validity) has labels Com1/Com2/ExI1/ExI1 (duplicate 'ExI1') - not read as not requested."
+}

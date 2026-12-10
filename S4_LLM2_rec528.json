@@ -1,0 +1,101 @@
+{
+ "rec": "528",
+ "status": "ok",
+ "source": "doi -> frontiersin.org full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": {
+    "where": "Table 3 (Psychometric properties; DOM table 1), lower triangle incl. diagonal; rows also include M and SD",
+    "labels": [
+     "Intrinsic value",
+     "Utility value",
+     "Attainment value",
+     "Gen AI cost",
+     "Gen AI self-efficacy",
+     "Gen AI behavioral intention",
+     "Frequency of Gen AI usage"
+    ],
+    "matrix": [
+     [
+      "0.71",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.49",
+      "0.75",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.52",
+      "0.55",
+      "0.71",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "−0.40",
+      "−0.43",
+      "−0.45",
+      "0.69",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.57",
+      "0.53",
+      "0.60",
+      "−0.45",
+      "0.65",
+      "",
+      ""
+     ],
+     [
+      "0.47",
+      "0.51",
+      "0.51",
+      "0.34",
+      "0.52",
+      "0.75",
+      ""
+     ],
+     [
+      "0.06",
+      "0.09",
+      "0.14",
+      "−0.39",
+      "0.19",
+      "0.05",
+      "–"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As presented in Table 3, the square root of the AVE for each construct (bold values on the diagonal, ranging from 0.65 to 0.75) exceeded the highest correlation between that construct and any other latent variable in the model, thereby supporting discriminant validity."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Matrix columns 1-7 in same order as rows (Intrinsic value, Utility value, Attainment value, Gen AI cost, Gen AI self-efficacy, Gen AI behavioral intention, Frequency of Gen AI usage), lower triangle with diagonal; diagonal for variable 7 printed as en dash. Diagonal described in text as sqrt(AVE). Rows M/SD also printed (M: 4.60 4.61 4.66 3.50 4.57 4.83 5.67; SD: 1.45 1.47 1.50 1.40 1.44 1.48 2.83) not stored. Oddities as printed: Gen AI cost vs behavioral intention correlation +0.34 (all other cost correlations negative); behavioral intention diag 0.75; self-efficacy diag 0.65 vs correlation with attainment value 0.60 (close). Bold formatting of diagonal not visible in text extraction. Packet note about column order: no discrepancy seen in this table."
+}

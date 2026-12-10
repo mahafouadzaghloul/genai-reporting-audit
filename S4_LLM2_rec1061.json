@@ -1,0 +1,307 @@
+{
+ "rec": "1061",
+ "status": "ok",
+ "source": "doi -> ht.csr-pub.eu article PDF viewer (pdf text + screenshot zoom)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "155",
+     "where": "Method",
+     "quote": "155 respondents began the survey"
+    },
+    {
+     "value": "110",
+     "where": "Method",
+     "quote": "110 completed the leadership block"
+    },
+    {
+     "value": "97",
+     "where": "Method / Table 5 note",
+     "quote": "97 also completed the AI items, and models involving AI measures therefore use N = 97 with listwise deletion"
+    }
+   ],
+   "software": null,
+   "method": "Hierarchical moderated regression (not SEM); online LinkedIn survey",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Transformational leadership",
+     "abbr": "TL",
+     "items": [],
+     "alpha": ".948",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 Cronbach's alpha, means, SDs, correlations (20 items)"
+    },
+    {
+     "name": "Leader-member exchange (LMX-7)",
+     "abbr": "LMX",
+     "items": [],
+     "alpha": ".900",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 Cronbach's alpha, means, SDs, correlations (7 items)"
+    },
+    {
+     "name": "Uncertainty avoidance",
+     "abbr": "UA",
+     "items": [],
+     "alpha": ".562",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 Cronbach's alpha, means, SDs, correlations (2 items)"
+    },
+    {
+     "name": "Descriptive norms",
+     "abbr": "DN",
+     "items": [],
+     "alpha": ".767",
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 5 Cronbach's alpha, means, SDs, correlations (2 items)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 5 (M and SD columns also printed: BI 4.28/0.76; UA 4.37/0.67; DN 3.34/0.78; PR 2.97/0.85; PA 3.87/0.82; TL 3.87/0.78; LMX 3.76/0.89)",
+    "labels": [
+     "1 Behavioral intention (Q14_7)",
+     "2 Uncertainty avoidance",
+     "3 Descriptive norms",
+     "4 Perceived reliability (Q14_5)",
+     "5 Perceived ability (Q14_6)",
+     "6 Transformational leadership",
+     "7 Leader-member exchange (LMX-7)"
+    ],
+    "matrix": [
+     [
+      "–",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "-.00",
+      "–",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".23*",
+      ".02",
+      "–",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".19",
+      "-.16",
+      ".42**",
+      "–",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".41**",
+      "-.13",
+      ".22*",
+      ".19",
+      "–",
+      "",
+      ""
+     ],
+     [
+      "-.14",
+      "-.05",
+      ".03",
+      ".06",
+      ".15",
+      "–",
+      ""
+     ],
+     [
+      "-.19",
+      "-.04",
+      "-.02",
+      "-.02",
+      ".10",
+      ".80**",
+      ""
+     ]
+    ],
+    "note": "lower triangle as printed; diagonal printed as en dash; LMX row final diagonal cell not captured in text extraction (shown empty). N = 97. Single-item: BI, PR, PA."
+   },
+   "paths": [
+    {
+     "path": "H1: Uncertainty avoidance -> intention",
+     "beta": "b = -0.008",
+     "se": ".117",
+     "t": null,
+     "p": ".945",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H2: Descriptive norms -> intention",
+     "beta": "b = 0.224",
+     "se": ".096",
+     "t": null,
+     "p": ".022",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H3: Perceived reliability -> intention",
+     "beta": "b = 0.179",
+     "se": ".090",
+     "t": null,
+     "p": ".049",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H4: Perceived ability -> intention",
+     "beta": "b = 0.405",
+     "se": ".086",
+     "t": null,
+     "p": "<.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H5: Leadership x uncertainty avoidance",
+     "beta": "TL p = .749; LMX-7 p = .862",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H6: Leadership x descriptive norms",
+     "beta": "TL p = .379; LMX-7 p = .690",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H7: Leadership x perceived reliability",
+     "beta": "TL p = .409; LMX-7 p = .250",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "H8: Leadership x perceived ability",
+     "beta": "TL b = 0.318, p = .002; LMX-7 b = 0.216",
+     "se": null,
+     "t": null,
+     "p": null,
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 9 Hypothesis test results (b unstandardized; H1-H4 Model 1, H5-H8 Model 2)"
+    },
+    {
+     "path": "Table 8 TL model: Perceived ability",
+     "beta": "0.405",
+     "se": "0.086",
+     "t": "4.74",
+     "p": "<.001",
+     "ci": "[0.24, 0.58]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 TL model: Leadership",
+     "beta": "-0.232",
+     "se": "0.092",
+     "t": "-2.21",
+     "p": ".030",
+     "ci": "[-0.38, -0.02]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 TL model: Ability x Leadership",
+     "beta": "0.318",
+     "se": "0.097",
+     "t": "3.27",
+     "p": ".002",
+     "ci": "[0.12, 0.51]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 LMX-7 model: Perceived ability",
+     "beta": "0.398",
+     "se": "0.084",
+     "t": "4.71",
+     "p": "<.001",
+     "ci": "[0.23, 0.57]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 LMX-7 model: Leadership",
+     "beta": "-0.199",
+     "se": "0.079",
+     "t": "-2.51",
+     "p": ".014",
+     "ci": "[-0.36, -0.04]",
+     "supported": null,
+     "where": "Table 8"
+    },
+    {
+     "path": "Table 8 LMX-7 model: Ability x Leadership",
+     "beta": "0.216",
+     "se": "0.084",
+     "t": "2.57",
+     "p": ".012",
+     "ci": "[0.05, 0.38]",
+     "supported": null,
+     "where": "Table 8"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "BI (TL model, Table 8)",
+     "value": "R2 = 0.21; DeltaR2 = 0.08"
+    },
+    {
+     "construct": "BI (LMX-7 model, Table 8)",
+     "value": "R2 = 0.22; DeltaR2 = 0.05"
+    }
+   ]
+  }
+ ],
+ "notes": "Control rec. Not an SEM/PLS paper: no loadings, CR, AVE, rho_a, Fornell-Larcker or HTMT; only Cronbach alpha (Table 5, single-item BI/PR/PA have no alpha). Measurement alphas: TL .948 (20 items), LMX .900 (7), UA .562 (2), DN .767 (2). Correlation table (Table 5) N = 97; UA-BI printed as '-.00'. Table 9 hypothesis results and Table 8 regressions read from page 12 screenshot zoom; R2 and DeltaR2 per Table 8 (text: DeltaR2 .082 TL / .052 LMX-7). Tables 6 and 7 (hierarchical regression full models, PDF p10-11) were not transcribed. Software not stated in text searched (no SPSS/AMOS/lavaan mention found). CMB: page 15 mentions common method; not read in detail."
+}

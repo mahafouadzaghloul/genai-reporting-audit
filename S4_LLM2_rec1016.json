@@ -1,0 +1,298 @@
+{
+ "rec": "1016",
+ "status": "ok",
+ "source": "doi -> frontiersin.org full text HTML; read via DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Attitude Toward Use (ATT)",
+     "abbr": "ATT",
+     "items": [
+      {
+       "code": "ATT1",
+       "wording": null,
+       "loading": "0.903"
+      },
+      {
+       "code": "ATT2",
+       "wording": null,
+       "loading": "0.964"
+      },
+      {
+       "code": "ATT3",
+       "wording": null,
+       "loading": "0.945"
+      }
+     ],
+     "alpha": "0.931",
+     "cr": "0.938",
+     "rho_a": null,
+     "ave": "0.880",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Behavioral Intention (BI)",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.961"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.928"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.937"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.937",
+     "rho_a": null,
+     "ave": "0.888",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Constructivist Pedagogical Beliefs (CPB)",
+     "abbr": "CPB",
+     "items": [
+      {
+       "code": "CPB1",
+       "wording": null,
+       "loading": "0.753"
+      },
+      {
+       "code": "CPB2",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "CPB3",
+       "wording": null,
+       "loading": "0.808"
+      },
+      {
+       "code": "CPB4",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "CPB5",
+       "wording": null,
+       "loading": "0.801"
+      }
+     ],
+     "alpha": "0.871",
+     "cr": "0.880",
+     "rho_a": null,
+     "ave": "0.658",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Effort Expectancy (EE)",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.790"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.938"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.920"
+      }
+     ],
+     "alpha": "0.920",
+     "cr": "0.930",
+     "rho_a": null,
+     "ave": "0.810",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Facilitating Conditions (FC)",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.817"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.807"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.701"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.729",
+     "cr": "0.780",
+     "rho_a": null,
+     "ave": "0.555",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Hedonic Motivation (HM)",
+     "abbr": "HM",
+     "items": [
+      {
+       "code": "HM1",
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": "HM2",
+       "wording": null,
+       "loading": "0.971"
+      },
+      {
+       "code": "HM3",
+       "wording": null,
+       "loading": "0.959"
+      }
+     ],
+     "alpha": "0.936",
+     "cr": "0.945",
+     "rho_a": null,
+     "ave": "0.886",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Performance Expectancy (PE)",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.882"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.936"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.937"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.913"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.938",
+     "rho_a": null,
+     "ave": "0.841",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Social Influence (SI)",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.845"
+      },
+      {
+       "code": "SI 2",
+       "wording": null,
+       "loading": "0.831"
+      },
+      {
+       "code": "SI 3",
+       "wording": null,
+       "loading": "0.787"
+      },
+      {
+       "code": "SI4",
+       "wording": null,
+       "loading": "0.804"
+      }
+     ],
+     "alpha": "0.835",
+     "cr": "0.847",
+     "rho_a": null,
+     "ave": "0.667",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    },
+    {
+     "name": "Transmissive Pedagogical Beliefs (TPB)",
+     "abbr": "TPB",
+     "items": [
+      {
+       "code": "TPB1",
+       "wording": null,
+       "loading": "0.869"
+      },
+      {
+       "code": "TPB2",
+       "wording": null,
+       "loading": "0.934"
+      },
+      {
+       "code": "TPB3",
+       "wording": null,
+       "loading": "0.904"
+      },
+      {
+       "code": "TPB4",
+       "wording": null,
+       "loading": "0.840"
+      },
+      {
+       "code": "TPB5",
+       "wording": null,
+       "loading": "0.901"
+      }
+     ],
+     "alpha": "0.935",
+     "cr": "0.947",
+     "rho_a": null,
+     "ave": "0.793",
+     "where": "Table 5 alpha; Table 6 loadings; Table 7 CR/AVE"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Tables 5 (alpha), 6 (loadings, cross-loading matrix with only own-construct cells filled), 7 (CR, AVE) read from HTML. Item codes for SI2/SI3 printed as 'SI 2','SI 3' in loading table. No rho_a reported. Item wording not transcribed (in Table 1 as printed; e.g. FC3 wording 'AIEd is not compatible...' appears reverse-worded; FC4 SD printed '1953'). Construct name printed as 'ATTITUDE Toward Use (ATT)' in Table 7."
+}

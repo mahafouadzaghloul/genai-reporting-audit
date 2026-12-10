@@ -1,0 +1,195 @@
+{
+ "rec": "632",
+ "status": "partial",
+ "source": "doi -> emerald.com article HTML (passed Cloudflare check on its own); DOM tables 1-2 + body text",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "200",
+     "where": "Introduction",
+     "quote": "survey data collected from 200 PSM professionals in Morocco"
+    },
+    {
+     "value": "400 invited / 200 valid",
+     "where": "Methods",
+     "quote": "Among the 400 professionals directly invited, 200 valid responses were obtained"
+    },
+    {
+     "value": "25",
+     "where": "Methods (pilot)",
+     "quote": "piloted with 25 procurement professionals"
+    },
+    {
+     "value": "N = 200",
+     "where": "Sample characteristics",
+     "quote": "The final valid sample comprised 200 PSM professionals (N = 200)"
+    },
+    {
+     "value": "82 / 64 / 54",
+     "where": "Table 2 headers",
+     "quote": "Predictive AI (n = 82); Contract analytics (n = 64); Generative AI (n = 54)"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test explained 6.84% of the variance; Full Collinearity Assessment inner VIFs 1.12-2.34",
+   "items_reported": false,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "text only (Supplementary Table S2)",
+    "labels": null,
+    "matrix": null,
+    "claim": "discriminant validity was confirmed as all Heterotrait-Monotrait (HTMT) ratios fell below the conservative 0.85 threshold."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PE -> BI",
+     "beta": "0.530",
+     "se": "0.048",
+     "t": "11.041",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.528)"
+    },
+    {
+     "path": "H2: EE -> BI",
+     "beta": "0.282",
+     "se": "0.051",
+     "t": "5.529",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.285)"
+    },
+    {
+     "path": "H3: SI -> BI",
+     "beta": "0.453",
+     "se": "0.046",
+     "t": "9.847",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.450)"
+    },
+    {
+     "path": "H4: CP -> BI",
+     "beta": "0.050",
+     "se": "0.044",
+     "t": "1.136",
+     "p": "0.260",
+     "ci": null,
+     "supported": "Not supported",
+     "where": "Table 1 (sample mean 0.052)"
+    },
+    {
+     "path": "H5: MP -> BI",
+     "beta": "0.320",
+     "se": "0.049",
+     "t": "6.530",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.318)"
+    },
+    {
+     "path": "H6: BI -> UB",
+     "beta": "0.497",
+     "se": "0.052",
+     "t": "9.557",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.495)"
+    },
+    {
+     "path": "H7: FC -> UB",
+     "beta": "0.472",
+     "se": "0.050",
+     "t": "9.440",
+     "p": "<0.001",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 1 (sample mean 0.474)"
+    },
+    {
+     "path": "MGA PE -> BI (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.582 / 0.510 / 0.445",
+     "se": null,
+     "t": null,
+     "p": "0.038a",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.137)"
+    },
+    {
+     "path": "MGA EE -> BI (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.142 / 0.265 / 0.328",
+     "se": null,
+     "t": null,
+     "p": "0.012a",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.186)"
+    },
+    {
+     "path": "MGA SI -> BI (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.430 / 0.462 / 0.470",
+     "se": null,
+     "t": null,
+     "p": "0.315",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.040)"
+    },
+    {
+     "path": "MGA CP -> BI (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.042 / 0.065 / 0.048",
+     "se": null,
+     "t": null,
+     "p": "0.462",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.006)"
+    },
+    {
+     "path": "MGA MP -> BI (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.315 / 0.330 / 0.310",
+     "se": null,
+     "t": null,
+     "p": "0.485",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.005)"
+    },
+    {
+     "path": "MGA BI -> UB (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.510 / 0.485 / 0.490",
+     "se": null,
+     "t": null,
+     "p": "0.412",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.020)"
+    },
+    {
+     "path": "MGA FC -> UB (Predictive AI n=82 b1 / Contract analytics n=64 b2 / Generative AI n=54 b3)",
+     "beta": "0.245 / 0.185 / 0.110",
+     "se": null,
+     "t": null,
+     "p": "0.041a",
+     "ci": null,
+     "supported": null,
+     "where": "Table 2 (|b1-b3|=0.135)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Control rec. Measurement model is NOT in the article body: text says 'As detailed in Supplementary Table S2, Panel A, ... all outer loadings exceeded the recommended 0.70 threshold ... Cronbach's alpha, rho_A, and composite reliability (rho_c) all surpassing the 0.70 benchmark ... AVE values ranging between 0.63 and 0.75 ... all HTMT ratios fell below the conservative 0.85 threshold ... composite reliability for MP (rho_c = 0.89) and CP (rho_c = 0.88)'. No loadings/alpha/CR/AVE/F-L/HTMT table in main text (supplement not opened). Table 1: Hyp | Path | beta | Sample mean | SE | t-statistic | p-value | Decision (H1-H7; sample mean in 'where'). Table 2 MGA: Path | Predictive AI (n = 82) b1 | Contract analytics (n = 64) b2 | Generative AI (n = 54) b3 | |b1-b3| | MGA p-value (b1 vs b3), superscript a on p 0.038, 0.012, 0.041; stored in paths as 'b1 / b2 / b3'. Notes row of Table 2 not read. R2 not located."
+}

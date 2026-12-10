@@ -1,0 +1,195 @@
+{
+ "rec": "241",
+ "status": "partial",
+ "source": "doi -> frontiersin.org full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PU -> PEU -> AT",
+     "beta": "−0.063",
+     "se": "0.055",
+     "t": "1.114",
+     "p": "0.253",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PEU -> AT -> BI",
+     "beta": "0.037",
+     "se": "0.032",
+     "t": "1.104",
+     "p": "0.117",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "Pressure -> AI use -> performance",
+     "beta": "0.108",
+     "se": "0.042",
+     "t": "2.717",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> AT -> BI",
+     "beta": "−0.328",
+     "se": "0.050",
+     "t": "6.581",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "AT -> BI -> AI use",
+     "beta": "−0.15",
+     "se": "0.043",
+     "t": "2.692",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "Workload -> AI use -> performance",
+     "beta": "0.064",
+     "se": "0.033",
+     "t": "1.882",
+     "p": "0.060",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> PEU -> AT -> BI -> AI use",
+     "beta": "0.007",
+     "se": "0.008",
+     "t": "0.988",
+     "p": "0.323",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PEU -> AT -> BI -> AI use",
+     "beta": "0.01",
+     "se": "0.01",
+     "t": "1.011",
+     "p": "0.312",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> AT -> BI -> AI use",
+     "beta": "−0.088",
+     "se": "0.034",
+     "t": "2.576",
+     "p": "0.010",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "AT -> BI -> AI use -> performance",
+     "beta": "−0.045",
+     "se": "0.019",
+     "t": "2.441",
+     "p": "0.015",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> PEU -> AT -> BI",
+     "beta": "0.027",
+     "se": "0.023",
+     "t": "1.141",
+     "p": "0.254",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PEU -> AT -> BI -> AI use -> performance",
+     "beta": "0.004",
+     "se": "0.004",
+     "t": "0.902",
+     "p": "0.322",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "BI -> AI use -> performance",
+     "beta": "0.111",
+     "se": "0.041",
+     "t": "2.681",
+     "p": "0.008",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> AT -> BI -> AI use -> performance",
+     "beta": "−0.038",
+     "se": "0.016",
+     "t": "2.345",
+     "p": "0.019",
+     "ci": null,
+     "supported": "Accepted",
+     "where": "Table 6 (DOM table 5)"
+    },
+    {
+     "path": "PU -> PEU -> AT -> BI -> AI use -> performance",
+     "beta": "0.003",
+     "se": "0.003",
+     "t": "0.970",
+     "p": "0.332",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 6 (DOM table 5)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "AI use -> performance (Table 5 row)",
+     "value": "0.169"
+    },
+    {
+     "construct": "AT -> BI (Table 5 row)",
+     "value": "0.184"
+    },
+    {
+     "construct": "BI -> AI use (Table 5 row)",
+     "value": "0.061"
+    },
+    {
+     "construct": "PEU -> AT (Table 5 row)",
+     "value": "0.500"
+    },
+    {
+     "construct": "PU -> PEU (Table 5 row)",
+     "value": "0.535"
+    }
+   ]
+  }
+ ],
+ "notes": "Packet hint said 'Table 2 (DOM table 1)' but Table 2 is the measurement table (loadings; not transcribed as not in 'read'); structural tables are Table 5 (DOM 4: VIF, R2, Q2 predict, f2, SRMR per path) and Table 6 (DOM 5: Coef, SD, t, P-values, Hypotheses). All 15 rows of Table 6 transcribed as paths (indirect/mediated paths; Coef->beta, SD->se; minus signs printed as U+2212). Table 6 has odd entries: 'PU -> AT -> BI' coef -0.328, t 6.581 'Accepted'; 'AT -> BI -> AI use' coef -0.15. No direct-path coefficients table. Table 5 raw rows (ragged, merged cells so column alignment ambiguous): 'AI use -> performance | 1 | 0.169 | 0.08 | 0.203 | 0.058'; 'AT -> BI | 1 | 0.184 | 0.258 | 0.226'; 'BI -> AI use | 2.476 | 0.061 | 0.13 | 0.131'; 'Workload -> AI use | 2.307 | 0.09'; 'Pressure -> AI use | 3.062 | 0.024'; 'PEU -> AT | 2.859 | 0.500 | 0.484 | 0.131'; 'PU -> AT | 2.859 | 0.514'; 'PU -> PEU | 1 | 0.535 | 0.646 | 1.859'. R2 entries given only where 3rd cell printed; alignment of R2 vs f2 unclear for rows with 2-3 cells (e.g. Workload 0.09, PU->AT 0.514)."
+}

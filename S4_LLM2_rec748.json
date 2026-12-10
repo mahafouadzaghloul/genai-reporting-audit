@@ -1,0 +1,264 @@
+{
+ "rec": "748",
+ "status": "ok",
+ "source": "doi -> tandfonline.com full text; Tables 3 and 4 opened via 'Display Table' popups (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Actual behavior to use AI",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Behavior1",
+       "wording": null,
+       "loading": "0.812"
+      },
+      {
+       "code": "Behavior2",
+       "wording": null,
+       "loading": "0.732"
+      },
+      {
+       "code": "Behavior3",
+       "wording": null,
+       "loading": "0.756"
+      }
+     ],
+     "alpha": "0.718",
+     "cr": "0.747",
+     "rho_a": "0.745",
+     "ave": "0.501",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Competence of IT",
+     "abbr": null,
+     "items": [
+      {
+       "code": "CoIT1",
+       "wording": null,
+       "loading": "0.925"
+      },
+      {
+       "code": "CoIT2",
+       "wording": null,
+       "loading": "0.929"
+      },
+      {
+       "code": "CoIT3",
+       "wording": null,
+       "loading": "0.839"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.926",
+     "rho_a": "0.885",
+     "ave": "0.807",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Effort expectancy",
+     "abbr": null,
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.926"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.920"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.929"
+      }
+     ],
+     "alpha": "0.916",
+     "cr": "0.947",
+     "rho_a": "0.921",
+     "ave": "0.856",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Experience of IT",
+     "abbr": null,
+     "items": [
+      {
+       "code": "EoIT1",
+       "wording": null,
+       "loading": "0.898"
+      },
+      {
+       "code": "EoIT2",
+       "wording": null,
+       "loading": "0.919"
+      },
+      {
+       "code": "EoIT3",
+       "wording": null,
+       "loading": "0.832"
+      }
+     ],
+     "alpha": "0.862",
+     "cr": "0.914",
+     "rho_a": "0.899",
+     "ave": "0.781",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Facilitating condition",
+     "abbr": null,
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.947"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.939"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.880",
+     "cr": "0.927",
+     "rho_a": "0.895",
+     "ave": "0.809",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Intention to use AI",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Intention1",
+       "wording": null,
+       "loading": "0.934"
+      },
+      {
+       "code": "Intention2",
+       "wording": null,
+       "loading": "0.959"
+      },
+      {
+       "code": "Intention3",
+       "wording": null,
+       "loading": "0.948"
+      }
+     ],
+     "alpha": "0.943",
+     "cr": "0.963",
+     "rho_a": "0.946",
+     "ave": "0.897",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Performance expectancy",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.895"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.956"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.938"
+      }
+     ],
+     "alpha": "0.922",
+     "cr": "0.951",
+     "rho_a": "0.932",
+     "ave": "0.865",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Social influence",
+     "abbr": null,
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.785"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.906"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.876"
+      }
+     ],
+     "alpha": "0.782",
+     "cr": "0.866",
+     "rho_a": "0.880",
+     "ave": "0.686",
+     "where": "Table 3 (outer loadings), Table 4 (reliability)"
+    },
+    {
+     "name": "Age",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Age",
+       "wording": null,
+       "loading": "1.000"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 3 (single item)"
+    },
+    {
+     "name": "Gender",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Gender",
+       "wording": null,
+       "loading": "1.000"
+      }
+     ],
+     "alpha": null,
+     "cr": null,
+     "rho_a": null,
+     "ave": null,
+     "where": "Table 3 (single item)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 3 (outer loadings) is an item x construct matrix; each item loads only on its own construct column. Table 4 columns: Cronbach's alpha, Composite reliability (rho_a), Composite reliability (rho_c), AVE; rho_c stored in cr per packet. Age and Gender are single-item variables with loading 1.000 in Table 3 and no row in Table 4 (stored as constructs with no reliability). Printed: Competence of IT alpha '0.88' (2 decimals), Social influence alpha 0.782 < rho_a 0.880 and rho_c 0.866 (rho_a > rho_c). Item wording not transcribed."
+}

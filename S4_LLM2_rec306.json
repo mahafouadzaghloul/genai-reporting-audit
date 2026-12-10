@@ -1,0 +1,1074 @@
+{
+ "rec": "306",
+ "status": "ok",
+ "source": "doi -> sciencedirect.com full text HTML (lazy-loaded, scrolled); DOM table extraction",
+ "samples": [
+  {
+   "label": "S1 Malaysia",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "ACC",
+     "abbr": "ACC",
+     "items": [
+      {
+       "code": "ACC1",
+       "wording": null,
+       "loading": "0.772"
+      },
+      {
+       "code": "ACC 2",
+       "wording": null,
+       "loading": "0.804"
+      },
+      {
+       "code": "ACC 3",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": "0.724",
+     "cr": "0.844",
+     "rho_a": null,
+     "ave": "0.643",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "BT",
+     "abbr": "BT",
+     "items": [
+      {
+       "code": "BT1",
+       "wording": null,
+       "loading": "0.812"
+      },
+      {
+       "code": "BT2",
+       "wording": null,
+       "loading": "0.930"
+      },
+      {
+       "code": "BT3",
+       "wording": null,
+       "loading": "0.846"
+      }
+     ],
+     "alpha": "0.838",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.746",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "EE",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.854"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.894"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.821"
+      }
+     ],
+     "alpha": "0.877",
+     "cr": "0.916",
+     "rho_a": null,
+     "ave": "0.731",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "FC",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.777"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.817"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.702"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.710"
+      }
+     ],
+     "alpha": "0.748",
+     "cr": "0.839",
+     "rho_a": null,
+     "ave": "0.567",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "FN",
+     "abbr": "FN",
+     "items": [
+      {
+       "code": "FN1",
+       "wording": null,
+       "loading": "0.807"
+      },
+      {
+       "code": "FN2",
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": "FN3",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": "0.798",
+     "cr": "0.880",
+     "rho_a": null,
+     "ave": "0.710",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PANTH",
+     "abbr": "PANTH",
+     "items": [
+      {
+       "code": "PANTH1",
+       "wording": null,
+       "loading": "0.703"
+      },
+      {
+       "code": "PANTH2",
+       "wording": null,
+       "loading": "0.813"
+      },
+      {
+       "code": "PANTH3",
+       "wording": null,
+       "loading": "0.824"
+      }
+     ],
+     "alpha": "0.710",
+     "cr": "0.836",
+     "rho_a": null,
+     "ave": "0.632",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PAN",
+     "abbr": "PAN",
+     "items": [
+      {
+       "code": "PAN1",
+       "wording": null,
+       "loading": "0.800"
+      },
+      {
+       "code": "PAN2",
+       "wording": null,
+       "loading": "0.813"
+      },
+      {
+       "code": "PAN3",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "PAN4",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.810",
+     "cr": "0.874",
+     "rho_a": null,
+     "ave": "0.635",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PE",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.859"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.857"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.867"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.848"
+      }
+     ],
+     "alpha": "0.880",
+     "cr": "0.918",
+     "rho_a": null,
+     "ave": "0.736",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PC",
+     "abbr": "PC",
+     "items": [
+      {
+       "code": "PC1",
+       "wording": null,
+       "loading": "0.856"
+      },
+      {
+       "code": "PC2",
+       "wording": null,
+       "loading": "0.964"
+      },
+      {
+       "code": "PC3",
+       "wording": null,
+       "loading": "0.807"
+      }
+     ],
+     "alpha": "0.853",
+     "cr": "0.910",
+     "rho_a": null,
+     "ave": "0.771",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "QDM",
+     "abbr": "QDM",
+     "items": [
+      {
+       "code": "QDM1",
+       "wording": null,
+       "loading": "0.853"
+      },
+      {
+       "code": "QDM2",
+       "wording": null,
+       "loading": "0.843"
+      },
+      {
+       "code": "QDM3",
+       "wording": null,
+       "loading": "0.890"
+      },
+      {
+       "code": "QDM4",
+       "wording": null,
+       "loading": "0.864"
+      }
+     ],
+     "alpha": "0.885",
+     "cr": "0.921",
+     "rho_a": null,
+     "ave": "0.744",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "USAT",
+     "abbr": "USAT",
+     "items": [
+      {
+       "code": "USAT1",
+       "wording": null,
+       "loading": "0.915"
+      },
+      {
+       "code": "USAT2",
+       "wording": null,
+       "loading": "0.837"
+      },
+      {
+       "code": "USAT3",
+       "wording": null,
+       "loading": "0.883"
+      }
+     ],
+     "alpha": "0.853",
+     "cr": "0.911",
+     "rho_a": null,
+     "ave": "0.773",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "SI",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.707"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.754"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.821"
+      },
+      {
+       "code": "SI4",
+       "wording": null,
+       "loading": "0.795"
+      }
+     ],
+     "alpha": "0.772",
+     "cr": "0.853",
+     "rho_a": null,
+     "ave": "0.594",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "TRA",
+     "abbr": "TRA",
+     "items": [
+      {
+       "code": "TRA1",
+       "wording": null,
+       "loading": "0.851"
+      },
+      {
+       "code": "TRA2",
+       "wording": null,
+       "loading": "0.819"
+      },
+      {
+       "code": "TRA3",
+       "wording": null,
+       "loading": "0.772"
+      }
+     ],
+     "alpha": "0.746",
+     "cr": "0.855",
+     "rho_a": null,
+     "ave": "0.663",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "USE",
+     "abbr": "USE",
+     "items": [
+      {
+       "code": "USE1",
+       "wording": null,
+       "loading": "0.719"
+      },
+      {
+       "code": "USE2",
+       "wording": null,
+       "loading": "0.773"
+      },
+      {
+       "code": "USE3",
+       "wording": null,
+       "loading": "0.786"
+      },
+      {
+       "code": "USE4",
+       "wording": null,
+       "loading": "0.796"
+      }
+     ],
+     "alpha": "0.769",
+     "cr": "0.853",
+     "rho_a": null,
+     "ave": "0.592",
+     "where": "Table 5 (DOM table 4)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PE -> USE",
+     "beta": "0.291",
+     "se": null,
+     "t": "3.273",
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.122)"
+    },
+    {
+     "path": "H2: EE -> USE",
+     "beta": "0.042",
+     "se": null,
+     "t": "0.491",
+     "p": "0.623",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.008)"
+    },
+    {
+     "path": "H3: SI -> USE",
+     "beta": "0.101",
+     "se": null,
+     "t": "1.495",
+     "p": "0.135",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.009)"
+    },
+    {
+     "path": "H4: FC -> USE",
+     "beta": "0.212",
+     "se": null,
+     "t": "2.863",
+     "p": "0.004",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.038)"
+    },
+    {
+     "path": "H5: TC -> USE",
+     "beta": "−0.186",
+     "se": null,
+     "t": "3.15",
+     "p": "0.002",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.075)"
+    },
+    {
+     "path": "H6: EP -> USE",
+     "beta": "0.253",
+     "se": null,
+     "t": "3.66",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.187)"
+    },
+    {
+     "path": "H7a: PANTH -> EE",
+     "beta": "0.275",
+     "se": null,
+     "t": "3.767",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.083)"
+    },
+    {
+     "path": "H7b: PAN -> EE",
+     "beta": "0.314",
+     "se": null,
+     "t": "4.034",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=0.108)"
+    },
+    {
+     "path": "H8a: USE -> USAT",
+     "beta": "0.69",
+     "se": null,
+     "t": "17.66",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=1.025)"
+    },
+    {
+     "path": "H8b: USE -> QDM",
+     "beta": "0.699",
+     "se": null,
+     "t": "14.377",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (Malaysia sample; f2=1.139)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "USE",
+     "value": "0.634"
+    },
+    {
+     "construct": "EE",
+     "value": "0.234"
+    },
+    {
+     "construct": "USAT",
+     "value": "0.503"
+    },
+    {
+     "construct": "QDM",
+     "value": "0.503"
+    }
+   ]
+  },
+  {
+   "label": "S2 U.S",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "ACC",
+     "abbr": "ACC",
+     "items": [
+      {
+       "code": "ACC1",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "ACC 2",
+       "wording": null,
+       "loading": "0.886"
+      },
+      {
+       "code": "ACC 3",
+       "wording": null,
+       "loading": "0.887"
+      }
+     ],
+     "alpha": "0.860",
+     "cr": "0.915",
+     "rho_a": null,
+     "ave": "0.781",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "BT",
+     "abbr": "BT",
+     "items": [
+      {
+       "code": "BT1",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "BT2",
+       "wording": null,
+       "loading": "0.925"
+      },
+      {
+       "code": "BT3",
+       "wording": null,
+       "loading": "0.900"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.934",
+     "rho_a": null,
+     "ave": "0.826",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "EE",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.886"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.880"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.883"
+      }
+     ],
+     "alpha": "0.904",
+     "cr": "0.932",
+     "rho_a": null,
+     "ave": "0.775",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "FC",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.848"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.784"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.820"
+      },
+      {
+       "code": "FC4",
+       "wording": null,
+       "loading": "0.864"
+      }
+     ],
+     "alpha": "0.848",
+     "cr": "0.898",
+     "rho_a": null,
+     "ave": "0.688",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "FN",
+     "abbr": "FN",
+     "items": [
+      {
+       "code": "FN1",
+       "wording": null,
+       "loading": "0.870"
+      },
+      {
+       "code": "FN2",
+       "wording": null,
+       "loading": "0.914"
+      },
+      {
+       "code": "FN3",
+       "wording": null,
+       "loading": "0.900"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.923",
+     "rho_a": null,
+     "ave": "0.801",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PANTH",
+     "abbr": "PANTH",
+     "items": [
+      {
+       "code": "PANTH1",
+       "wording": null,
+       "loading": "0.850"
+      },
+      {
+       "code": "PANTH2",
+       "wording": null,
+       "loading": "0.845"
+      },
+      {
+       "code": "PANTH3",
+       "wording": null,
+       "loading": "0.909"
+      }
+     ],
+     "alpha": "0.868",
+     "cr": "0.919",
+     "rho_a": null,
+     "ave": "0.791",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PAN",
+     "abbr": "PAN",
+     "items": [
+      {
+       "code": "PAN1",
+       "wording": null,
+       "loading": "0.880"
+      },
+      {
+       "code": "PAN2",
+       "wording": null,
+       "loading": "0.845"
+      },
+      {
+       "code": "PAN3",
+       "wording": null,
+       "loading": "0.877"
+      },
+      {
+       "code": "PAN4",
+       "wording": null,
+       "loading": "0.899"
+      }
+     ],
+     "alpha": "0.898",
+     "cr": "0.929",
+     "rho_a": null,
+     "ave": "0.767",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PE",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.886"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.911"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.882"
+      }
+     ],
+     "alpha": "0.911",
+     "cr": "0.937",
+     "rho_a": null,
+     "ave": "0.789",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "PC",
+     "abbr": "PC",
+     "items": [
+      {
+       "code": "PC1",
+       "wording": null,
+       "loading": "0.750"
+      },
+      {
+       "code": "PC2",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "PC3",
+       "wording": null,
+       "loading": "0.887"
+      }
+     ],
+     "alpha": "0.829",
+     "cr": "0.892",
+     "rho_a": null,
+     "ave": "0.734",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "QDM",
+     "abbr": "QDM",
+     "items": [
+      {
+       "code": "QDM1",
+       "wording": null,
+       "loading": "0.919"
+      },
+      {
+       "code": "QDM2",
+       "wording": null,
+       "loading": "0.925"
+      },
+      {
+       "code": "QDM3",
+       "wording": null,
+       "loading": "0.921"
+      },
+      {
+       "code": "QDM4",
+       "wording": null,
+       "loading": "0.899"
+      }
+     ],
+     "alpha": "0.936",
+     "cr": "0.954",
+     "rho_a": null,
+     "ave": "0.839",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "USAT",
+     "abbr": "USAT",
+     "items": [
+      {
+       "code": "USAT1",
+       "wording": null,
+       "loading": "0.948"
+      },
+      {
+       "code": "USAT2",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "USAT3",
+       "wording": null,
+       "loading": "0.930"
+      }
+     ],
+     "alpha": "0.927",
+     "cr": "0.954",
+     "rho_a": null,
+     "ave": "0.872",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "SI",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.741"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.781"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.850"
+      },
+      {
+       "code": "SI4",
+       "wording": null,
+       "loading": "0.846"
+      }
+     ],
+     "alpha": "0.820",
+     "cr": "0.881",
+     "rho_a": null,
+     "ave": "0.649",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "TRA",
+     "abbr": "TRA",
+     "items": [
+      {
+       "code": "TRA1",
+       "wording": null,
+       "loading": "0.923"
+      },
+      {
+       "code": "TRA2",
+       "wording": null,
+       "loading": "0.887"
+      },
+      {
+       "code": "TRA3",
+       "wording": null,
+       "loading": "0.892"
+      }
+     ],
+     "alpha": "0.884",
+     "cr": "0.928",
+     "rho_a": null,
+     "ave": "0.812",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "USE",
+     "abbr": "USE",
+     "items": [
+      {
+       "code": "USE1",
+       "wording": null,
+       "loading": "0.778"
+      },
+      {
+       "code": "USE2",
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": "USE3",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "USE4",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": "0.822",
+     "cr": "0.882",
+     "rho_a": null,
+     "ave": "0.653",
+     "where": "Table 5 (DOM table 4)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PE -> USE",
+     "beta": "0.24",
+     "se": null,
+     "t": "4.419",
+     "p": "0.009",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.065)"
+    },
+    {
+     "path": "H2: EE -> USE",
+     "beta": "0.021",
+     "se": null,
+     "t": "0.477",
+     "p": "0.580",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.003)"
+    },
+    {
+     "path": "H3: SI -> USE",
+     "beta": "0.168",
+     "se": null,
+     "t": "3.522",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.072)"
+    },
+    {
+     "path": "H4: FC -> USE",
+     "beta": "0.126",
+     "se": null,
+     "t": "3.026",
+     "p": "0.076",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.005)"
+    },
+    {
+     "path": "H5: TC -> USE",
+     "beta": "−0.141",
+     "se": null,
+     "t": "4.87",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.039)"
+    },
+    {
+     "path": "H6: EP -> USE",
+     "beta": "0.345",
+     "se": null,
+     "t": "8.504",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.302)"
+    },
+    {
+     "path": "H7a: PANTH -> EE",
+     "beta": "0.107",
+     "se": null,
+     "t": "1.825",
+     "p": "0.901",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.000)"
+    },
+    {
+     "path": "H7b: PAN -> EE",
+     "beta": "0.401",
+     "se": null,
+     "t": "6.856",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.122)"
+    },
+    {
+     "path": "H8a: USE -> USAT",
+     "beta": "0.653",
+     "se": null,
+     "t": "18.686",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=0.856)"
+    },
+    {
+     "path": "H8b: USE -> QDM",
+     "beta": "0.728",
+     "se": null,
+     "t": "24.759",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 9 (U.S sample; f2=1.375)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "USE",
+     "value": "0.696"
+    },
+    {
+     "construct": "EE",
+     "value": "0.248"
+    },
+    {
+     "construct": "USAT",
+     "value": "0.460"
+    },
+    {
+     "construct": "QDM",
+     "value": "0.578"
+    }
+   ]
+  }
+ ],
+ "notes": "Measurement Table 5: header 'Malaysia (n = 183) | U.S (n = 326)', columns Loadings, CA, CR, AVE per sample; CA/CR/AVE appear once per construct (on first item row). No rho_a. Item 'ACC 2','ACC 3' printed with a space. Structural Table 9 columns per sample: Path coefficient, t-value, p-value, f2, R2, Q2, VIF; R2/Q2/VIF cells are merged/ragged (only on some rows), so I took per-row coef,t,p,f2 and R2 from the first row of each endogenous block (USE from H1 row, EE from H7a, USAT from H8a, QDM from H8b). Row H7a US cells printed '0.107 | 1.825 | 0.901 | 0.000 | 0.248 | 0.239 | 2.689' (p 0.901 with t 1.825 looks inconsistent but is as printed). H1 US p printed 0.009 with t 4.419; H4 US p 0.076 with t 3.026 (inconsistent as printed). Minus signs printed as U+2212. No SE or CI columns, no Supported column. Q2/VIF not recorded."
+}

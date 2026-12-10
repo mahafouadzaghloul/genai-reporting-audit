@@ -1,0 +1,119 @@
+{
+ "rec": "972",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": {
+    "where": "Table 4 'Discriminant validity of the model' (DOM table 4), lower triangle incl. diagonal",
+    "labels": [
+     "BI",
+     "CPB",
+     "TPB",
+     "PU",
+     "PEU",
+     "PI",
+     "GAIA",
+     "PER"
+    ],
+    "matrix": [
+     [
+      "0.761",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.244",
+      "0.749",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.237",
+      "0.454",
+      "0.769",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.708",
+      "0.723",
+      "0.443",
+      "0.846",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.686",
+      "0.269",
+      "0.494",
+      "0.776",
+      "0.843",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.58",
+      "0.222",
+      "0.716",
+      "0.752",
+      "0.773",
+      "0.763",
+      "",
+      ""
+     ],
+     [
+      "−0.248",
+      "−0.011",
+      "0.04",
+      "−0.307",
+      "−0.265",
+      "−0.163",
+      "0.871",
+      ""
+     ],
+     [
+      "0.017",
+      "−0.005",
+      "0.121",
+      "0.005",
+      "−0.058",
+      "0.102",
+      "0.496",
+      "0.771"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As shown in Table 4, the square root of the AVE for each construct was greater than its correlations with all other constructs, indicating adequate discriminant validity and suggesting that the eight latent variables capture empirically distinct dimensions of teachers' GenAI-re[...]"
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Fornell-Larcker table (Table 4) read; same matrix serves as correlation matrix (diagonal values 0.749-0.871 described in text as sqrt(AVE)); not stored separately as correlations. Printed numbers that conflict with the claim: PI (Perceived Intention?) diagonal 0.763 is lower than its correlation with PEU (0.773) -> criterion not met for PI-PEU; all other diagonal values exceed their row/column correlations (checked by eye: PI also close to PU 0.752). Additional sentence (Discussion): 'the CPB-TPB correlation is moderate and is lower than the square roots of their AVEs, satisfying the Fornell-Larcker criterion and supporting discriminant validity.' Text: Standardized loadings ranged from 0.614 to 0.943; CR 0.793-0.904; AVE 0.561-0.760; alpha 0.723-0.904 (these ranges agree with Table 3). Table index shifts as DOM loads (Table 4 = measurement-validity Table 3 follows as 'Table 3. Test of convergent validity and composite reliability')."
+}

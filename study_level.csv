@@ -1,0 +1,83 @@
+rec,year,journal,status,included,method,region,n_samples,A1_correlations,A2_reliability,A3_loadings,A4_items,A5_N,A6_inference,A7_cmb,avail_score,n_checks_applicable,checks_applicable,n_confirmed,checks_failed,any_inconsistency,ma_ready
+36,2026,Frontiers in Digital Health,no usable statistics,False,Regression/other,not coded,1,0,0,0,1,1,1,0,3,1,C7_N,0,,0,0
+65,2026,Societies,extracted,True,Regression/other,Europe,1,0,1,0,1,1,1,0,4,2,C3_p_t;C7_N,0,,0,0
+66,2026,Journal of Economic and Administrative Sciences,no usable statistics,False,Regression/other,not coded,1,0,0,0,1,1,1,0,3,1,C3_p_t,0,,0,0
+110,2026,International Journal of Information Management,extracted,True,CB-SEM,Multi-region,1,1,1,1,1,1,1,1,7,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C7_N,0,,0,1
+119,2026,Behavioral Sciences,extracted,True,CB-SEM,East Asia,1,1,1,0,0,1,1,1,5,4,C3_p_t;C4_PSD;C5_FL;C7_N,0,,0,1
+142,2026,Education and Information Technologies,extracted,True,CB-SEM,East Asia,1,1,1,0,0,1,1,1,5,4,C3_p_t;C4_PSD;C5_FL;C7_N,0,,0,1
+146,2026,R and D Management,extracted,True,PLS-SEM,Europe,1,1,1,1,1,1,1,0,6,5,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL,2,C1_CR;C2_AVE,1,1
+155,2026,Frontiers in Psychology,extracted,True,CB-SEM,Not reported,1,1,1,1,0,1,1,1,6,4,C1_CR;C2_AVE;C3_p_t;C4_PSD,17,C1_CR;C2_AVE,1,1
+159,2026,Australasian Journal of Educational Technology,extracted,True,CB-SEM,Multi-region,2,1,1,1,1,1,0,1,6,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C7_N,0,,0,1
+164,2026,Journal of Information Technology Education: Innovations in Practice,extracted,True,PLS-SEM,Middle East & North Africa,1,1,1,0,0,1,1,1,5,5,C3_p_t;C4_PSD;C5_FL;C6_HTMT;C7_N,0,,0,1
+166,2026,Frontiers in Psychology,extracted,True,CB-SEM,East Asia,1,1,1,1,1,1,1,1,7,5,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL,0,,0,1
+172,2026,Emerging Science Journal,extracted,True,PLS-SEM,Middle East & North Africa,1,0,1,0,0,1,1,1,4,4,C3_p_t;C6_HTMT;C7_N;C9_impossible,2,C6_HTMT;C9_impossible,1,0
+186,2026,Discover Education,extracted,True,Regression/other,East Asia,1,1,1,0,1,1,1,1,6,2,C3_p_t;C7_N,0,,0,1
+227,2026,Humanities and Social Sciences Communications,extracted,True,CB-SEM,East Asia,1,1,1,1,0,1,1,0,5,4,C1_CR;C2_AVE;C4_PSD;C5_FL,0,,0,1
+229,2026,Journal of Decision Systems,extracted,True,Regression/other,Multi-region,1,0,0,0,0,1,1,0,2,0,,0,,0,0
+241,2026,Frontiers in Artificial Intelligence,excluded implausible data,False,PLS-SEM,not coded,1,1,1,1,1,1,1,0,6,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,3,C3_p_t,1,1
+249,2026,SAGE Open,extracted,True,PLS-SEM,East Asia,1,1,1,1,1,1,1,1,7,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C7_N,0,,0,1
+252,2026,Physical Review Physics Education Research,not eligible,False,Regression/other,not coded,1,1,0,0,0,0,1,0,2,0,,0,,0,0
+287,2026,Journal of Librarianship and Information Science,not eligible,False,PLS-SEM,not coded,1,0,0,0,1,1,0,0,2,2,C3_p_t;C7_N,1,C7_N,1,0
+306,2026,Journal of Innovation and Knowledge,extracted,True,PLS-SEM,Multi-region,2,0,1,1,0,1,1,1,5,3,C1_CR;C2_AVE;C3_p_t,6,C2_AVE;C3_p_t,1,0
+328,2026,Behavioral Sciences,extracted,True,CB-SEM,Europe,1,0,1,0,0,1,0,0,2,0,,0,,0,0
+337,2026,Journal of Education and e-Learning Research,extracted,True,Regression/other,South/Southeast Asia,1,1,1,0,1,1,1,0,5,2,C3_p_t;C4_PSD,0,,0,1
+364,2026,Administrative Sciences,extracted,True,PLS-SEM,South/Southeast Asia,1,1,1,1,1,1,1,1,7,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,0,,0,1
+368,2026,Humanities and Social Sciences Communications,extracted,True,PLS-SEM,Multi-region,2,0,1,1,0,1,1,1,5,4,C1_CR;C2_AVE;C3_p_t;C6_HTMT,14,C1_CR;C3_p_t,1,0
+375,2026,Journal of Civil Engineering and Management,extracted,True,PLS-SEM,East Asia,1,1,1,1,0,1,1,1,6,4,C1_CR;C2_AVE;C4_PSD;C5_FL,0,,0,1
+388,2026,Education Sciences,extracted,True,PLS-SEM,Middle East & North Africa,2,1,1,1,1,1,0,1,6,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C6_HTMT,18,C1_CR;C2_AVE,1,1
+397,2026,Frontiers in Education,extracted,True,PLS-SEM,South/Southeast Asia,1,1,1,1,0,1,1,0,5,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,0,,0,1
+411,2026,Frontiers in Psychology,not eligible,False,PLS-SEM,not coded,1,0,1,1,0,1,1,1,5,4,C1_CR;C2_AVE;C3_p_t;C6_HTMT,0,,0,0
+414,2026,Behaviour and Information Technology,extracted,True,CB-SEM,Europe,2,1,0,0,0,1,0,0,2,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C7_N,5,C1_CR;C2_AVE;C7_N,1,0
+426,2026,Acta Psychologica,extracted,True,PLS-SEM,East Asia,1,1,0,1,0,1,1,1,5,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,0,,0,0
+427,2026,Journal of Academic Librarianship,extracted,True,Regression/other,North America,1,0,0,0,0,1,1,0,2,1,C3_p_t,0,,0,0
+439,2026,BMC Medical Informatics and Decision Making,extracted,True,PLS-SEM,Not reported,1,1,1,1,0,1,1,0,5,4,C1_CR;C2_AVE;C4_PSD;C5_FL,6,C1_CR,1,1
+441,2026,Electronic Journal of Foreign Language Teaching,extracted,True,Regression/other,South/Southeast Asia,1,1,0,0,0,1,1,0,3,1,C4_PSD,0,,0,0
+461,2026,Humanities and Social Sciences Communications,extracted,True,CB-SEM,Not reported,1,1,1,0,0,1,0,1,4,2,C4_PSD;C7_N,0,,0,1
+501,2024,Systems,not eligible,False,PLS-SEM,not coded,1,1,1,1,1,1,1,0,6,4,C2_AVE;C3_p_t;C5_FL;C7_N,21,C3_p_t,1,1
+528,2026,Frontiers in Psychology,extracted,True,CB-SEM,East Asia,1,1,1,1,0,1,1,0,5,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C7_N,2,C4_PSD;C7_N,1,1
+540,2025,BMC Nursing,extracted,True,Regression/other,East Asia,1,1,1,0,0,1,1,0,4,2,C3_p_t;C7_N,0,,0,1
+546,2024,Education Sciences,extracted,True,PLS-SEM,Middle East & North Africa,1,1,0,1,1,1,1,0,5,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,1,C6_HTMT,1,0
+560,2025,Edelweiss Applied Science and Technology,extracted,True,Regression/other,East Asia,1,0,0,0,0,1,1,0,2,1,C3_p_t,0,,0,0
+561,2025,Education and Information Technologies,extracted,True,CB-SEM,Middle East & North Africa,1,0,1,1,1,1,1,0,5,4,C1_CR;C2_AVE;C3_p_t;C7_N,2,C1_CR,1,0
+629,2024,ACM Transactions on Software Engineering and Methodology,extracted,True,PLS-SEM,Multi-region,1,0,1,1,1,1,1,0,5,4,C1_CR;C2_AVE;C3_p_t;C6_HTMT,0,,0,0
+632,2026,Modern Supply Chain Research and Applications,not eligible,False,PLS-SEM,not coded,1,0,0,0,0,1,0,1,2,1,C3_p_t,0,,0,0
+635,2026,Cogent Education,extracted,True,Regression/other,Middle East & North Africa,1,1,1,0,0,1,1,0,4,1,C4_PSD,0,,0,1
+649,2026,Education and Information Technologies,extracted,True,CB-SEM,East Asia,1,1,1,1,1,1,1,0,6,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C7_N,0,,0,1
+668,2025,Scientific Reports,extracted,True,CB-SEM,Not reported,1,1,1,1,0,1,1,1,6,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C7_N,0,,0,1
+678,2025,Future Technology,no codeable constructs,False,CB-SEM,not coded,1,1,1,0,0,1,1,1,5,2,C3_p_t;C4_PSD,0,,0,1
+681,2025,International Journal of Educational Technology in Higher Education,extracted,True,Regression/other,Multi-region,1,1,0,0,1,1,1,0,4,3,C3_p_t;C4_PSD;C7_N,1,C7_N,1,0
+695,2025,"Technology, Knowledge and Learning",extracted,True,PLS-SEM,Europe,3,0,0,0,0,0,1,0,1,2,C3_p_t;C7_N,0,,0,0
+705,2025,Journal of Education and e-Learning Research,extracted,True,Regression/other,South/Southeast Asia,1,0,1,1,1,1,1,0,5,3,C1_CR;C2_AVE;C6_HTMT,0,,0,0
+736,2025,Data and Metadata,extracted,True,Regression/other,Latin America,1,1,1,1,0,1,0,0,4,2,C4_PSD;C7_N,0,,0,1
+747,2025,ACM Transactions on Software Engineering and Methodology,extracted,True,PLS-SEM,Multi-region,1,0,0,1,1,1,1,0,4,4,C1_CR;C2_AVE;C3_p_t;C6_HTMT,0,,0,0
+748,2025,Cogent Education,not eligible,False,PLS-SEM,not coded,1,0,0,1,1,1,1,0,4,3,C1_CR;C2_AVE;C3_p_t,4,C1_CR;C2_AVE,1,0
+752,2025,Journal of Medical Internet Research,no usable statistics,False,Regression/other,not coded,2,0,1,0,0,1,1,0,3,0,,0,,0,0
+777,2024,Behavioral Sciences,extracted,True,CB-SEM,East Asia,1,1,1,1,1,1,1,1,7,4,C1_CR;C2_AVE;C3_p_t;C4_PSD,11,C1_CR;C2_AVE,1,1
+790,2025,Financial Innovation,extracted,True,PLS-SEM,South/Southeast Asia,1,0,1,1,1,1,1,0,5,4,C1_CR;C2_AVE;C6_HTMT;C7_N,1,C2_AVE,1,0
+797,2026,Journalism Practice,no usable statistics,False,Regression/other,not coded,1,0,1,0,1,1,0,0,3,0,,0,,0,0
+803,2025,F1000Research,extracted,True,PLS-SEM,Sub-Saharan Africa,1,0,0,1,0,1,1,0,3,2,C3_p_t;C6_HTMT,6,C3_p_t,1,0
+806,2026,Journal of Business Ethics,extracted,True,PLS-SEM,Europe,1,1,1,1,0,1,1,1,6,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C7_N,0,,0,1
+811,2025,Behavioral Sciences,extracted,True,CB-SEM,North America,2,1,1,0,0,1,1,1,5,3,C4_PSD;C5_FL;C7_N,0,,0,1
+821,2025,Journal of Computer Information Systems,extracted,True,PLS-SEM,South/Southeast Asia,1,1,1,1,1,1,1,1,7,5,C1_CR;C2_AVE;C5_FL;C6_HTMT;C7_N,13,C1_CR;C2_AVE,1,1
+832,2026,Cogent Business and Management,extracted,True,CB-SEM,Sub-Saharan Africa,1,1,1,1,1,1,1,1,7,6,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT,1,C5_FL,1,1
+841,2026,NALANS: Journal of Narrative and Language Studies,no usable statistics,False,Regression/other,not coded,1,0,1,0,0,1,1,0,3,1,C3_p_t,0,,0,0
+852,2026,Journal of Enterprise Information Management,extracted,True,PLS-SEM,Not reported,1,0,1,0,1,1,1,1,5,1,C6_HTMT,0,,0,0
+892,2024,Oeconomia Copernicana,not eligible,False,PLS-SEM,not coded,1,1,1,1,1,1,1,1,7,5,C1_CR;C2_AVE;C3_p_t;C4_PSD;C6_HTMT,6,C1_CR;C2_AVE;C3_p_t,1,1
+899,2024,Education Sciences,extracted,True,PLS-SEM,Not reported,1,1,1,1,1,1,1,0,6,5,C1_CR;C2_AVE;C4_PSD;C5_FL;C6_HTMT,1,C1_CR,1,1
+928,2025,"Technology, Knowledge and Learning",extracted,True,Regression/other,Europe,3,0,0,0,1,1,1,0,3,1,C4_PSD,0,,0,0
+952,2026,PLOS One,extracted,True,CB-SEM,East Asia,1,1,1,1,1,1,1,1,7,7,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL;C6_HTMT;C7_N,0,,0,1
+954,2025,Journal of Business and Industrial Marketing,extracted,True,PLS-SEM,Not reported,2,0,1,0,0,1,0,0,2,1,C4_PSD,0,,0,0
+972,2026,Education Sciences,extracted,True,CB-SEM,East Asia,1,1,1,1,0,1,1,1,6,5,C1_CR;C2_AVE;C3_p_t;C4_PSD;C5_FL,2,C4_PSD;C5_FL,1,1
+993,2026,Frontiers in Psychology,extracted,True,CB-SEM,Not reported,1,1,1,1,0,1,1,0,5,1,C6_HTMT,0,,0,1
+997,2024,Applied Sciences (Switzerland),not eligible,False,CB-SEM,not coded,1,0,1,1,1,1,1,0,5,4,C1_CR;C2_AVE;C3_p_t;C7_N,4,C1_CR;C2_AVE;C3_p_t;C7_N,1,0
+1005,2024,Digital Health,extracted,True,CB-SEM,East Asia,1,0,1,1,1,1,1,1,6,3,C1_CR;C2_AVE;C3_p_t,0,,0,0
+1007,2024,"Journal of Logistics, Informatics and Service Science",extracted,True,PLS-SEM,Middle East & North Africa,1,0,1,1,0,1,1,0,4,5,C1_CR;C2_AVE;C3_p_t;C6_HTMT;C7_N,11,C1_CR;C2_AVE;C3_p_t;C7_N,1,0
+1013,2024,IEEE Access,extracted,True,PLS-SEM,South/Southeast Asia,1,0,1,1,1,1,1,0,5,3,C1_CR;C2_AVE;C6_HTMT,0,,0,0
+1016,2024,Frontiers in Artificial Intelligence,extracted,True,PLS-SEM,Latin America,1,1,1,1,1,1,0,0,5,4,C1_CR;C2_AVE;C4_PSD;C5_FL,5,C1_CR;C2_AVE,1,1
+1029,2023,AIUB Journal of Science and Engineering,extracted,True,PLS-SEM,South/Southeast Asia,1,1,1,0,0,1,1,0,4,1,C4_PSD,0,,0,1
+1061,2026,HUMAN TECHNOLOGY,extracted,True,Regression/other,Not reported,1,1,0,0,0,1,1,0,3,3,C3_p_t;C4_PSD;C7_N,0,,0,0
+1062,2026,INTERNATIONAL JOURNAL OF INSTRUCTION,extracted,True,CB-SEM,East Asia,1,0,1,1,0,1,1,0,4,3,C1_CR;C2_AVE;C3_p_t,0,,0,0
+1073,2026,INTERNATIONAL JOURNAL OF INSTRUCTION,no usable statistics,False,Regression/other,not coded,1,0,1,0,0,1,1,0,3,0,,0,,0,0
+1076,2026,IMPROVING SCHOOLS,no codeable constructs,False,Regression/other,not coded,1,1,0,0,0,1,1,1,4,2,C3_p_t;C4_PSD,0,,0,0
+1085,2026,FUTURE BUSINESS JOURNAL,not eligible,False,Regression/other,not coded,1,1,1,0,0,1,1,0,4,1,C3_p_t,0,,0,1
+1120,2026,INFORMATION COMMUNICATION & SOCIETY,extracted,True,CB-SEM,South/Southeast Asia,1,1,1,1,1,1,0,1,6,4,C1_CR;C2_AVE;C4_PSD;C5_FL,0,,0,1

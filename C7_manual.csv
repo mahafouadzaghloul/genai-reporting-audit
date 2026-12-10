@@ -1,0 +1,20 @@
+rec,sample,inconsistent,reason
+1007,S1,1,abstract 225 vs method 220 valid responses
+287,S1,1,method 305 analysed vs Table 16 N = 294 without explanation
+414,S2 Study 2,1,text 389 vs Table 6 note n = 365 without explanation
+528,S1,1,procedure 365 valid vs Table 2 N = 368
+681,S1,1,n = 193 (participants) vs 173 (abstract) vs df implying 153
+997,S1,1,184 valid responses vs 'final 92 valid samples' with gender counts summing to 184
+36,S1,0,subsets explained (knowledge filter; complete cases)
+1061,S1,0,AI-item subsample explained
+119,S1,0,sensitivity subsample explained
+186,S1,0,df 216 consistent with N = 221 and 4 predictors
+461,S1,0,effective sample size after weighting
+540,S1,0,collected 177 vs analysed 176
+561,S1,0,initial vs usable responses
+649,S1,0,pilot sample
+65,S1,0,df consistent with N = 838 and model predictors
+668,S1 quantitative,0,qualitative interview sample
+695,S2 T2 post-training,0,panel subset explained
+736,S1,0,population vs responses
+790,S1,0,gathered vs valid

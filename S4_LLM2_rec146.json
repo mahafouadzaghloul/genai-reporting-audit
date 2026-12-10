@@ -1,0 +1,205 @@
+{
+ "rec": "146",
+ "status": "ok",
+ "source": "doi -> onlinelibrary.wiley.com HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Structural readiness",
+     "abbr": "SR",
+     "items": [
+      {
+       "code": "SR1",
+       "wording": null,
+       "loading": "0.726"
+      },
+      {
+       "code": "SR2",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "SR3",
+       "wording": null,
+       "loading": "0,750"
+      }
+     ],
+     "alpha": "0.729",
+     "cr": "0.819",
+     "rho_a": null,
+     "ave": "0.602",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "Cultural readiness",
+     "abbr": "CR",
+     "items": [
+      {
+       "code": "CR1",
+       "wording": null,
+       "loading": "0.708"
+      },
+      {
+       "code": "CR2",
+       "wording": null,
+       "loading": "0.853"
+      },
+      {
+       "code": "CR3",
+       "wording": null,
+       "loading": "0.756"
+      },
+      {
+       "code": "CR4",
+       "wording": null,
+       "loading": "0.644"
+      },
+      {
+       "code": "CR5",
+       "wording": null,
+       "loading": "0.730"
+      }
+     ],
+     "alpha": "0.776",
+     "cr": "0.858",
+     "rho_a": null,
+     "ave": "0.550",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "AI literacy",
+     "abbr": "AIL",
+     "items": [
+      {
+       "code": "AIL1",
+       "wording": null,
+       "loading": "0.890"
+      },
+      {
+       "code": "AIL2",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "AIL3",
+       "wording": null,
+       "loading": "0.715"
+      }
+     ],
+     "alpha": "0.865",
+     "cr": "0.917",
+     "rho_a": null,
+     "ave": "0.787",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "Utilization of Gen AI",
+     "abbr": "U",
+     "items": [
+      {
+       "code": "U1",
+       "wording": null,
+       "loading": "0.703"
+      },
+      {
+       "code": "U2",
+       "wording": null,
+       "loading": "0.754"
+      },
+      {
+       "code": "U3",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "U4",
+       "wording": null,
+       "loading": "0.866"
+      },
+      {
+       "code": "U5",
+       "wording": null,
+       "loading": "0.795"
+      }
+     ],
+     "alpha": "0.835",
+     "cr": "0.887",
+     "rho_a": null,
+     "ave": "0.612",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "Impact on R&D",
+     "abbr": "I",
+     "items": [
+      {
+       "code": "I1",
+       "wording": null,
+       "loading": "0.703"
+      },
+      {
+       "code": "I2",
+       "wording": null,
+       "loading": "0.732"
+      },
+      {
+       "code": "I3",
+       "wording": null,
+       "loading": "0.843"
+      },
+      {
+       "code": "I4",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.765",
+     "cr": "0.852",
+     "rho_a": null,
+     "ave": "0.592",
+     "where": "Table 5 (DOM table 4)"
+    },
+    {
+     "name": "Innovation capacity",
+     "abbr": "IC",
+     "items": [
+      {
+       "code": "IC1",
+       "wording": null,
+       "loading": "0.816"
+      },
+      {
+       "code": "IC2",
+       "wording": null,
+       "loading": "0.869"
+      },
+      {
+       "code": "IC3",
+       "wording": null,
+       "loading": "0.806"
+      }
+     ],
+     "alpha": "0.770",
+     "cr": "0.870",
+     "rho_a": null,
+     "ave": "0.690",
+     "where": "Table 5 (DOM table 4)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Measurement table columns: Factor, Item, Factor loadings, Cronbach's alpha, CR, AVE. Item loadings printed in one cell per construct. SR3 loading printed '0,750' (comma decimal typo, as printed). Table caption number not confirmed (packet says Table 5). No rho_a. Item wording not transcribed."
+}

@@ -1,0 +1,199 @@
+{
+ "rec": "172",
+ "status": "ok",
+ "source": "doi -> ijournalse.org PDF viewer (pdf.js iframe), text layer of PDF page 9 (journal p.2128)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [
+    {
+     "name": "Anthopo",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.755",
+     "cr": "0.856",
+     "rho_a": "0.788",
+     "ave": "0.666",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "Behavior_Intention",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.812",
+     "cr": "0.876",
+     "rho_a": "0.818",
+     "ave": "0.639",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "Discomfort",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.775",
+     "cr": "0.869",
+     "rho_a": "0.781",
+     "ave": "0.689",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "IntrMotiv",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.807",
+     "cr": "0.886",
+     "rho_a": "0.810",
+     "ave": "0.722",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "Service Awar",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.841",
+     "cr": "0.904",
+     "rho_a": "0.845",
+     "ave": "0.759",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "Trust",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.758",
+     "cr": "0.861",
+     "rho_a": "0.776",
+     "ave": "0.674",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "insecurity",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.630",
+     "cr": "0.811",
+     "rho_a": "1.235",
+     "ave": "0.689",
+     "where": "Table 3 p.2128"
+    },
+    {
+     "name": "optimism",
+     "abbr": null,
+     "items": [],
+     "alpha": "0.837",
+     "cr": "0.891",
+     "rho_a": "0.845",
+     "ave": "0.672",
+     "where": "Table 3 p.2128"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 5 p.2128 (Discriminant validity based on the HTMT method)",
+    "labels": [
+     "Anthopo",
+     "Behavior_Intention",
+     "Discomfort",
+     "IntrMotiv",
+     "ServiceAwar",
+     "Trust",
+     "insecurity",
+     "optimism"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.773",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.806",
+      "0.442",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.816",
+      "0.876",
+      "0.561",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.498",
+      "0.397",
+      "0.387",
+      "0.258",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.774",
+      "1.096",
+      "0.470",
+      "0.888",
+      "0.517",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.669",
+      "0.478",
+      "0.773",
+      "0.517",
+      "0.228",
+      "0.572",
+      "",
+      ""
+     ],
+     [
+      "0.764",
+      "0.810",
+      "0.615",
+      "0.945",
+      "0.238",
+      "0.854",
+      "0.594",
+      ""
+     ]
+    ],
+    "claim": "Most HTMT values remained below the recommended thresholds of 0.85 and 0.90, although a few values exceeded these thresholds. Therefore, discriminant validity was generally satisfactory, but the results should be interpreted with caution."
+   },
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Measurement table is Table 3 'Model Measurement (FL, AVE, and CR)' with columns Cronbach's alpha, Composite reliability (rho_a), Composite reliability (rho_c), AVE; NO item loadings printed despite 'FL' in title. Constructs: rho_a stored in rho_a, rho_c in cr. insecurity rho_a printed 1.235 (>1). HTMT is Table 5 (lower triangle, diagonal blank, first row empty); includes Trust-Behavior_Intention 1.096. Earlier text (p.2128): 'To test discriminant validity, a correlation matrix was computed among the model variables, as shown in Table 3, where the results indicate the square roots of the AVE indices in the matrix, the largest values in the column and row to which they belong.' but Table 3 contains no correlation matrix/Fornell-Larcker. Also: 'Table 5 indicates that there are no issues concerning convergent validity, as the minimum thresholds for FL, CR, and AVE are achieved.' Harman single-factor 38.56% (Table 4) not recorded. Diagonal for HTMT left blank."
+}

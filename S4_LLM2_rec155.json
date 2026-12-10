@@ -1,0 +1,273 @@
+{
+ "rec": "155",
+ "status": "ok",
+ "source": "doi -> frontiersin.org full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived usefulness (PU)",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.838"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.738"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": "0.715"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Perceived ease of use (PEOU)",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": "0.758"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": "0.749"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": "0.690"
+      }
+     ],
+     "alpha": "0.78",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "AI adoption intention (AAI)",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": null,
+       "loading": "0.791"
+      },
+      {
+       "code": "AAI2",
+       "wording": null,
+       "loading": "0.743"
+      },
+      {
+       "code": "AAI3",
+       "wording": null,
+       "loading": "0.736"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.66",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Challenge technostress (CTS)",
+     "abbr": "CTS",
+     "items": [
+      {
+       "code": "CTS1",
+       "wording": null,
+       "loading": "0.691"
+      },
+      {
+       "code": "CTS2",
+       "wording": null,
+       "loading": "0.785"
+      },
+      {
+       "code": "CTS3",
+       "wording": null,
+       "loading": "0.629"
+      },
+      {
+       "code": "CTS4",
+       "wording": null,
+       "loading": "0.792"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Hindrance technostress (HTS)",
+     "abbr": "HTS",
+     "items": [
+      {
+       "code": "HTS1",
+       "wording": null,
+       "loading": "0.748"
+      },
+      {
+       "code": "HTS2",
+       "wording": null,
+       "loading": "0.670"
+      },
+      {
+       "code": "HTS3",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "HTS4",
+       "wording": null,
+       "loading": "0.748"
+      }
+     ],
+     "alpha": "0.84",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.65",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Occupational well-being (OWB)",
+     "abbr": "OWB",
+     "items": [
+      {
+       "code": "OWB1",
+       "wording": null,
+       "loading": "0.871"
+      },
+      {
+       "code": "OWB2",
+       "wording": null,
+       "loading": "0.660"
+      },
+      {
+       "code": "OWB3",
+       "wording": null,
+       "loading": "0.755"
+      },
+      {
+       "code": "OWB4",
+       "wording": null,
+       "loading": "0.692"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Organizational support (OS)",
+     "abbr": "OS",
+     "items": [
+      {
+       "code": "OS1",
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": "OS2",
+       "wording": null,
+       "loading": "0.757"
+      },
+      {
+       "code": "OS3",
+       "wording": null,
+       "loading": "0.767"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.83",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Technology self-efficacy (TSE)",
+     "abbr": "TSE",
+     "items": [
+      {
+       "code": "TSE1",
+       "wording": null,
+       "loading": "0.645"
+      },
+      {
+       "code": "TSE2",
+       "wording": null,
+       "loading": "0.761"
+      },
+      {
+       "code": "TSE3",
+       "wording": null,
+       "loading": "0.716"
+      }
+     ],
+     "alpha": "0.75",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 3 (DOM table 2)"
+    },
+    {
+     "name": "Workload (WL)",
+     "abbr": "WL",
+     "items": [
+      {
+       "code": "WL1",
+       "wording": null,
+       "loading": "0.788"
+      },
+      {
+       "code": "WL2",
+       "wording": null,
+       "loading": "0.760"
+      }
+     ],
+     "alpha": "0.75",
+     "cr": "0.80",
+     "rho_a": null,
+     "ave": "0.67",
+     "where": "Table 3 (DOM table 2)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table has columns Construct/item, lambda, alpha, CR, AVE; construct rows carry alpha/CR/AVE (2 decimals), item rows carry loadings (3 decimals). No rho_a. 9 constructs, 30 items. Item wording not transcribed."
+}

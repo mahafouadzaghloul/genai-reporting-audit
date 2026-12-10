@@ -1,0 +1,246 @@
+{
+ "rec": "1007",
+ "status": "ok",
+ "source": "doi -> aasmr.org PDF viewer, screenshots pp.8-10 of PDF",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "RA",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.887"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.863"
+      }
+     ],
+     "alpha": "0.870",
+     "cr": "0.911",
+     "rho_a": null,
+     "ave": "0.720",
+     "where": "Table 1 p.162-163"
+    },
+    {
+     "name": "COMPLEX",
+     "abbr": "COMPLEX",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.794"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.776"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.741"
+      }
+     ],
+     "alpha": "0.776",
+     "cr": "0.856",
+     "rho_a": null,
+     "ave": "0.597",
+     "where": "Table 1 p.162-163"
+    },
+    {
+     "name": "COMP",
+     "abbr": "COMP",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.811"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.761"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.884",
+     "cr": "0.920",
+     "rho_a": null,
+     "ave": "0.742",
+     "where": "Table 1 p.162-163"
+    },
+    {
+     "name": "TRIAL",
+     "abbr": "TRIAL",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.853"
+      }
+     ],
+     "alpha": "0.794",
+     "cr": "0.865",
+     "rho_a": null,
+     "ave": "0.617",
+     "where": "Table 1 p.162-163"
+    },
+    {
+     "name": "G-AI",
+     "abbr": "G-AI",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.727"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.775"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.813"
+      }
+     ],
+     "alpha": "0.895",
+     "cr": "0.919",
+     "rho_a": null,
+     "ave": "0.655",
+     "where": "Table 1 p.162-163"
+    },
+    {
+     "name": "SCRES",
+     "abbr": "SCRES",
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.818"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.856"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.790"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.915",
+     "rho_a": null,
+     "ave": "0.730",
+     "where": "Table 1 p.162-163"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "RA -> G-AI",
+     "beta": "0.161",
+     "se": "0.049",
+     "t": "3.305",
+     "p": "0.001",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 p.163"
+    },
+    {
+     "path": "COMPLEX -> G-AI",
+     "beta": "0.111",
+     "se": "0.049",
+     "t": "2.26",
+     "p": "0.036",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 p.163"
+    },
+    {
+     "path": "COMP -> G-AI",
+     "beta": "0.342",
+     "se": "0.051",
+     "t": "6.648",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 p.163"
+    },
+    {
+     "path": "TRIAL -> G-AI",
+     "beta": "0.133",
+     "se": "0.044",
+     "t": "3.005",
+     "p": "0.003",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 p.163"
+    },
+    {
+     "path": "G-AI -> SCR",
+     "beta": "0.317",
+     "se": "0.040",
+     "t": "7.941",
+     "p": "0.000",
+     "ci": null,
+     "supported": null,
+     "where": "Table 3 p.163"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "G-AI",
+     "value": "0.606"
+    }
+   ]
+  }
+ ],
+ "notes": "Item column empty (no item codes). SCRES loadings: 3 on p.162 plus 2 continuation rows (0.856, 0.790) at top of p.163 in blank construct cell; assigned to SCRES (20 items total=5 constructs x3 +5). Hypotheses labelled H1-H5 in table; text says H1-H4 supported, no Supported column. Table 3 last path printed 'G-AI -> SCR'. Text: 'R2 of 0.606' for G-AI; 'variance in supply chain resilience was 464%' (as printed). Structural model has 5 paths only; no CI column."
+}

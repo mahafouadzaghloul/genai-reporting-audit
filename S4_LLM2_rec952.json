@@ -1,0 +1,636 @@
+{
+ "rec": "952",
+ "status": "ok",
+ "source": "doi -> journals.plos.org article; tables are images (T5,6,7,9) read by rendering inline larger image and screenshots (no download)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "615",
+     "where": "Abstract / Table 2 / Methods",
+     "quote": "survey data from 615 university teachers in Qingdao, China"
+    },
+    {
+     "value": "615 valid (86.9% valid response rate)",
+     "where": "Methods",
+     "quote": "The final sample comprised 615 valid responses, corresponding to a valid response rate of 86.9%."
+    },
+    {
+     "value": "602 minimum",
+     "where": "Methods (G*Power)",
+     "quote": "The final valid sample of 615 participants exceeded the a priori minimum requirement of 602."
+    },
+    {
+     "value": "74+98+121+82+153+87",
+     "where": "Methods",
+     "quote": "six participating universities contributed 74, 98, 121, 82, 153, and 87 valid responses, respectively, yielding a total of 615"
+    }
+   ],
+   "software": "IBM SPSS Statistics 29, AMOS 26",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test and unmeasured latent method construct (ULMC)",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "GenAI Basic Understanding",
+     "abbr": "GenAI-BU",
+     "items": [
+      {
+       "code": "GenAI-BU1",
+       "wording": null,
+       "loading": ".812"
+      },
+      {
+       "code": "GenAI-BU2",
+       "wording": null,
+       "loading": ".815"
+      },
+      {
+       "code": "GenAI-BU3",
+       "wording": null,
+       "loading": ".847"
+      },
+      {
+       "code": "GenAI-BU4",
+       "wording": null,
+       "loading": ".789"
+      },
+      {
+       "code": "GenAI-BU5",
+       "wording": null,
+       "loading": ".787"
+      },
+      {
+       "code": "GenAI-BU6",
+       "wording": null,
+       "loading": ".795"
+      },
+      {
+       "code": "GenAI-BU7",
+       "wording": null,
+       "loading": ".826"
+      }
+     ],
+     "alpha": ".930",
+     "cr": ".930",
+     "rho_a": null,
+     "ave": ".657",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "GenAI in Teaching",
+     "abbr": "GenAI-TE",
+     "items": [
+      {
+       "code": "GenAI-TE1",
+       "wording": null,
+       "loading": ".793"
+      },
+      {
+       "code": "GenAI-TE2",
+       "wording": null,
+       "loading": ".781"
+      },
+      {
+       "code": "GenAI-TE3",
+       "wording": null,
+       "loading": ".776"
+      },
+      {
+       "code": "GenAI-TE4",
+       "wording": null,
+       "loading": ".794"
+      },
+      {
+       "code": "GenAI-TE5",
+       "wording": null,
+       "loading": ".799"
+      },
+      {
+       "code": "GenAI-TE6",
+       "wording": null,
+       "loading": ".813"
+      },
+      {
+       "code": "GenAI-TE7",
+       "wording": null,
+       "loading": ".771"
+      },
+      {
+       "code": "GenAI-TE8",
+       "wording": null,
+       "loading": ".786"
+      },
+      {
+       "code": "GenAI-TE9",
+       "wording": null,
+       "loading": ".772"
+      },
+      {
+       "code": "GenAI-TE10",
+       "wording": null,
+       "loading": ".787"
+      },
+      {
+       "code": "GenAI-TE11",
+       "wording": null,
+       "loading": ".773"
+      },
+      {
+       "code": "GenAI-TE12",
+       "wording": null,
+       "loading": ".788"
+      }
+     ],
+     "alpha": ".951",
+     "cr": ".951",
+     "rho_a": null,
+     "ave": ".618",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "GenAI in Research",
+     "abbr": "GenAI-RE",
+     "items": [
+      {
+       "code": "GenAI-RE1",
+       "wording": null,
+       "loading": ".789"
+      },
+      {
+       "code": "GenAI-RE2",
+       "wording": null,
+       "loading": ".799"
+      },
+      {
+       "code": "GenAI-RE3",
+       "wording": null,
+       "loading": ".759"
+      },
+      {
+       "code": "GenAI-RE4",
+       "wording": null,
+       "loading": ".802"
+      },
+      {
+       "code": "GenAI-RE5",
+       "wording": null,
+       "loading": ".797"
+      },
+      {
+       "code": "GenAI-RE6",
+       "wording": null,
+       "loading": ".749"
+      },
+      {
+       "code": "GenAI-RE7",
+       "wording": null,
+       "loading": ".818"
+      },
+      {
+       "code": "GenAI-RE8",
+       "wording": null,
+       "loading": ".781"
+      }
+     ],
+     "alpha": ".928",
+     "cr": ".929",
+     "rho_a": null,
+     "ave": ".619",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "GenAI Professional Engagement",
+     "abbr": "GenAI-PE",
+     "items": [
+      {
+       "code": "GenAI-PE1",
+       "wording": null,
+       "loading": ".784"
+      },
+      {
+       "code": "GenAI-PE2",
+       "wording": null,
+       "loading": ".808"
+      },
+      {
+       "code": "GenAI-PE3",
+       "wording": null,
+       "loading": ".804"
+      },
+      {
+       "code": "GenAI-PE4",
+       "wording": null,
+       "loading": ".765"
+      },
+      {
+       "code": "GenAI-PE5",
+       "wording": null,
+       "loading": ".774"
+      },
+      {
+       "code": "GenAI-PE6",
+       "wording": null,
+       "loading": ".778"
+      },
+      {
+       "code": "GenAI-PE7",
+       "wording": null,
+       "loading": ".799"
+      },
+      {
+       "code": "GenAI-PE8",
+       "wording": null,
+       "loading": ".794"
+      }
+     ],
+     "alpha": ".929",
+     "cr": ".929",
+     "rho_a": null,
+     "ave": ".622",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "Perceived Usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": ".796"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": ".768"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": ".780"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": ".786"
+      },
+      {
+       "code": "PU5",
+       "wording": null,
+       "loading": ".751"
+      },
+      {
+       "code": "PU6",
+       "wording": null,
+       "loading": ".815"
+      }
+     ],
+     "alpha": ".914",
+     "cr": ".905",
+     "rho_a": null,
+     "ave": ".613",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "Perceived Ease of Use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": ".801"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": ".738"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": ".647"
+      },
+      {
+       "code": "PEOU4",
+       "wording": null,
+       "loading": ".757"
+      },
+      {
+       "code": "PEOU5",
+       "wording": null,
+       "loading": ".714"
+      },
+      {
+       "code": "PEOU6",
+       "wording": null,
+       "loading": ".798"
+      }
+     ],
+     "alpha": ".880",
+     "cr": ".881",
+     "rho_a": null,
+     "ave": ".554",
+     "where": "Table 5 Factor loadings and convergent validity"
+    },
+    {
+     "name": "GenAI Use Continuance Intention",
+     "abbr": "GenAI-UCI",
+     "items": [
+      {
+       "code": "GenAI-UCI1",
+       "wording": null,
+       "loading": ".884"
+      },
+      {
+       "code": "GenAI-UCI2",
+       "wording": null,
+       "loading": ".865"
+      },
+      {
+       "code": "GenAI-UCI3",
+       "wording": null,
+       "loading": ".885"
+      },
+      {
+       "code": "GenAI-UCI4",
+       "wording": null,
+       "loading": ".847"
+      },
+      {
+       "code": "GenAI-UCI5",
+       "wording": null,
+       "loading": ".861"
+      },
+      {
+       "code": "GenAI-UCI6",
+       "wording": null,
+       "loading": ".862"
+      },
+      {
+       "code": "GenAI-UCI7",
+       "wording": null,
+       "loading": ".868"
+      },
+      {
+       "code": "GenAI-UCI8",
+       "wording": null,
+       "loading": ".855"
+      }
+     ],
+     "alpha": ".960",
+     "cr": ".960",
+     "rho_a": null,
+     "ave": ".750",
+     "where": "Table 5 Factor loadings and convergent validity"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 6 Correlation and the square root of AVE (an AVE column also printed: .657 .618 .619 .622 .613 .554 .750)",
+    "labels": [
+     "GenAI Basic Understanding",
+     "GenAI in Teaching",
+     "GenAI in Research",
+     "GenAI Professional Engagement",
+     "Perceived Usefulness",
+     "Perceived Ease of Use",
+     "GenAI Use Continuance Intention"
+    ],
+    "matrix": [
+     [
+      ".811",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".368***",
+      ".786",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".479***",
+      ".477***",
+      ".787",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".316***",
+      ".363***",
+      ".368***",
+      ".789",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".387***",
+      ".433***",
+      ".413***",
+      ".350***",
+      ".783",
+      "",
+      ""
+     ],
+     [
+      ".083",
+      "−.067",
+      ".036",
+      "−.080",
+      ".132**",
+      ".744",
+      ""
+     ],
+     [
+      ".251***",
+      ".289***",
+      ".329***",
+      ".387***",
+      ".282***",
+      ".108*",
+      ".866"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "In each case, the square root of the AVE exceeded the correlations between the corresponding construct and all other constructs, supporting discriminant validity."
+   },
+   "htmt": {
+    "where": "Table 7 HTMT values for discriminant validity assessment (lower triangle; column order = row order)",
+    "labels": [
+     "GenAI Use Continuance Intention",
+     "GenAI Professional Engagement",
+     "GenAI in Research",
+     "GenAI in Teaching",
+     "GenAI Basic Understanding",
+     "Perceived Ease of Use",
+     "Perceived Usefulness"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".387",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".330",
+      ".368",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".289",
+      ".363",
+      ".478",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".252",
+      ".314",
+      ".482",
+      ".369",
+      "",
+      "",
+      ""
+     ],
+     [
+      ".111",
+      ".079",
+      ".052",
+      ".069",
+      ".088",
+      "",
+      ""
+     ],
+     [
+      ".280",
+      ".353",
+      ".416",
+      ".438",
+      ".387",
+      ".138",
+      ""
+     ]
+    ],
+    "claim": "all HTMT values were below the recommended threshold of 0.85, providing further evidence of adequate discriminant validity among the constructs."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: GenAI-BU -> PEOU",
+     "beta": ".088 (std.); B=.087",
+     "se": ".044",
+     "t": "1.973",
+     "p": "0.048",
+     "ci": "[−.00003,.17922]",
+     "supported": "Not robustly supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H2: GenAI-TE -> PU",
+     "beta": ".301 (std.); B=.302",
+     "se": ".047",
+     "t": "6.410",
+     "p": "<.001",
+     "ci": "[.1777,.4210]",
+     "supported": "Supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H3: GenAI-RE -> PU",
+     "beta": ".230 (std.); B=.240",
+     "se": ".049",
+     "t": "4.906",
+     "p": "<.001",
+     "ci": "[.1050,.3546]",
+     "supported": "Supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H4: GenAI-PE -> PU",
+     "beta": ".208 (std.); B=.214",
+     "se": ".046",
+     "t": "4.692",
+     "p": "<.001",
+     "ci": "[.0949,.3187]",
+     "supported": "Supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H5: PEOU -> PU",
+     "beta": ".166 (std.); B=.161",
+     "se": ".040",
+     "t": "3.994",
+     "p": "<.001",
+     "ci": "[.0672,.2533]",
+     "supported": "Supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H6: PU -> GenAI-UCI",
+     "beta": ".276 (std.); B=.298",
+     "se": ".044",
+     "t": "6.765",
+     "p": "<.001",
+     "ci": "[.1801,.3642]",
+     "supported": "Supported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    },
+    {
+     "path": "H7: PEOU -> GenAI-UCI",
+     "beta": ".067 (std.); B=.070",
+     "se": ".045",
+     "t": "1.583",
+     "p": ".114",
+     "ci": "[−.0217,.1628]",
+     "supported": "Unsupported",
+     "where": "Table 9 (CR=critical ratio; CI bias-corrected bootstrap 5000)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "PEOU",
+     "value": "0.8% (text)"
+    },
+    {
+     "construct": "PU",
+     "value": "21.5% (text)"
+    },
+    {
+     "construct": "GenAI-UCI",
+     "value": "8.7% (text)"
+    }
+   ]
+  }
+ ],
+ "notes": "Control rec. Table 5 alpha/CR/AVE printed once on first item row of each construct; PU alpha .914 vs CR .905 (CR below alpha); no rho_a. Table 6 diag (bold) = sqrt AVE with AVE column; sqrt AVE .744-.866; all diag exceed off-diagonal correlations in printed numbers. Table 7 HTMT max .482 (text: all below 0.85). Table 9: B (unstandardized), SE, CR, p, beta, 95% bias-corrected CI, Decision; H1 p 0.048 with CI [−.00003,.17922] labelled 'Not robustly supported'. R2 only in text as percentages (PEOU 0.8%, PU 21.5%, GenAI-UCI 8.7%). Table 10 indirect effects not read (not requested). Table 4 ULMC not stored."
+}

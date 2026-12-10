@@ -1,0 +1,854 @@
+{
+ "rec": "388",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1 Gen Y",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "AI Competency Capability (AICC)",
+     "abbr": "AICC",
+     "items": [
+      {
+       "code": "AICC1",
+       "wording": null,
+       "loading": "0.78"
+      },
+      {
+       "code": "AICC2",
+       "wording": null,
+       "loading": "0.81"
+      },
+      {
+       "code": "AICC3",
+       "wording": null,
+       "loading": "0.75"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Utilisation Behaviour (AIUB)",
+     "abbr": "AIUB",
+     "items": [
+      {
+       "code": "AIUB1",
+       "wording": null,
+       "loading": "0.76"
+      },
+      {
+       "code": "AIUB2",
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": "AIUB3",
+       "wording": null,
+       "loading": "0.74"
+      }
+     ],
+     "alpha": "0.78",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.59",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Usability (PU)",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.77"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.80"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.75"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": "0.73"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Strategic Value (PSV)",
+     "abbr": "PSV",
+     "items": [
+      {
+       "code": "PSV1",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "PSV2",
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": "PSV3",
+       "wording": null,
+       "loading": "0.81"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.65",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI ethical awareness (AIEA)",
+     "abbr": "AIEA",
+     "items": [
+      {
+       "code": "AIEA1",
+       "wording": null,
+       "loading": "0.74"
+      },
+      {
+       "code": "AIEA2",
+       "wording": null,
+       "loading": "0.77"
+      },
+      {
+       "code": "AIEA3",
+       "wording": null,
+       "loading": "0.73"
+      },
+      {
+       "code": "AIEA4",
+       "wording": null,
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.79",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.58",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Academic Engagement (AE)",
+     "abbr": "AE",
+     "items": [
+      {
+       "code": "AE1",
+       "wording": null,
+       "loading": "0.78"
+      },
+      {
+       "code": "AE2",
+       "wording": null,
+       "loading": "0.80"
+      },
+      {
+       "code": "AE3",
+       "wording": null,
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.62",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Self-Efficacy (AISE)",
+     "abbr": "AISE",
+     "items": [
+      {
+       "code": "AISE1",
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": "AISE2",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "AISE3",
+       "wording": null,
+       "loading": "0.77"
+      }
+     ],
+     "alpha": "0.82",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Performance Outcomes (PPO)",
+     "abbr": "PPO",
+     "items": [
+      {
+       "code": "PPO1",
+       "wording": null,
+       "loading": "0.75"
+      },
+      {
+       "code": "PPO2",
+       "wording": null,
+       "loading": "0.78"
+      },
+      {
+       "code": "PPO3",
+       "wording": null,
+       "loading": "0.76"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.85",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Responsible AI behaviour (RAIUB)",
+     "abbr": "RAIUB",
+     "items": [
+      {
+       "code": "RAIUB1",
+       "wording": null,
+       "loading": "0.77"
+      },
+      {
+       "code": "RAIUB2",
+       "wording": null,
+       "loading": "0.80"
+      },
+      {
+       "code": "RAIUB3",
+       "wording": null,
+       "loading": "0.78"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Adoption Intention (AAI)",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": null,
+       "loading": "0.81"
+      },
+      {
+       "code": "AAI2",
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": "AAI3",
+       "wording": null,
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.66",
+     "where": "Table 6 (DOM table 7)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 9 'Full HTMT Matrix for Gen Y and Gen Z' (DOM table 10), Generation Y block",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "—",
+      "0.71",
+      "0.66",
+      "0.68",
+      "0.59",
+      "0.62",
+      "0.73",
+      "0.57",
+      "0.58",
+      "0.69"
+     ],
+     [
+      "0.71",
+      "—",
+      "0.69",
+      "0.74",
+      "0.61",
+      "0.74",
+      "0.68",
+      "0.63",
+      "0.60",
+      "0.73"
+     ],
+     [
+      "0.66",
+      "0.69",
+      "—",
+      "0.76",
+      "0.56",
+      "0.60",
+      "0.63",
+      "0.58",
+      "0.55",
+      "0.77"
+     ],
+     [
+      "0.68",
+      "0.74",
+      "0.76",
+      "—",
+      "0.59",
+      "0.63",
+      "0.65",
+      "0.60",
+      "0.57",
+      "0.78"
+     ],
+     [
+      "0.59",
+      "0.61",
+      "0.56",
+      "0.59",
+      "—",
+      "0.57",
+      "0.58",
+      "0.54",
+      "0.72",
+      "0.60"
+     ],
+     [
+      "0.62",
+      "0.74",
+      "0.60",
+      "0.63",
+      "0.57",
+      "—",
+      "0.61",
+      "0.70",
+      "0.56",
+      "0.64"
+     ],
+     [
+      "0.73",
+      "0.68",
+      "0.63",
+      "0.65",
+      "0.58",
+      "0.61",
+      "—",
+      "0.59",
+      "0.57",
+      "0.66"
+     ],
+     [
+      "0.57",
+      "0.63",
+      "0.58",
+      "0.60",
+      "0.54",
+      "0.70",
+      "0.59",
+      "—",
+      "0.52",
+      "0.61"
+     ],
+     [
+      "0.58",
+      "0.60",
+      "0.55",
+      "0.57",
+      "0.72",
+      "0.56",
+      "0.57",
+      "0.52",
+      "—",
+      "0.58"
+     ],
+     [
+      "0.69",
+      "0.73",
+      "0.77",
+      "0.78",
+      "0.60",
+      "0.64",
+      "0.66",
+      "0.61",
+      "0.58",
+      "—"
+     ]
+    ],
+    "claim": "As presented in Table 9, all HTMT values for the Gen Y sample remained below the commonly recommended thresholds, indicating satisfactory construct distinctiveness."
+   },
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  },
+  {
+   "label": "S2 Gen Z",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "AI Competency Capability (AICC)",
+     "abbr": "AICC",
+     "items": [
+      {
+       "code": "AICC1",
+       "wording": null,
+       "loading": "0.85"
+      },
+      {
+       "code": "AICC2",
+       "wording": null,
+       "loading": "0.87"
+      },
+      {
+       "code": "AICC3",
+       "wording": null,
+       "loading": "0.82"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.68",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Utilisation Behaviour (AIUB)",
+     "abbr": "AIUB",
+     "items": [
+      {
+       "code": "AIUB1",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "AIUB2",
+       "wording": null,
+       "loading": "0.86"
+      },
+      {
+       "code": "AIUB3",
+       "wording": null,
+       "loading": "0.83"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Usability (PU)",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.89"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.91"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "PU4",
+       "wording": null,
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.74",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Strategic Value (PSV)",
+     "abbr": "PSV",
+     "items": [
+      {
+       "code": "PSV1",
+       "wording": null,
+       "loading": "0.90"
+      },
+      {
+       "code": "PSV2",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "PSV3",
+       "wording": null,
+       "loading": "0.89"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.76",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI ethical awareness (AIEA)",
+     "abbr": "AIEA",
+     "items": [
+      {
+       "code": "AIEA1",
+       "wording": null,
+       "loading": "0.86"
+      },
+      {
+       "code": "AIEA2",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "AIEA3",
+       "wording": null,
+       "loading": "0.85"
+      },
+      {
+       "code": "AIEA4",
+       "wording": null,
+       "loading": "0.87"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Academic Engagement (AE)",
+     "abbr": "AE",
+     "items": [
+      {
+       "code": "AE1",
+       "wording": null,
+       "loading": "0.87"
+      },
+      {
+       "code": "AE2",
+       "wording": null,
+       "loading": "0.89"
+      },
+      {
+       "code": "AE3",
+       "wording": null,
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.88",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.71",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Self-Efficacy (AISE)",
+     "abbr": "AISE",
+     "items": [
+      {
+       "code": "AISE1",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "AISE2",
+       "wording": null,
+       "loading": "0.90"
+      },
+      {
+       "code": "AISE3",
+       "wording": null,
+       "loading": "0.87"
+      }
+     ],
+     "alpha": "0.89",
+     "cr": "0.92",
+     "rho_a": null,
+     "ave": "0.73",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Perceived Performance Outcomes (PPO)",
+     "abbr": "PPO",
+     "items": [
+      {
+       "code": "PPO1",
+       "wording": null,
+       "loading": "0.86"
+      },
+      {
+       "code": "PPO2",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "PPO3",
+       "wording": null,
+       "loading": "0.85"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "Responsible AI behaviour (RAIUB)",
+     "abbr": "RAIUB",
+     "items": [
+      {
+       "code": "RAIUB1",
+       "wording": null,
+       "loading": "0.85"
+      },
+      {
+       "code": "RAIUB2",
+       "wording": null,
+       "loading": "0.87"
+      },
+      {
+       "code": "RAIUB3",
+       "wording": null,
+       "loading": "0.84"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 6 (DOM table 7)"
+    },
+    {
+     "name": "AI Adoption Intention (AAI)",
+     "abbr": "AAI",
+     "items": [
+      {
+       "code": "AAI1",
+       "wording": null,
+       "loading": "0.90"
+      },
+      {
+       "code": "AAI2",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "AAI3",
+       "wording": null,
+       "loading": "0.91"
+      }
+     ],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.78",
+     "where": "Table 6 (DOM table 7)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 9 (DOM table 10), Generation Z block",
+    "labels": [
+     "AICC",
+     "AIUB",
+     "PU",
+     "PSV",
+     "AIEA",
+     "AE",
+     "AISE",
+     "PPO",
+     "RAIUB",
+     "AAI"
+    ],
+    "matrix": [
+     [
+      "—",
+      "0.82",
+      "0.79",
+      "0.80",
+      "0.68",
+      "0.70",
+      "0.84",
+      "0.65",
+      "0.66",
+      "0.81"
+     ],
+     [
+      "0.82",
+      "—",
+      "0.83",
+      "0.85",
+      "0.70",
+      "0.85",
+      "0.78",
+      "0.72",
+      "0.69",
+      "0.86"
+     ],
+     [
+      "0.79",
+      "0.83",
+      "—",
+      "0.88",
+      "0.67",
+      "0.69",
+      "0.74",
+      "0.64",
+      "0.62",
+      "0.89"
+     ],
+     [
+      "0.80",
+      "0.85",
+      "0.88",
+      "—",
+      "0.69",
+      "0.72",
+      "0.76",
+      "0.67",
+      "0.64",
+      "0.90"
+     ],
+     [
+      "0.68",
+      "0.70",
+      "0.67",
+      "0.69",
+      "—",
+      "0.66",
+      "0.68",
+      "0.61",
+      "0.79",
+      "0.70"
+     ],
+     [
+      "0.70",
+      "0.85",
+      "0.69",
+      "0.72",
+      "0.66",
+      "—",
+      "0.71",
+      "0.81",
+      "0.65",
+      "0.74"
+     ],
+     [
+      "0.84",
+      "0.78",
+      "0.74",
+      "0.76",
+      "0.68",
+      "0.71",
+      "—",
+      "0.66",
+      "0.65",
+      "0.77"
+     ],
+     [
+      "0.65",
+      "0.72",
+      "0.64",
+      "0.67",
+      "0.61",
+      "0.81",
+      "0.66",
+      "—",
+      "0.59",
+      "0.68"
+     ],
+     [
+      "0.66",
+      "0.69",
+      "0.62",
+      "0.64",
+      "0.79",
+      "0.65",
+      "0.65",
+      "0.59",
+      "—",
+      "0.67"
+     ],
+     [
+      "0.81",
+      "0.86",
+      "0.89",
+      "0.90",
+      "0.70",
+      "0.74",
+      "0.77",
+      "0.68",
+      "0.67",
+      "—"
+     ]
+    ],
+    "claim": "Within the sampled Gen Z participants, comparatively higher HTMT values were observed for the construct pairs PSV–AAI (0.90), PU–AAI (0.89), AIUB–AAI (0.86), AIUB–AE (0.85), and PSV–AIUB (0.85)... Accordingly, the relatively high HTMT values do not suggest a lack of discriminant validity but rather reflect the close conceptual relationships among AIC, PU, strategic value, utilisa[...]"
+   },
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Measurement table is the DOM table 7 (caption number taken as Table 6): header 'Construct | Loading | AVE | CR | α' each split Gen Y | Gen Z; construct rows carry AVE, CR, alpha (loading cells empty), item rows carry loadings; 2 decimals. No rho_a. AIEA has 4 items (AIEA1-4). Wording not transcribed (Table A1). HTMT matrix is full symmetric with '—' on diagonal, printed as such. Gen Z HTMT: PSV-AAI 0.90, PU-AAI 0.89, AIUB-AAI 0.86, AIUB-AE 0.85, PSV-AIUB 0.85; a separate Table 10 gives bootstrap 95% CIs for these 5 pairs (PSV-AAI 0.84-0.96 etc., 'Discriminant Validity: Supported') - text: 'the 95% bootstrap confidence intervals for all critical construct pairs remained below 1.00, satisfying the HTMT inference criterion'. Text also says Gen Y 'all HTMT values ... remained below the commonly recommended thresholds' (thresholds not specified)."
+}

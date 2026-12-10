@@ -1,0 +1,337 @@
+{
+ "rec": "997",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction (<br>-separated cells expanded)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived usefulness",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.960"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.962"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.953"
+      }
+     ],
+     "alpha": "0.978",
+     "cr": "0.9712",
+     "rho_a": null,
+     "ave": "0.9184",
+     "where": "Table 3"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": null,
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": "0.954"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": "0.973"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": "0.974"
+      }
+     ],
+     "alpha": "0.988",
+     "cr": "0.9774",
+     "rho_a": null,
+     "ave": "0.9352",
+     "where": "Table 3"
+    },
+    {
+     "name": "Trust",
+     "abbr": null,
+     "items": [
+      {
+       "code": "TRU1",
+       "wording": null,
+       "loading": "0.924"
+      },
+      {
+       "code": "TRU2",
+       "wording": null,
+       "loading": "0.968"
+      },
+      {
+       "code": "TRU3",
+       "wording": null,
+       "loading": "0.912"
+      }
+     ],
+     "alpha": "0.954",
+     "cr": "0.9542",
+     "rho_a": null,
+     "ave": "0.8742",
+     "where": "Table 3"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": null,
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.961"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.793"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.868"
+      }
+     ],
+     "alpha": "0.937",
+     "cr": "0.9083",
+     "rho_a": null,
+     "ave": "0.7686",
+     "where": "Table 3"
+    },
+    {
+     "name": "Emotional risk",
+     "abbr": null,
+     "items": [
+      {
+       "code": "ER 1",
+       "wording": null,
+       "loading": "0.662"
+      },
+      {
+       "code": "ER 2",
+       "wording": null,
+       "loading": "0.711"
+      },
+      {
+       "code": "ER 3",
+       "wording": null,
+       "loading": "0.899"
+      },
+      {
+       "code": "ER 4",
+       "wording": null,
+       "loading": "0.508"
+      }
+     ],
+     "alpha": "0.748",
+     "cr": "0.7952",
+     "rho_a": null,
+     "ave": "0.5025",
+     "where": "Table 3"
+    },
+    {
+     "name": "Subjective norm",
+     "abbr": null,
+     "items": [
+      {
+       "code": "SN1",
+       "wording": null,
+       "loading": "0.650"
+      },
+      {
+       "code": "SN2",
+       "wording": null,
+       "loading": "0.567"
+      },
+      {
+       "code": "SN3",
+       "wording": null,
+       "loading": "0.753"
+      }
+     ],
+     "alpha": "0.705",
+     "cr": "0.7975",
+     "rho_a": null,
+     "ave": "0.5012",
+     "where": "Table 3"
+    },
+    {
+     "name": "Functional risk",
+     "abbr": null,
+     "items": [
+      {
+       "code": "FR1",
+       "wording": null,
+       "loading": "0.746"
+      },
+      {
+       "code": "FR 2",
+       "wording": null,
+       "loading": "0.439"
+      },
+      {
+       "code": "FR 3",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "FR 4",
+       "wording": null,
+       "loading": "0.802"
+      }
+     ],
+     "alpha": "0.806",
+     "cr": "0.7937",
+     "rho_a": null,
+     "ave": "0.5014",
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: TRU -> BI",
+     "beta": "0.118",
+     "se": null,
+     "t": "7.294",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H2a: FR -> TRU",
+     "beta": "0.138",
+     "se": null,
+     "t": "2.781",
+     "p": "0.047",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H2b: ER -> TRU",
+     "beta": "0.201",
+     "se": null,
+     "t": "0.019",
+     "p": "0.985",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H3: PU -> TRU",
+     "beta": "0.120",
+     "se": null,
+     "t": "2.675",
+     "p": "0.007",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H4: PEOU -> TRU",
+     "beta": "0.097",
+     "se": null,
+     "t": "−1.172",
+     "p": "0.241",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H5: SN -> TRU",
+     "beta": "0.099",
+     "se": null,
+     "t": "1.717",
+     "p": "0.086",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H6a: PU -> FR",
+     "beta": "0.111",
+     "se": null,
+     "t": "1.005",
+     "p": "0.315",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H6b: PU -> ER",
+     "beta": "0.110",
+     "se": null,
+     "t": "3.456",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H7a: PEOU -> FR",
+     "beta": "0.100",
+     "se": null,
+     "t": "4.863",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H7b: PEOU -> ER",
+     "beta": "0.080",
+     "se": null,
+     "t": "−0.289",
+     "p": "0.772",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H8a: SN -> FR",
+     "beta": "0.122",
+     "se": null,
+     "t": "1.101",
+     "p": "0.271",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    },
+    {
+     "path": "H8b: SN -> ER",
+     "beta": "0.116",
+     "se": null,
+     "t": "0.889",
+     "p": "0.374",
+     "ci": null,
+     "supported": "Unsupported",
+     "where": "Table 5 (structural; DOM table 5)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Table 3 columns: Latent Variables | Observed Variables | Standardized Factor Loading | Cronbach's alpha | CR (Critical Ration) | AVE; items/loadings stacked with <br> in single cells (order of codes and values matches). Item codes printed 'ER 1..4' and 'FR1, FR 2..4' with spaces. 4-decimal CR/AVE. Structural table (code, path, beta, T-value, p-value, Outcome) printed, no SE/CI/R2. Printed oddities: H1 beta 0.118 with t 7.294; H2b beta 0.201 with t 0.019 (p 0.985); H3 t 2.675 p 0.007 labelled 'Unsupported'; H2a t 2.781 p 0.047 'Supported'; H4/H7b t negative with positive beta (0.097 vs -1.172; 0.080 vs -0.289). Table 3 alpha PEOU 0.988 > CR 0.9774; BI CR 0.9083 < alpha 0.937. Fit table (chi2 484.006, GFI 0.743) not stored. Wording in Table 2 not transcribed."
+}

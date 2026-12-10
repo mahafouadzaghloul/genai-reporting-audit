@@ -1,0 +1,475 @@
+{
+ "rec": "668",
+ "status": "ok",
+ "source": "doi -> nature.com article /tables/1-8 pages (HTML)",
+ "samples": [
+  {
+   "label": "S1 quantitative",
+   "n_statements": [
+    {
+     "value": "394",
+     "where": "Abstract / Table 3",
+     "quote": "empirically examined based on data from 394 participants"
+    },
+    {
+     "value": "420 collected, 394 valid",
+     "where": "Methods",
+     "quote": "A total of 420 questionnaires were collected. After removing 26 incomplete or untruthful responses, 394 valid questionnaires were retained"
+    },
+    {
+     "value": "30",
+     "where": "Table 1 (qualitative interviews)",
+     "quote": "Demographic characteristics of the respondents (N = 30)."
+    },
+    {
+     "value": "394",
+     "where": "Table 3",
+     "quote": "Demographic characteristics of the respondents (N = 394)."
+    }
+   ],
+   "software": "SPSS 26 (reliability), AMOS 23.0 (SEM)",
+   "method": "CB-SEM",
+   "cmb_assessed": true,
+   "cmb_how": "Harman's single-factor test",
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "PT",
+     "abbr": "PT",
+     "items": [
+      {
+       "code": "PT1",
+       "wording": null,
+       "loading": "0.775"
+      },
+      {
+       "code": "PT2",
+       "wording": null,
+       "loading": "0.736"
+      },
+      {
+       "code": "PT3",
+       "wording": null,
+       "loading": "0.645"
+      }
+     ],
+     "alpha": "0.761",
+     "cr": "0.763",
+     "rho_a": null,
+     "ave": "0.519",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "PU",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.795"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.782"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.675"
+      }
+     ],
+     "alpha": "0.793",
+     "cr": "0.796",
+     "rho_a": null,
+     "ave": "0.566",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "PEU",
+     "abbr": "PEU",
+     "items": [
+      {
+       "code": "PEU1",
+       "wording": null,
+       "loading": "0.703"
+      },
+      {
+       "code": "PEU2",
+       "wording": null,
+       "loading": "0.697"
+      },
+      {
+       "code": "PEU3",
+       "wording": null,
+       "loading": "0.840"
+      },
+      {
+       "code": "PEU4",
+       "wording": null,
+       "loading": "0.743"
+      }
+     ],
+     "alpha": "0.832",
+     "cr": "0.835",
+     "rho_a": null,
+     "ave": "0.559",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "SI",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.794"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.722"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.717"
+      },
+      {
+       "code": "SI4",
+       "wording": null,
+       "loading": "0.715"
+      }
+     ],
+     "alpha": "0.825",
+     "cr": "0.827",
+     "rho_a": null,
+     "ave": "0.544",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "OQ",
+     "abbr": "OQ",
+     "items": [
+      {
+       "code": "OQ1",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "OQ2",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "OQ3",
+       "wording": null,
+       "loading": "0.777"
+      }
+     ],
+     "alpha": "0.857",
+     "cr": "0.859",
+     "rho_a": null,
+     "ave": "0.671",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "PI",
+     "abbr": "PI",
+     "items": [
+      {
+       "code": "PI1",
+       "wording": null,
+       "loading": "0.742"
+      },
+      {
+       "code": "PI2",
+       "wording": null,
+       "loading": "0.903"
+      },
+      {
+       "code": "PI3",
+       "wording": null,
+       "loading": "0.640"
+      },
+      {
+       "code": "PI4",
+       "wording": null,
+       "loading": "0.815"
+      }
+     ],
+     "alpha": "0.858",
+     "cr": "0.860",
+     "rho_a": null,
+     "ave": "0.610",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "PV",
+     "abbr": "PV",
+     "items": [
+      {
+       "code": "PV1",
+       "wording": null,
+       "loading": "0.712"
+      },
+      {
+       "code": "PV2",
+       "wording": null,
+       "loading": "0.791"
+      },
+      {
+       "code": "PV3",
+       "wording": null,
+       "loading": "0.738"
+      }
+     ],
+     "alpha": "0.789",
+     "cr": "0.792",
+     "rho_a": null,
+     "ave": "0.559",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    },
+    {
+     "name": "PUI",
+     "abbr": "PUI",
+     "items": [
+      {
+       "code": "PUI1",
+       "wording": null,
+       "loading": "0.765"
+      },
+      {
+       "code": "PUI2",
+       "wording": null,
+       "loading": "0.803"
+      },
+      {
+       "code": "PUI3",
+       "wording": null,
+       "loading": "0.772"
+      }
+     ],
+     "alpha": "0.822",
+     "cr": "0.823",
+     "rho_a": null,
+     "ave": "0.609",
+     "where": "Table 4 'The reliability and validity of the measurement tool'"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table 5 Discriminant validity analysis, lower triangle incl. diagonal",
+    "labels": [
+     "PUI",
+     "PV",
+     "PI",
+     "OQ",
+     "SI",
+     "PEU",
+     "PU (printed as 'PUI' in row 7)",
+     "PT"
+    ],
+    "matrix": [
+     [
+      "0.780",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.541",
+      "0.748",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.373",
+      "0.334",
+      "0.781",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.580",
+      "0.431",
+      "0.295",
+      "0.819",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.552",
+      "0.387",
+      "0.281",
+      "0.517",
+      "0.738",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.548",
+      "0.398",
+      "0.267",
+      "0.324",
+      "0.320",
+      "0.748",
+      "",
+      ""
+     ],
+     [
+      "0.580",
+      "0.489",
+      "0.310",
+      "0.530",
+      "0.574",
+      "0.390",
+      "0.752",
+      ""
+     ],
+     [
+      "0.529",
+      "0.463",
+      "0.415",
+      "0.393",
+      "0.390",
+      "0.417",
+      "0.457",
+      "0.720"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "As shown in Table 5, the square roots of the AVE values for each construct were greater than the correlation coefficients between that construct and other constructs, further confirming that the measurement model demonstrates good discriminant validity."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PEU -> PU",
+     "beta": "0.386 (std.); B=0.371",
+     "se": null,
+     "t": "6.072 (C.R.)",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H2: PEU -> PUI",
+     "beta": "0.310 (std.); B=0.224",
+     "se": null,
+     "t": "4.674 (C.R.)",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H3: PU -> PUI",
+     "beta": "0.172 (std.); B=0.130",
+     "se": null,
+     "t": "2.379 (C.R.)",
+     "p": "0.017",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H4: OQ -> PUI",
+     "beta": "0.279 (std.); B=0.211",
+     "se": null,
+     "t": "4.100 (C.R.)",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H5: OQ -> PT",
+     "beta": "0.392 (std.); B=0.346",
+     "se": null,
+     "t": "5.997 (C.R.)",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H6: SI -> PUI",
+     "beta": "0.226 (std.); B=0.184",
+     "se": null,
+     "t": "3.331 (C.R.)",
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H7: PV -> PUI",
+     "beta": "0.197 (std.); B=0.142",
+     "se": null,
+     "t": "2.993 (C.R.)",
+     "p": "0.003",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H8: PI -> PUI",
+     "beta": "0.096 (std.); B=0.061",
+     "se": null,
+     "t": "1.657 (C.R.)",
+     "p": "0.097",
+     "ci": null,
+     "supported": "Rejected",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H9: PT -> PUI",
+     "beta": "0.171 (std.); B=0.146",
+     "se": null,
+     "t": "2.450 (C.R.)",
+     "p": "0.014",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 7 Direct effects test"
+    },
+    {
+     "path": "H3a: PEU -> PU -> PUI",
+     "beta": "0.1166",
+     "se": "0.0233",
+     "t": null,
+     "p": null,
+     "ci": "[0.0703, 0.1626]",
+     "supported": "Supported",
+     "where": "Table 8 Indirect effects test"
+    },
+    {
+     "path": "H9a: OQ -> PT -> PUI",
+     "beta": "0.0943",
+     "se": "0.0211",
+     "t": null,
+     "p": null,
+     "ci": "[0.0567, 0.1381]",
+     "supported": "Supported",
+     "where": "Table 8 Indirect effects test"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Control rec. Table 4 columns: Constructs | Mean | SD | FL | alpha | AVE | CR (item rows give Mean, SD, FL; alpha/AVE/CR on first item row). 8 constructs. Table 5 (F-L): row/column labels PUI, PV, PI, OQ, SI, PEU, PU, PT in header but row 7 printed as 'PUI' (duplicate label; I interpret as PU, did not rename in data except labels list); lower triangle with diagonal (sqrt AVE: e.g. OQ 0.819 = sqrt 0.671). Table 7 (direct effects): columns Hypotheses | Path | B | beta | C.R | p | Results; beta stored in beta ('std.') with B in text; p '***' for <0.001; no SE column; H8 rejected (p 0.097). Table 8 indirect: effect, S.E, 95% CI LLCI/ULCI, Supported. No R2 located (not read). Table 6 model fit not stored. Qualitative sample N=30 (Table 1) with coding Table 2. Mixed methods paper."
+}

@@ -1,0 +1,101 @@
+{
+ "rec": "832",
+ "status": "ok",
+ "source": "doi -> tandfonline.com full text; Table 5 opened via 'Display Table' popup (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": {
+    "where": "Table 5 'Construct reliability, convergent validity and discriminant validity (N = 368)': columns CR | AVE | MSV | MaxR(H) | ASR | PAI | EAX | PTS | PWP | ITU | PJD; matrix part = last 7 columns, lower triangle incl. diagonal",
+    "labels": [
+     "AI Skills Readiness",
+     "GenAI Intensity",
+     "Employee Anxiety",
+     "Training Support",
+     "Work Productivity",
+     "Intention to Use GenAI",
+     "Training Support (7th row, duplicate label as printed)"
+    ],
+    "matrix": [
+     [
+      "0.871",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.209",
+      "0.871",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.325",
+      "0.346",
+      "0.760",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.213",
+      "0.537",
+      "0.236",
+      "0.804",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.215",
+      "0.486",
+      "0.515",
+      "0.360",
+      "0.826",
+      "",
+      ""
+     ],
+     [
+      "0.212",
+      "0.578",
+      "0.393",
+      "0.740",
+      "0.502",
+      "0.729",
+      ""
+     ],
+     [
+      "0.388",
+      "0.300",
+      "0.392",
+      "0.184",
+      "0.312",
+      "0.281",
+      "0.722"
+     ]
+    ],
+    "diag_is": "sqrtAVE",
+    "claim": "The results indicate that these conditions are satisfied for all constructs, confirming that each construct is empirically distinct from the others."
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 5 is a combined table: CR, AVE, MSV, MaxR(H) then lower-triangular correlation matrix with sqrt(AVE) on diagonal; column headers ASR, PAI, EAX, PTS, PWP, ITU, PJD map to the 7 rows in order. Row labels as printed: 'AI Skills Readiness','GenAI Intensity','Employee Anxiety','Training Support','Work Productivity','Intention to Use GenAI','Training Support' (last row label duplicated; per packet it corresponds to PJD, I did not rename). Row CR/AVE/MSV/MaxR(H): AI Skills Readiness | CR 0.863 | AVE 0.759 | MSV 0.151 | MaxR(H) 0.863 // GenAI Intensity | CR 0.940 | AVE 0.759 | MSV 0.334 | MaxR(H) 0.945 // Employee Anxiety | CR 0.872 | AVE 0.578 | MSV 0.265 | MaxR(H) 0.886 // Training Support | CR 0.879 | AVE 0.647 | MSV 0.548 | MaxR(H) 0.907 // Work Productivity | CR 0.915 | AVE 0.683 | MSV 0.265 | MaxR(H) 0.923 // Intention to Use GenAI | CR 0.849 | AVE 0.531 | MSV 0.548 | MaxR(H) 0.856 // Training Support (7th row) | CR 0.813 | AVE 0.521 | MSV 0.154 | MaxR(H) 0.814. Printed numbers that conflict with the claim: Intention to Use GenAI (ITU) diagonal 0.729 < its correlation 0.740 with Training Support (PTS); ITU AVE 0.531 < MSV 0.548 and Training Support AVE 0.647 vs MSV 0.548 fine; also Training Support (PTS) row MSV 0.548 equals ITU MSV. Quoted text: 'According to Fornell and Larcker (1981), discriminant validity is established when the square root of AVE for each construct is greater than its correlations with other constructs. In addition, MSV values should be lower than the corresponding AVE values. The results indicate that these conditions are satisfied for all constructs, confirming that each construct is empirically distinct from the others.' Also: 'All HTMT values are below the recommended threshold of 0.85 (strict criterion) and 0.90 (liberal criterion)' (HTMT Table 6 not read). Text mentions 'As shown in Table 3, ... CR values ranging from 0.813 to 0.940' and 'AVE values reported in Table 4 range from 0.521 to 0.759' (table numbers in text do not match Table 5 which holds CR/AVE)."
+}

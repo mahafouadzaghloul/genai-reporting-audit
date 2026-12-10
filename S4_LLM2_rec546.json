@@ -1,0 +1,84 @@
+{
+ "rec": "546",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 4 (DOM table 5): combined matrix - diagonal = sqrt(AVE) (italic), above diagonal = construct correlations, below diagonal = HTMT values (per caption)",
+    "labels": [
+     "BI",
+     "EE",
+     "HM",
+     "HT",
+     "PE",
+     "SI"
+    ],
+    "matrix": [
+     [
+      "0.96",
+      "0.89",
+      "0.89",
+      "0.82",
+      "0.9",
+      "0.85"
+     ],
+     [
+      "0.85",
+      "0.96",
+      "0.83",
+      "0.82",
+      "0.84",
+      "0.83"
+     ],
+     [
+      "0.86",
+      "0.83",
+      "0.97",
+      "0.78",
+      "0.88",
+      "0.81"
+     ],
+     [
+      "0.85",
+      "0.85",
+      "0.81",
+      "0.93",
+      "0.74",
+      "0.79"
+     ],
+     [
+      "0.85",
+      "0.84",
+      "0.84",
+      "0.77",
+      "0.96",
+      "0.81"
+     ],
+     [
+      "0.84",
+      "0.85",
+      "0.85",
+      "0.83",
+      "0.85",
+      "0.94"
+     ]
+    ],
+    "claim": "Because every value in Table 4 is below the 0.85 threshold, the discriminant validity is maintained."
+   },
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Packet hint said HTMT 'Table 1 only' but HTMT appears as a combined Fornell-Larcker/HTMT matrix in Table 4 (caption: 'Discriminant validity using the criterion of [66] and the heterotrait-monotrait method (HTMT). The diagonal and italicized elements are the square roots of the average variance extracted (AVE). Above the diagonal, the elements represent the correlations between the constructs. Below the diagonal are the HTMT values'). Full 6x6 matrix stored exactly as printed (full cells, not triangularised). HTMT values (below diagonal) include 0.86 (HM-BI) and many 0.85 (equal to threshold), so the claim 'every value ... below the 0.85 threshold' conflicts with printed numbers (0.86 > 0.85; several = 0.85). Preceding text: 'It is recommended to use the HTMT threshold of 0.90 when the constructs are conceptually comparable. A lower requirement of 0.85 is suggested by [65] for more distinct entities.' Above-diagonal correlations of 0.89/0.90 for BI as printed. Table 3 (Cronbach alpha/CR/AVE) not stored (not in 'read')."
+}

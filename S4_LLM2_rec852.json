@@ -1,0 +1,372 @@
+{
+ "rec": "852",
+ "status": "ok",
+ "source": "doi -> emerald.com article HTML (passed Cloudflare check on its own); DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Fairness",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.876"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.670"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.860"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.871"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.786"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.834"
+      }
+     ],
+     "alpha": "0.901",
+     "cr": null,
+     "rho_a": "0.924",
+     "ave": "0.671",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Accountability",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.806"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.655"
+      }
+     ],
+     "alpha": "0.633",
+     "cr": null,
+     "rho_a": "0.803",
+     "ave": "0.578",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Transparency",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.833"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.819"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.813"
+      }
+     ],
+     "alpha": "0.759",
+     "cr": null,
+     "rho_a": "0.862",
+     "ave": "0.675",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Accuracy",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.850"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.849"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.906"
+      }
+     ],
+     "alpha": "0.837",
+     "cr": null,
+     "rho_a": "0.902",
+     "ave": "0.755",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Autonomy",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.739"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.804"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.793"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.817"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.784"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.799"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.818"
+      }
+     ],
+     "alpha": "0.900",
+     "cr": null,
+     "rho_a": "0.920",
+     "ave": "0.630",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "GenAI usage",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.848"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.886"
+      }
+     ],
+     "alpha": "0.850",
+     "cr": null,
+     "rho_a": "0.900",
+     "ave": "0.760",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Ethical leadership",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.730"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.617"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.828"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.837"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.821"
+      }
+     ],
+     "alpha": "0.820",
+     "cr": null,
+     "rho_a": "0.870",
+     "ave": "0.600",
+     "where": "Table 3 'Measurement model statistics'"
+    },
+    {
+     "name": "Organizational performance",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.910"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.873"
+      }
+     ],
+     "alpha": "0.860",
+     "cr": null,
+     "rho_a": "0.910",
+     "ave": "0.780",
+     "where": "Table 3 'Measurement model statistics'"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 4 Heterotrait-monotrait (HTMT) ratio, lower triangle, diagonal blank (as printed)",
+    "labels": [
+     "Fairness",
+     "Accountability",
+     "Transparency",
+     "Accuracy",
+     "Autonomy",
+     "GenAI usage",
+     "Ethical leadership",
+     "Organizational performance"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.187",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.143",
+      "0.488",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.599",
+      "0.137",
+      "0.321",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.454",
+      "0.150",
+      "0.329",
+      "0.612",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.420",
+      "0.058",
+      "0.216",
+      "0.469",
+      "0.373",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.390",
+      "0.156",
+      "0.242",
+      "0.440",
+      "0.384",
+      "0.347",
+      "",
+      ""
+     ],
+     [
+      "0.497",
+      "0.080",
+      "0.224",
+      "0.582",
+      "0.520",
+      "0.658",
+      "0.393",
+      ""
+     ]
+    ],
+    "claim": null
+   },
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Measurement table is Table 3 'Measurement model statistics': columns Construct and item | Mean | SD | VIF | Loading | AVE | alpha | rho | Source; AVE/alpha/rho printed on construct header row (rho type unspecified -> stored in rho_a; no CR column, cr left null); item rows give wording, Mean, SD, VIF, loading (wording/VIF/Mean/SD not stored; item codes absent). Item counts: Fairness 6, Accountability 3, Transparency 3, Accuracy 3, Autonomy 7, GenAI usage 3, Ethical leadership 5, Organizational performance 3. Item order = printed order. Oddities: Accountability alpha 0.633; Ethical leadership item 2 loading 0.617; Table 1 (pilot) alpha Fairness 0.465. Table 4 (HTMT, 8x8 lower triangle, diagonal and first row blank) read; no discriminant-validity sentence recorded (not read). Correlation matrix is HTMT not Pearson correlations. Page also exposes a duplicate of each table (hidden modal copies)."
+}

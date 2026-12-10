@@ -1,0 +1,353 @@
+{
+ "rec": "705",
+ "status": "ok",
+ "source": "doi -> asianonlinejournals.com JEELR article PDF viewer (pdf text + screenshots)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "280",
+     "where": "Results, before Fig 3",
+     "quote": "total number of valid responses remaining was 280"
+    },
+    {
+     "value": "approx 70% of initial responses (initial approx 400 implied, not stated as a number)",
+     "where": "Results",
+     "quote": "accounting for approximately 70% of the total initial responses"
+    }
+   ],
+   "software": null,
+   "method": "PLS-SEM-like (semPLS/SmartPLS-style output; method not read)",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Technology pedagogical knowledge",
+     "abbr": "TPK",
+     "items": [
+      {
+       "code": "TPK1",
+       "wording": null,
+       "loading": "0.652"
+      },
+      {
+       "code": "TPK2",
+       "wording": null,
+       "loading": "0.724"
+      },
+      {
+       "code": "TPK3",
+       "wording": null,
+       "loading": "0.725"
+      },
+      {
+       "code": "TPK4",
+       "wording": null,
+       "loading": "0.707"
+      },
+      {
+       "code": "TPK5",
+       "wording": null,
+       "loading": "0.73"
+      }
+     ],
+     "alpha": "0.751",
+     "cr": "0.834",
+     "rho_a": null,
+     "ave": "0.501",
+     "where": "Table 3 (loadings Estimate/SE/95% CI), Table 2 (PVE, Alpha, Rho)"
+    },
+    {
+     "name": "Perceived ease of use",
+     "abbr": "PEOU",
+     "items": [
+      {
+       "code": "PEOU1",
+       "wording": null,
+       "loading": "0.806"
+      },
+      {
+       "code": "PEOU2",
+       "wording": null,
+       "loading": "0.813"
+      },
+      {
+       "code": "PEOU3",
+       "wording": null,
+       "loading": "0.833"
+      },
+      {
+       "code": "PEOU4",
+       "wording": null,
+       "loading": "0.89"
+      },
+      {
+       "code": "PEOU5",
+       "wording": null,
+       "loading": "0.744"
+      }
+     ],
+     "alpha": "0.876",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.67",
+     "where": "Table 3 (loadings Estimate/SE/95% CI), Table 2 (PVE, Alpha, Rho)"
+    },
+    {
+     "name": "Teaching self-efficacy",
+     "abbr": "SE",
+     "items": [
+      {
+       "code": "SE1",
+       "wording": null,
+       "loading": "0.824"
+      },
+      {
+       "code": "SE2",
+       "wording": null,
+       "loading": "0.768"
+      },
+      {
+       "code": "SE3",
+       "wording": null,
+       "loading": "0.867"
+      },
+      {
+       "code": "SE4",
+       "wording": null,
+       "loading": "0.811"
+      },
+      {
+       "code": "SE5",
+       "wording": null,
+       "loading": "0.808"
+      }
+     ],
+     "alpha": "0.875",
+     "cr": "0.909",
+     "rho_a": null,
+     "ave": "0.666",
+     "where": "Table 3 (loadings Estimate/SE/95% CI), Table 2 (PVE, Alpha, Rho)"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": "PU",
+     "items": [
+      {
+       "code": "PU1",
+       "wording": null,
+       "loading": "0.808"
+      },
+      {
+       "code": "PU2",
+       "wording": null,
+       "loading": "0.777"
+      },
+      {
+       "code": "PU3",
+       "wording": null,
+       "loading": "0.8"
+      }
+     ],
+     "alpha": "0.71",
+     "cr": "0.838",
+     "rho_a": null,
+     "ave": "0.633",
+     "where": "Table 3 (loadings Estimate/SE/95% CI), Table 2 (PVE, Alpha, Rho)"
+    },
+    {
+     "name": "Behavioral intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.856"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.855"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "BI4",
+       "wording": null,
+       "loading": "0.711"
+      },
+      {
+       "code": "BI5",
+       "wording": null,
+       "loading": "0.629"
+      }
+     ],
+     "alpha": "0.834",
+     "cr": "0.884",
+     "rho_a": null,
+     "ave": "0.608",
+     "where": "Table 3 (loadings Estimate/SE/95% CI), Table 2 (PVE, Alpha, Rho)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": {
+    "where": "Table 4 Heterotrait-monotrait ratio of correlations (printed as pair list with Value, SE, 95% CI; rearranged to lower triangle)",
+    "labels": [
+     "TPK",
+     "PEOU",
+     "SE",
+     "PU",
+     "BI"
+    ],
+    "matrix": [
+     [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.689",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.786",
+      "0.705",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.566",
+      "0.563",
+      "0.438",
+      "",
+      ""
+     ],
+     [
+      "0.701",
+      "0.71",
+      "0.781",
+      "0.307",
+      ""
+     ]
+    ],
+    "claim": "No pair exceeded the threshold of 0.85. All 95% confidence intervals did not reach the threshold of 1.0 which confirmed that the constructs in the model met the requirements of discriminant validity."
+   },
+   "correlations": null,
+   "paths": [
+    {
+     "path": "TPK->PEOU",
+     "beta": "0.562",
+     "se": "0.046",
+     "t": null,
+     "p": null,
+     "ci": "[0.468, 0.645]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "TPK->SE",
+     "beta": "0.422",
+     "se": "0.068",
+     "t": null,
+     "p": null,
+     "ci": "[0.272, 0.55]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "PEOU->SE",
+     "beta": "0.387",
+     "se": "0.065",
+     "t": null,
+     "p": null,
+     "ci": "[0.279, 0.532]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "PU->SE",
+     "beta": "-0.001",
+     "se": "0.058",
+     "t": null,
+     "p": null,
+     "ci": "[-0.114, 0.114]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "TPK->PU",
+     "beta": "0.236",
+     "se": "0.077",
+     "t": null,
+     "p": null,
+     "ci": "[0.096, 0.381]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "PEOU->PU",
+     "beta": "0.318",
+     "se": "0.06",
+     "t": null,
+     "p": null,
+     "ci": "[0.206, 0.435]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "TPK->BI",
+     "beta": "0.166",
+     "se": "0.051",
+     "t": null,
+     "p": null,
+     "ci": "[0.07, 0.258]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "PEOU->BI",
+     "beta": "0.309",
+     "se": "0.059",
+     "t": null,
+     "p": null,
+     "ci": "[0.21, 0.428]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "SE->BI",
+     "beta": "0.416",
+     "se": "0.058",
+     "t": null,
+     "p": null,
+     "ci": "[0.323, 0.543]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    },
+    {
+     "path": "PU->BI",
+     "beta": "-0.113",
+     "se": "0.045",
+     "t": null,
+     "p": null,
+     "ci": "[-0.193, -0.021]",
+     "supported": null,
+     "where": "Table 5 Path coefficients"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Control rec. Table 2 columns PVE, Alpha, Rho (printed 'Rho'; stored in cr; rho_a not distinguished). Table 3 loadings with SE and CI not stored (CI omitted). Table 4 HTMT read from screenshot; max 0.786; SE/CI columns not stored in matrix. Table 5 paths: Estimate, SE, 95% CI, no t/p/supported column; PU->SE -0.001 and PU->BI -0.113 (CI excludes zero for latter). Fit (Fig 4): FIT 0.562, AFIT 0.558, GFI 0.987, SRMR 0.047. No R2 table read. No F-L or correlation table. Sample 280 valid (approx 70% of initial). Text claim: 'No pair exceeded the threshold of 0.85' consistent with printed values."
+}

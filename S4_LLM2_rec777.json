@@ -1,0 +1,265 @@
+{
+ "rec": "777",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction (CFA table + EFA tables)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Social Influence",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "Social Influence 1",
+       "wording": null,
+       "loading": "0.768"
+      },
+      {
+       "code": "Social Influence 2",
+       "wording": null,
+       "loading": "0.779"
+      },
+      {
+       "code": "Social Influence 3",
+       "wording": null,
+       "loading": "0.791"
+      },
+      {
+       "code": "Social Influence 4",
+       "wording": null,
+       "loading": "0.871"
+      },
+      {
+       "code": "Social Influence 5",
+       "wording": null,
+       "loading": "0.780"
+      },
+      {
+       "code": "Social Influence 6",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "Social Influence 7",
+       "wording": null,
+       "loading": "0.836"
+      },
+      {
+       "code": "Social Influence 8",
+       "wording": null,
+       "loading": "0.807"
+      },
+      {
+       "code": "Social Influence 9",
+       "wording": null,
+       "loading": "0.876"
+      },
+      {
+       "code": "Social Influence 10",
+       "wording": null,
+       "loading": "0.822"
+      }
+     ],
+     "alpha": "0.956",
+     "cr": "0.914",
+     "rho_a": null,
+     "ave": "0.515",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    },
+    {
+     "name": "Facilitating Conditions",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "Facilitating Conditions 1",
+       "wording": null,
+       "loading": "0.905"
+      },
+      {
+       "code": "Facilitating Conditions 2",
+       "wording": null,
+       "loading": "0.859"
+      },
+      {
+       "code": "Facilitating Conditions 3",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "Facilitating Conditions 4",
+       "wording": null,
+       "loading": "0.903"
+      },
+      {
+       "code": "Facilitating Conditions 5",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "Facilitating Conditions 6",
+       "wording": null,
+       "loading": "0.735"
+      },
+      {
+       "code": "Facilitating Conditions 7",
+       "wording": null,
+       "loading": "0.866"
+      }
+     ],
+     "alpha": "0.955",
+     "cr": "0.900",
+     "rho_a": null,
+     "ave": "0.563",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    },
+    {
+     "name": "Performance Expectancy",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "Performance Expectancy 1",
+       "wording": null,
+       "loading": "0.841"
+      },
+      {
+       "code": "Performance Expectancy 2",
+       "wording": null,
+       "loading": "0.882"
+      },
+      {
+       "code": "Performance Expectancy 3",
+       "wording": null,
+       "loading": "0.777"
+      },
+      {
+       "code": "Performance Expectancy 4",
+       "wording": null,
+       "loading": "0.712"
+      },
+      {
+       "code": "Performance Expectancy 5",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "Performance Expectancy 6",
+       "wording": null,
+       "loading": "0.802"
+      },
+      {
+       "code": "Performance Expectancy 7",
+       "wording": null,
+       "loading": "0.769"
+      }
+     ],
+     "alpha": "0.904",
+     "cr": "0.902",
+     "rho_a": null,
+     "ave": "0.606",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    },
+    {
+     "name": "Effort Expectancy",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "Effort Expectancy 1",
+       "wording": null,
+       "loading": "0.644"
+      },
+      {
+       "code": "Effort Expectancy 2",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "Effort Expectancy 3",
+       "wording": null,
+       "loading": null
+      },
+      {
+       "code": "Effort Expectancy 4",
+       "wording": null,
+       "loading": "0.830"
+      },
+      {
+       "code": "Effort Expectancy 5",
+       "wording": null,
+       "loading": "0.848"
+      },
+      {
+       "code": "Effort Expectancy 6",
+       "wording": null,
+       "loading": "0.783"
+      },
+      {
+       "code": "Effort Expectancy 7",
+       "wording": null,
+       "loading": null
+      }
+     ],
+     "alpha": "0.891",
+     "cr": "0.826",
+     "rho_a": null,
+     "ave": "0.546",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    },
+    {
+     "name": "Behavioral Intention",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "Behavioral Intention 1",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "Behavioral Intention 2",
+       "wording": null,
+       "loading": "0.864"
+      }
+     ],
+     "alpha": "0.811",
+     "cr": "0.737",
+     "rho_a": null,
+     "ave": "0.585",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    },
+    {
+     "name": "Usage Behavior",
+     "abbr": "UB",
+     "items": [
+      {
+       "code": "Usage Behavior 1",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "Usage Behavior 2",
+       "wording": null,
+       "loading": "0.947"
+      }
+     ],
+     "alpha": "0.858",
+     "cr": "0.726",
+     "rho_a": null,
+     "ave": "0.572",
+     "where": "Table 6 (CFA; B beta S.E. C.R. p AVE CCR); alpha from EFA table"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Loadings = standardized beta from CFA Table 6 (first item of each construct is the fixed-to-1.000 reference indicator, its beta printed e.g. 0.780). Items listed by item number; loading null = item not present in CFA table (dropped): PE5 (and PE has items 1-7), EE2, EE3, EE7. Item rows in the printed table are ordered by loading not number. CCR (construct composite reliability) stored in cr; AVE in ave; AVE/CCR printed on the reference-indicator row only (PE row has an extra blank cell). Alpha (Cronbach) from EFA tables: SI 0.956, FC 0.955, PE 0.904, EE 0.891 (EFA with 4 components, KMO 0.939) and BI 0.811, UB 0.858 (2 components, KMO 0.767); mapping component->construct inferred from item loadings. Item wording not transcribed (Appendix). Notable: EE CCR 0.826 with AVE 0.546; BI CCR 0.737, UB CCR 0.726 with 2 items; BI item 2 beta 0.864 vs UB item 2 beta 0.947. Fit line printed: chi2(df = 416, n = 300) = 1021.80, CFI = 0.929, TLI = 0.921, RMSEA = 0.070."
+}

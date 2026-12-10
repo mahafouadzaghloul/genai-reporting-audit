@@ -1,0 +1,501 @@
+{
+ "rec": "501",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": {
+    "where": "Table 4 (Discriminant validity, Fornell-Larcker Criterion), lower triangle incl. diagonal",
+    "labels": [
+     "SF",
+     "DE",
+     "TF",
+     "SQ",
+     "TS",
+     "IC",
+     "A",
+     "PU",
+     "PEU",
+     "PE",
+     "E",
+     "SI"
+    ],
+    "matrix": [
+     [
+      "0.78",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.56",
+      "0.83",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.45",
+      "0.69",
+      "0.74",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.63",
+      "0.77",
+      "0.53",
+      "0.80",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.44",
+      "0.53",
+      "0.62",
+      "0.54",
+      "0.77",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.39",
+      "0.62",
+      "0.41",
+      "0.73",
+      "0.74",
+      "0.76",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.62",
+      "0.41",
+      "0.72",
+      "0.66",
+      "0.62",
+      "0.52",
+      "0.81",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.56",
+      "0.73",
+      "0.57",
+      "0.45",
+      "0.49",
+      "0.61",
+      "0.65",
+      "0.81",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.59",
+      "0.72",
+      "0.46",
+      "0.71",
+      "0.71",
+      "0.70",
+      "0.79",
+      "0.37",
+      "0.86",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.44",
+      "0.57",
+      "0.38",
+      "0.62",
+      "0.58",
+      "0.49",
+      "0.68",
+      "0.61",
+      "0.41",
+      "0.79",
+      "",
+      ""
+     ],
+     [
+      "0.51",
+      "0.36",
+      "0.28",
+      "0.21",
+      "0.76",
+      "0.68",
+      "0.39",
+      "0.68",
+      "0.56",
+      "0.52",
+      "0.86",
+      ""
+     ],
+     [
+      "0.48",
+      "0.48",
+      "0.70",
+      "0.79",
+      "0.16",
+      "0.72",
+      "0.60",
+      "0.46",
+      "0.77",
+      "0.43",
+      "0.66",
+      "0.88"
+     ]
+    ],
+    "diag_is": "unclear",
+    "claim": null
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: Social factors (SF) -> Perceived usefulness (PU)",
+     "beta": "0.25",
+     "se": null,
+     "t": "2.00",
+     "p": "0.046",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H2: Social factors (SF) -> Perceived ease of use (PEU)",
+     "beta": "0.18",
+     "se": null,
+     "t": "2.98",
+     "p": "0.027",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H3: Social factors (SF) -> Perceived enjoyment (PE)",
+     "beta": "0.22",
+     "se": null,
+     "t": "1.97",
+     "p": "0.022",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H4: Domain experience (DE) -> Perceived usefulness (PU)",
+     "beta": "0.30",
+     "se": null,
+     "t": "2.52",
+     "p": "0.022",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H5: Domain experience (DE) -> Perceived ease of use (PEU)",
+     "beta": "0.15",
+     "se": null,
+     "t": "3.18",
+     "p": "0.039",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H6: Domain experience (DE) -> Perceived enjoyment (PE)",
+     "beta": "0.28",
+     "se": null,
+     "t": "2.31",
+     "p": "0.033",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H7: Technology experience (TE) -> Perceived usefulness (PU)",
+     "beta": "0.21",
+     "se": null,
+     "t": "2.69",
+     "p": "0.032",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H8: Technology experience (TE) -> Perceived ease of use (PEU)",
+     "beta": "0.17",
+     "se": null,
+     "t": "2.01",
+     "p": "0.031",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H9: Technology experience (TE) -> Perceived enjoyment (PE)",
+     "beta": "0.25",
+     "se": null,
+     "t": "2.13",
+     "p": "0.041",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H10: System quality (SQ) -> Perceived usefulness (PU)",
+     "beta": "0.35",
+     "se": null,
+     "t": "2.78",
+     "p": "0.013",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H11: System quality (SQ) -> Perceived ease of use (PEU)",
+     "beta": "0.26",
+     "se": null,
+     "t": "4.15",
+     "p": "0.03",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H12: System quality (SQ) -> Perceived enjoyment (PE)",
+     "beta": "0.32",
+     "se": null,
+     "t": "2.53",
+     "p": "0.017",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H13: Training and support (TS) -> Perceived usefulness (PU)",
+     "beta": "0.19",
+     "se": null,
+     "t": "2.29",
+     "p": "0.044",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H14: Training and support (TS) -> Perceived ease of use (PEU)",
+     "beta": "0.16",
+     "se": null,
+     "t": "3.65",
+     "p": "0.019",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H15: Training and support (TS) -> Perceived enjoyment (PE)",
+     "beta": "0.20",
+     "se": null,
+     "t": "3.27",
+     "p": "0.003",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H16: Interaction convenience (IC) -> Perceived ease of use (PEU)",
+     "beta": "0.23",
+     "se": null,
+     "t": "2.02",
+     "p": "0.047",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H17: Interaction convenience (IC) -> Perceived enjoyment (PE)",
+     "beta": "0.18",
+     "se": null,
+     "t": "2.09",
+     "p": "0.022",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H18: Anthropomorphism (A) -> Perceived usefulness (PU)",
+     "beta": "0.27",
+     "se": null,
+     "t": "2.37",
+     "p": "0.026",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H19: Anthropomorphism (A) -> Perceived ease of use (PEU)",
+     "beta": "0.14",
+     "se": null,
+     "t": "3.56",
+     "p": "0.017",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H20: Anthropomorphism (A) -> Perceived enjoyment (PE)",
+     "beta": "0.26",
+     "se": null,
+     "t": "2.11",
+     "p": "0.019",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H21: Perceived usefulness (PU) -> Positive emotions (E)",
+     "beta": "0.24",
+     "se": null,
+     "t": "2.15",
+     "p": "0.039",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H22: Perceived ease of use (PEU) -> Positive emotions (E)",
+     "beta": "0.19",
+     "se": null,
+     "t": "1.99",
+     "p": "0.041",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H23: Perceived enjoyment (PE) -> Positive emotions (E)",
+     "beta": "0.22",
+     "se": null,
+     "t": "1.97",
+     "p": "0.026",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H24: Emotions (E) -> Switching intentions (SI)",
+     "beta": "0.29",
+     "se": null,
+     "t": "2.31",
+     "p": "0.023",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 5"
+    },
+    {
+     "path": "H25: Entrepreneur’s gender (G) -> Switching intentions (SI)",
+     "beta": "0.089",
+     "se": null,
+     "t": "0.789",
+     "p": "0.636",
+     "ci": null,
+     "supported": "Not significant",
+     "where": "Table 8 (control variables)"
+    },
+    {
+     "path": "H26: Entrepreneur’s age (AG) -> Switching intentions (SI)",
+     "beta": "−0.203",
+     "se": null,
+     "t": "0.832",
+     "p": "0.549",
+     "ci": null,
+     "supported": "Not significant",
+     "where": "Table 8 (control variables)"
+    },
+    {
+     "path": "H27: Entrepreneur’s working experience (WAE) -> Switching intentions (SI)",
+     "beta": "0.049",
+     "se": null,
+     "t": "2.02",
+     "p": "0.029",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 8 (control variables)"
+    },
+    {
+     "path": "H28: Entrepreneur’s educational level (EL) -> Switching intentions (SI)",
+     "beta": "0.182",
+     "se": null,
+     "t": "1.412",
+     "p": "0.625",
+     "ci": null,
+     "supported": "Not significant",
+     "where": "Table 8 (control variables)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "Switching intentions (SI)",
+     "value": "0.74"
+    },
+    {
+     "construct": "Emotions (E)",
+     "value": "0.57"
+    }
+   ]
+  }
+ ],
+ "notes": "Table 4 is a lower-triangular matrix with diagonal values 0.78..0.88 (not labelled whether sqrt(AVE) or AVE; values consistent with sqrt AVE magnitude but not verified); no discriminant-validity sentence recorded (not read). Matrix has some oddities as printed: e.g. PEU-PU 0.37, SI-TS 0.16, A-DE 0.41. Structural Table 5 'T value of hypotheses after bootstrapping': columns Hypothesis Number, Hypothesis, beta, T value, p Value, Hypothesis Testing Outcome; H1-H24 all 'Supported'. Many printed p values are inconsistent with T values (e.g. H2 t 2.98 p 0.027; H11 t 4.15 p 0.03; H1 t 2.00 p 0.046; H15 t 3.27 p 0.003). Table 8 (control variables) H25-H28: H27 beta 0.049 t 2.02 p 0.029 'Supported'; H26 beta printed with U+2212 minus. Table 7 R2: SI 0.74, E 0.57 only (other endogenous constructs' R2 not given). Hypothesis text uses 'TE' label for Technology experience but F-L labels use 'TF' for the third construct (as printed). Measurement Table 3 not read (not in 'read'), p-values/T-values for outer loadings in Table 6 not transcribed."
+}

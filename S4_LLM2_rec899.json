@@ -1,0 +1,225 @@
+{
+ "rec": "899",
+ "status": "ok",
+ "source": "doi -> mdpi.com full text HTML; DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived ease of use",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.72"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.83"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.87",
+     "rho_a": null,
+     "ave": "0.63",
+     "where": "Table 2"
+    },
+    {
+     "name": "Perceived usefulness",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.86"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.80"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.86"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.90",
+     "rho_a": null,
+     "ave": "0.70",
+     "where": "Table 2"
+    },
+    {
+     "name": "Perceived trust",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.82"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.92"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.75"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.87"
+      },
+      {
+       "code": "Item 5",
+       "wording": null,
+       "loading": "089"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 2"
+    },
+    {
+     "name": "AI literacy",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.91"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.92"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.87"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.86"
+      }
+     ],
+     "alpha": "0.92",
+     "cr": "0.94",
+     "rho_a": null,
+     "ave": "0.79",
+     "where": "Table 2"
+    },
+    {
+     "name": "IntelligentTPACK",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.89"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.83"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.89"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.93"
+      },
+      {
+       "code": "Item 5",
+       "wording": null,
+       "loading": "0.91"
+      },
+      {
+       "code": "Item 6",
+       "wording": null,
+       "loading": "0.80"
+      }
+     ],
+     "alpha": "0.94",
+     "cr": "0.95",
+     "rho_a": null,
+     "ave": "0.77",
+     "where": "Table 2"
+    },
+    {
+     "name": "GenAI acceptance",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Item 1",
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": "Item 2",
+       "wording": null,
+       "loading": "0.94"
+      },
+      {
+       "code": "Item 3",
+       "wording": null,
+       "loading": "0.92"
+      },
+      {
+       "code": "Item 4",
+       "wording": null,
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.91",
+     "cr": "0.93",
+     "rho_a": null,
+     "ave": "0.78",
+     "where": "Table 2"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 2 columns: Construct | Indicator | Indicator Loading | alpha | CR | AVE | R2 | R2 Adjusted | Q2 (R2/Q2 not stored; PEOU R2 0.29 adj 0.27 Q2 0.10; PU 0.38/0.34/0.02; Trust 0.10/0.08/0.05; AI literacy none; iTPACK 0.42/0.41/0.40; GenAI acceptance 0.65/0.63/0.38). Perceived trust item 5 loading printed '089' (missing decimal point, kept as printed). Item codes 'Item 1..n' within each construct; wording in the 'Survey' appendix table (not transcribed). No rho_a."
+}

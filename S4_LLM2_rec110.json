@@ -1,0 +1,316 @@
+{
+ "rec": "110",
+ "status": "ok",
+ "source": "doi -> sciencedirect.com full text HTML (lazy-loaded; scrolled); DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [
+    {
+     "value": "304",
+     "where": "Participants and procedure / Highlights",
+     "quote": "A total of three hundred and four (304) participants who completed the survey and passed the attention checks were included in the final analysis."
+    },
+    {
+     "value": "304",
+     "where": "Table 4 note",
+     "quote": "Note: N = 304"
+    }
+   ],
+   "software": null,
+   "method": "regression (moderated; bootstrapped 5000, 'Std. est')",
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Complexity",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Complex 1",
+       "wording": null,
+       "loading": "0.924***"
+      },
+      {
+       "code": "Complex 2",
+       "wording": null,
+       "loading": "0.740***"
+      }
+     ],
+     "alpha": "0.81",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.69",
+     "where": "Table 6 'Reliability and convergent validity of the model' (loadings: measurement model column)"
+    },
+    {
+     "name": "Relative advantage",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Advantage 1",
+       "wording": null,
+       "loading": "0.886***"
+      },
+      {
+       "code": "Advantage 2",
+       "wording": null,
+       "loading": "0.915***"
+      },
+      {
+       "code": "Advantage 3",
+       "wording": null,
+       "loading": "0.811***"
+      },
+      {
+       "code": "Advantage 4",
+       "wording": null,
+       "loading": "0.753***"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.71",
+     "where": "Table 6 'Reliability and convergent validity of the model' (loadings: measurement model column)"
+    },
+    {
+     "name": "Staff skills",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Skills 1",
+       "wording": null,
+       "loading": "0.856***"
+      },
+      {
+       "code": "Skills 2",
+       "wording": null,
+       "loading": "0.893***"
+      },
+      {
+       "code": "Skills 3",
+       "wording": null,
+       "loading": "0.791***"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.88",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6 'Reliability and convergent validity of the model' (loadings: measurement model column)"
+    },
+    {
+     "name": "Regulatory challenges",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Regulatory 1",
+       "wording": null,
+       "loading": "0.879***"
+      },
+      {
+       "code": "Regulatory 2",
+       "wording": null,
+       "loading": "0.765***"
+      }
+     ],
+     "alpha": "0.80",
+     "cr": "0.81",
+     "rho_a": null,
+     "ave": "0.68",
+     "where": "Table 6 'Reliability and convergent validity of the model' (loadings: measurement model column)"
+    },
+    {
+     "name": "Change capacity",
+     "abbr": null,
+     "items": [
+      {
+       "code": "Change 1",
+       "wording": null,
+       "loading": "0.900***"
+      },
+      {
+       "code": "Change 2",
+       "wording": null,
+       "loading": "0.795***"
+      }
+     ],
+     "alpha": "0.83",
+     "cr": "0.84",
+     "rho_a": null,
+     "ave": "0.72",
+     "where": "Table 6 'Reliability and convergent validity of the model' (loadings: measurement model column)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": {
+    "where": "Table 4 Correlations matrix",
+    "labels": [
+     "1.Complexity",
+     "2.Relative advantage",
+     "3.Staff skills",
+     "4.Regulatory challenges",
+     "5.Change capacity",
+     "6.GenAI use",
+     "7.Age",
+     "8.Working experience"
+    ],
+    "matrix": [
+     [
+      "(0.83)",
+      "−.19**",
+      "−0.09",
+      "0.09",
+      "−.18**",
+      "−.23**",
+      "−0.02",
+      "−0.07"
+     ],
+     [
+      "−0.19**",
+      "(0.84)",
+      ".68**",
+      "0.41**",
+      "0.59**",
+      "0.56**",
+      "−0.19**",
+      "−0.13*"
+     ],
+     [
+      "−0.09",
+      "0.61**",
+      "(0.85)",
+      "0.62**",
+      "0.71**",
+      "0.54**",
+      "−0.27**",
+      "−0.11"
+     ],
+     [
+      "0.09",
+      "0.41**",
+      "0.59**",
+      "(0.82)",
+      "0.33**",
+      "0.28**",
+      "−0.26**",
+      "−0.11*"
+     ],
+     [
+      "−.18**",
+      "0.59**",
+      "0.72**",
+      "0.31**",
+      "(0.85)",
+      "0.47**",
+      "−0.18**",
+      "−0.07"
+     ],
+     [
+      "−.23**",
+      "0.56**",
+      "0.54**",
+      "0.28**",
+      "0.47**",
+      "",
+      "−0.17**",
+      "−0.04"
+     ],
+     [
+      "−0.02",
+      "−0.19**",
+      "−0.28**",
+      "−0.26**",
+      "−0.18**",
+      "−0.17**",
+      "",
+      "0.63**"
+     ],
+     [
+      "−0.07",
+      "−0.13*",
+      "−0.14*",
+      "−0.11*",
+      "−0.07",
+      "−0.04",
+      "0.63**",
+      ""
+     ]
+    ],
+    "note": "full matrix as printed (both triangles); diagonal in parentheses for constructs 1-5 (presumably sqrt AVE); GenAI use, Age, Working experience diagonals blank. Note upper/lower triangles disagree in places (e.g. RA-SS .68** vs .61**; SS-Age -0.27** vs -0.28**)."
+   },
+   "paths": [
+    {
+     "path": "H1: Complexity -> GenAI Use",
+     "beta": "−0.135",
+     "se": "0.079",
+     "t": "- 2.267",
+     "p": "0.023",
+     "ci": "[- 0.326, - 0.025]",
+     "supported": "Yes",
+     "where": "Table 7 (VIF 1.15)"
+    },
+    {
+     "path": "H2: RelativeAdvantg -> GenAI Use",
+     "beta": "0.340",
+     "se": "0.101",
+     "t": "4.864",
+     "p": "0.000",
+     "ci": "[0.306, 0.704]",
+     "supported": "Yes",
+     "where": "Table 7 (VIF 2.14)"
+    },
+    {
+     "path": "H3: StaffSkills -> GenAI Use",
+     "beta": "0.390",
+     "se": "0.115",
+     "t": "3.521",
+     "p": "0.000",
+     "ci": "[0.185, 0.634]",
+     "supported": "Yes",
+     "where": "Table 7 (VIF 3.95)"
+    },
+    {
+     "path": "H4: RegltryChllngs -> GenAI Use",
+     "beta": "−0.123",
+     "se": "0.100",
+     "t": "- 1.183",
+     "p": "0.237",
+     "ci": "[- 0.339, 0.055]",
+     "supported": "No",
+     "where": "Table 7 (VIF 2.79)"
+    },
+    {
+     "path": "H5: (Complexity× change) -> GenAI Use",
+     "beta": "0.12",
+     "se": "0.042",
+     "t": "2.388",
+     "p": "0.017",
+     "ci": "[0.018, 0.183]",
+     "supported": "Yes",
+     "where": "Table 7 (VIF 1.04)"
+    },
+    {
+     "path": "H6: (Staffskills × change) -> GenAI Use",
+     "beta": "−0.147",
+     "se": "0.051",
+     "t": "−2.029",
+     "p": "0.043",
+     "ci": "[−0.201, −0.003]",
+     "supported": "Yes",
+     "where": "Table 7 (VIF 2.00)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "GenAI Use",
+     "value": "0.419"
+    }
+   ]
+  }
+ ],
+ "notes": "Control rec. Mixed-methods paper (interviews + survey of 304 Prolific managers); interview N not found by text search. Table 6 columns: Mean (SD) | alpha | CR | AVE | Factor loadings in the measurement model | Factor loadings in the structural model (the latter not stored: Complex 1 '0. 973***' [sic, space], Complex 2 0.703***; Advantage 0.889/0.912/0.810/0.757; Skills 0.861/0.896/0.778; Regulatory 0.877/0.767; Change 0.898/0.797). Loadings stored with '***' as printed. Item codes as printed '(Complex 1)'. Only 5 constructs in reliability table; GenAI use (outcome) not listed. Table 7: columns Hypothesis | Path | VIF | Std. est(beta) | Std.Err (SE) | t Statistics | CI.Lower | CI.Upper | p-value | Supported; footer R2 0.419, dR2 (Complexity x change) 0.025, dR2 (Staffskills x change) 0.018. Inconsistencies as printed: H4 CI '- 0.339 to 0.055' includes 0 and p 0.237 'No' (consistent); H2 CI [0.306, 0.704] vs beta 0.340 (beta not centred in CI); H3 CI [0.185, 0.634] vs 0.390; H5 CI [0.018, 0.183] vs 0.12. Some minus signs printed as '- 2.267' with space. No separate F-L/HTMT tables; Table 4 correlation matrix has parenthesised diagonals for 5 constructs. Table 5 (fit indices) and Table 3 (profile) not transcribed; Table 3 first row: Male 165, 54.3 %. Samples: 'analysis' type = moderated regression/PLS? (method not stated in tables; text mentions bootstrapping 5000 subsamples)."
+}

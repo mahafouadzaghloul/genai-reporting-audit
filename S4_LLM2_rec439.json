@@ -1,0 +1,185 @@
+{
+ "rec": "439",
+ "status": "ok",
+ "source": "doi -> link.springer.com article /tables/3 (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Performance expectancy (PE)",
+     "abbr": "PE",
+     "items": [
+      {
+       "code": "PE1",
+       "wording": null,
+       "loading": "0.884"
+      },
+      {
+       "code": "PE2",
+       "wording": null,
+       "loading": "0.901"
+      },
+      {
+       "code": "PE3",
+       "wording": null,
+       "loading": "0.881"
+      },
+      {
+       "code": "PE4",
+       "wording": null,
+       "loading": "0.817"
+      }
+     ],
+     "alpha": "0.894",
+     "cr": "0.896",
+     "rho_a": null,
+     "ave": "0.760",
+     "where": "Table 3"
+    },
+    {
+     "name": "Effort expectancy (EE)",
+     "abbr": "EE",
+     "items": [
+      {
+       "code": "EE1",
+       "wording": null,
+       "loading": "0.886"
+      },
+      {
+       "code": "EE2",
+       "wording": null,
+       "loading": "0.893"
+      },
+      {
+       "code": "EE3",
+       "wording": null,
+       "loading": "0.902"
+      },
+      {
+       "code": "EE4",
+       "wording": null,
+       "loading": "0.797"
+      }
+     ],
+     "alpha": "0.892",
+     "cr": "0.896",
+     "rho_a": null,
+     "ave": "0.758",
+     "where": "Table 3"
+    },
+    {
+     "name": "Social influence (SI)",
+     "abbr": "SI",
+     "items": [
+      {
+       "code": "SI1",
+       "wording": null,
+       "loading": "0.875"
+      },
+      {
+       "code": "SI2",
+       "wording": null,
+       "loading": "0.943"
+      },
+      {
+       "code": "SI3",
+       "wording": null,
+       "loading": "0.945"
+      }
+     ],
+     "alpha": "0.911",
+     "cr": "0.911",
+     "rho_a": null,
+     "ave": "0.849",
+     "where": "Table 3"
+    },
+    {
+     "name": "Facilitating conditions (FC)",
+     "abbr": "FC",
+     "items": [
+      {
+       "code": "FC1",
+       "wording": null,
+       "loading": "0.879"
+      },
+      {
+       "code": "FC2",
+       "wording": null,
+       "loading": "0.832"
+      },
+      {
+       "code": "FC3",
+       "wording": null,
+       "loading": "0.861"
+      }
+     ],
+     "alpha": "0.820",
+     "cr": "0.820",
+     "rho_a": null,
+     "ave": "0.736",
+     "where": "Table 3"
+    },
+    {
+     "name": "Perceived risk (PR)",
+     "abbr": "PR",
+     "items": [
+      {
+       "code": "PR1",
+       "wording": null,
+       "loading": "0.906"
+      },
+      {
+       "code": "PR2",
+       "wording": null,
+       "loading": "0.823"
+      }
+     ],
+     "alpha": "0.670",
+     "cr": "0.709",
+     "rho_a": null,
+     "ave": "0.748",
+     "where": "Table 3"
+    },
+    {
+     "name": "Behavioral intention (BI)",
+     "abbr": "BI",
+     "items": [
+      {
+       "code": "BI1",
+       "wording": null,
+       "loading": "0.938"
+      },
+      {
+       "code": "BI2",
+       "wording": null,
+       "loading": "0.941"
+      },
+      {
+       "code": "BI3",
+       "wording": null,
+       "loading": "0.890"
+      }
+     ],
+     "alpha": "0.913",
+     "cr": "0.916",
+     "rho_a": null,
+     "ave": "0.852",
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 3 'Construct reliability and convergent validity': columns Cronbach's alpha, CR(a), AVE(b), Factor loading; footnotes 'a CR: composite score  b AVE: average variance extracted  c Not applicable'. Construct rows have alpha/CR/AVE with loading '—c' or '—'; item rows have loading only. No rho_a. PR (2 items) has alpha 0.670, CR 0.709, AVE 0.748 as printed. Item wording not transcribed."
+}

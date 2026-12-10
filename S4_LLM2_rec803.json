@@ -1,0 +1,94 @@
+{
+ "rec": "803",
+ "status": "ok",
+ "source": "doi -> f1000research.com article HTML (14-258/v1); DOM table extraction",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "PUC -> BI",
+     "beta": "0.879",
+     "se": null,
+     "t": "3.959",
+     "p": "0.000",
+     "ci": null,
+     "supported": "Strong positive effect (significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "TA -> BI",
+     "beta": "-0.548",
+     "se": null,
+     "t": "2.402",
+     "p": "0.008",
+     "ci": null,
+     "supported": "Strong negative effect (significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "YCC -> BI",
+     "beta": "0.546",
+     "se": null,
+     "t": "2.228",
+     "p": "0.013",
+     "ci": null,
+     "supported": "Moderate positive effect (significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "PEU -> BI",
+     "beta": "-0.451",
+     "se": null,
+     "t": "1.937",
+     "p": "0.026",
+     "ci": null,
+     "supported": "Moderate negative effect (significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "TTC -> BI",
+     "beta": "-0.262",
+     "se": null,
+     "t": "1.561",
+     "p": "0.059",
+     "ci": null,
+     "supported": "Weak negative effect (not significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "ATC -> BI",
+     "beta": "0.244",
+     "se": null,
+     "t": "1.404",
+     "p": "0.080",
+     "ci": null,
+     "supported": "Weak positive effect (not significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    },
+    {
+     "path": "PIU -> BI",
+     "beta": "-0.179",
+     "se": null,
+     "t": "0.905",
+     "p": "0.183",
+     "ci": null,
+     "supported": "Weak negative effect (not significant)",
+     "where": "Table (Relationships | beta | T-Statistic | P-value | Interpretation), DOM table 7"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "Packet hint pointed to 'Table 2 (item loadings)' but 'read' asks for the structural table: the path table is DOM table 7 (columns Relationships, beta, T-Statistic, P-value, Interpretation); the same table also contains an f2 sub-table (PEU 0.173 Moderate, PUC 0.274 Large, TA 0.220 Moderate, TTC 0.216 Moderate, YCC 0.023 Small, ATC 0.006 Negligible, PIU 0.003 Negligible) not stored in paths. No SE column; Interpretation text stored in 'supported'. Table number not confirmed (caption 'Table 2. Summary of indicator...' is the loadings table). Printed p values look one-tailed (e.g. t 1.937 p 0.026). Betas printed with ASCII hyphen minus. R2 not read (none stored). Note: PUC beta 0.879 with t 3.959 (SE implied ~0.22)."
+}

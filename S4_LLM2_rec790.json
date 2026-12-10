@@ -1,0 +1,237 @@
+{
+ "rec": "790",
+ "status": "ok",
+ "source": "doi -> link.springer.com article /tables/3 (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "RA",
+     "abbr": "RA",
+     "items": [
+      {
+       "code": "RA1",
+       "wording": null,
+       "loading": "0.767"
+      },
+      {
+       "code": "RA2",
+       "wording": null,
+       "loading": "0.827"
+      },
+      {
+       "code": "RA3",
+       "wording": null,
+       "loading": "0.863"
+      }
+     ],
+     "alpha": "0.757",
+     "cr": "0.860",
+     "rho_a": null,
+     "ave": "0.672",
+     "where": "Table 3"
+    },
+    {
+     "name": "CPT",
+     "abbr": "CPT",
+     "items": [
+      {
+       "code": "CPT1",
+       "wording": null,
+       "loading": "0.773"
+      },
+      {
+       "code": "CPT2",
+       "wording": null,
+       "loading": "0.858"
+      },
+      {
+       "code": "CPT3",
+       "wording": null,
+       "loading": "0.855"
+      }
+     ],
+     "alpha": "0.776",
+     "cr": "0.869",
+     "rho_a": null,
+     "ave": "0.688",
+     "where": "Table 3"
+    },
+    {
+     "name": "CPL",
+     "abbr": "CPL",
+     "items": [
+      {
+       "code": "CPL1",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "CPL2",
+       "wording": null,
+       "loading": "0.776"
+      },
+      {
+       "code": "CPL3",
+       "wording": null,
+       "loading": "0.854"
+      }
+     ],
+     "alpha": "0.757",
+     "cr": "0.858",
+     "rho_a": null,
+     "ave": "0.669",
+     "where": "Table 3"
+    },
+    {
+     "name": "OR",
+     "abbr": "OR",
+     "items": [
+      {
+       "code": "OR1",
+       "wording": null,
+       "loading": "0.765"
+      },
+      {
+       "code": "OR2",
+       "wording": null,
+       "loading": "0.809"
+      },
+      {
+       "code": "OR3",
+       "wording": null,
+       "loading": "0.837"
+      }
+     ],
+     "alpha": "0.729",
+     "cr": "0.846",
+     "rho_a": null,
+     "ave": "0.647",
+     "where": "Table 3"
+    },
+    {
+     "name": "FS",
+     "abbr": "FS",
+     "items": [
+      {
+       "code": "FS1",
+       "wording": null,
+       "loading": "0.796"
+      },
+      {
+       "code": "FS2",
+       "wording": null,
+       "loading": "0.818"
+      },
+      {
+       "code": "FS3",
+       "wording": null,
+       "loading": "0.814"
+      }
+     ],
+     "alpha": "0.737",
+     "cr": "0.851",
+     "rho_a": null,
+     "ave": "0.655",
+     "where": "Table 3"
+    },
+    {
+     "name": "CP",
+     "abbr": "CP",
+     "items": [
+      {
+       "code": "CP1",
+       "wording": null,
+       "loading": "0.785"
+      },
+      {
+       "code": "CP2",
+       "wording": null,
+       "loading": "0.869"
+      },
+      {
+       "code": "CP3",
+       "wording": null,
+       "loading": "0.854"
+      }
+     ],
+     "alpha": "0.786",
+     "cr": "0.875",
+     "rho_a": null,
+     "ave": "0.701",
+     "where": "Table 3"
+    },
+    {
+     "name": "GS",
+     "abbr": "GS",
+     "items": [
+      {
+       "code": "GS1",
+       "wording": null,
+       "loading": "0.827"
+      },
+      {
+       "code": "GS2",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "GS3",
+       "wording": null,
+       "loading": "0.880"
+      }
+     ],
+     "alpha": "0.825",
+     "cr": "0.895",
+     "rho_a": null,
+     "ave": "0.741",
+     "where": "Table 3"
+    },
+    {
+     "name": "GAIA",
+     "abbr": "GAIA",
+     "items": [
+      {
+       "code": "GAIA1",
+       "wording": null,
+       "loading": "0.825"
+      },
+      {
+       "code": "GAIA2",
+       "wording": null,
+       "loading": "0.788"
+      },
+      {
+       "code": "GAIA3",
+       "wording": null,
+       "loading": "0.703"
+      },
+      {
+       "code": "GAIA4",
+       "wording": null,
+       "loading": "0.833"
+      }
+     ],
+     "alpha": "0.761",
+     "cr": "0.849",
+     "rho_a": null,
+     "ave": "0.585",
+     "where": "Table 3"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Table 3 'Measurement model evaluation - reliability and convergent validity': columns Factor, Item, OL (outer loading), CA, CR, AVE; CA/CR/AVE printed once on the first item row of each factor. No rho_a. 8 factors (RA, CPT, CPL, OR, FS, CP, GS, GAIA); GAIA has 4 items. Item wording (Table 1) not transcribed."
+}

@@ -1,0 +1,149 @@
+{
+ "rec": "1013",
+ "status": "ok",
+ "source": "doi -> IEEE Xplore full-text PDF viewer (stamp.jsp), PDF page 6, zoomed screenshot",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: A -> I",
+     "beta": ".245",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H2: PU -> I",
+     "beta": ".159",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H3: PEOU -> I",
+     "beta": ".147",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H4: C -> I",
+     "beta": ".177",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H5: CS -> I",
+     "beta": ".081",
+     "se": null,
+     "t": null,
+     "p": "**",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H6: RF -> I",
+     "beta": "-.058",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H7: IC -> I",
+     "beta": ".113",
+     "se": null,
+     "t": null,
+     "p": "*",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H8: TMS -> I",
+     "beta": ".210",
+     "se": null,
+     "t": null,
+     "p": "***",
+     "ci": null,
+     "supported": "Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H8a: A * TMS -> I",
+     "beta": "-.052",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H8b: PU * TMS -> I",
+     "beta": "-.034",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H8c: PEOU * TMS -> I",
+     "beta": ".004",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    },
+    {
+     "path": "H8d: C * TMS -> I",
+     "beta": "-.077",
+     "se": null,
+     "t": null,
+     "p": "NS",
+     "ci": null,
+     "supported": "Not Supported",
+     "where": "Table 4 p.6 (printed; packet hint said Table 2)"
+    }
+   ],
+   "r2": [
+    {
+     "construct": "I",
+     "value": ".757"
+    }
+   ]
+  }
+ ],
+ "notes": "Structural table is printed as Table 4 (not Table 2) 'Results of the structural model path coefficient (Model A)'. Columns: Hypothesis and Path, beta, p-Values (stars/NS only, no numeric p), Result. No SE/t/CI columns. Note: *** = p<.001; ** = p<.01; * = p<.05. Path col shows 'X => I' (I=Intention). Betas printed without leading zero (e.g. .245); I normalised nothing except H1 stored as .245. Text: 'R2 = .757'. Text rounds H2 .159 to .16, H5 .081 to .08. Text says H7 beta=.11 p<.05, H5 p<.01."
+}

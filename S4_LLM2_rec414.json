@@ -1,0 +1,189 @@
+{
+ "rec": "414",
+ "status": "partial",
+ "source": "doi -> tandfonline.com full text; Table 3 opened via 'Display Table' popup (HTML table)",
+ "samples": [
+  {
+   "label": "S1 Study 1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Attitude",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.76"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.84"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.87",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.60",
+     "where": "Table 3 (Study 1)"
+    },
+    {
+     "name": "Subjective Norm",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.57"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.91"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.46"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.70"
+      }
+     ],
+     "alpha": "0.77",
+     "cr": "0.82",
+     "rho_a": null,
+     "ave": "0.55",
+     "where": "Table 3 (Study 1)"
+    },
+    {
+     "name": "Perceived Behavioral Control",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.79"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.83"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.70"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.83"
+      }
+     ],
+     "alpha": "0.86",
+     "cr": "0.86",
+     "rho_a": null,
+     "ave": "0.61",
+     "where": "Table 3 (Study 1)"
+    },
+    {
+     "name": "Intention",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.88"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.84"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.84"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.79"
+      }
+     ],
+     "alpha": "0.90",
+     "cr": "0.91",
+     "rho_a": null,
+     "ave": "0.73",
+     "where": "Table 3 (Study 1)"
+    },
+    {
+     "name": "Usage",
+     "abbr": null,
+     "items": [
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.94"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.94"
+      },
+      {
+       "code": null,
+       "wording": null,
+       "loading": "0.93"
+      }
+     ],
+     "alpha": "0.96",
+     "cr": "0.96",
+     "rho_a": null,
+     "ave": "0.89",
+     "where": "Table 3 (Study 1)"
+    }
+   ],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  },
+  {
+   "label": "S2 Study 2",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": null,
+   "constructs": [],
+   "fornell_larcker": null,
+   "htmt": null,
+   "correlations": null,
+   "paths": [],
+   "r2": []
+  }
+ ],
+ "notes": "Study 1 Table 3 columns: Construct | Mean | S.D. | Loading; construct header row text reads e.g. 'Attitude (Reliability 0.86, AVE 0.60, Alpha 0.87)' -> 'Reliability' stored as cr (type of reliability unspecified, not labelled CR), alpha, AVE. Items listed with wording and Mean/SD (not transcribed except loadings; item codes absent). Usage has 3 items. Study 2: no measurement table found (Table 5 demographics, Table 6 means/SD/intercorrelations, Table 7 standardised coefficients, Table 8 regression); I did not open Study 2 tables, so S2 left empty. Text snippets truncated by extraction: 'All Cronbach's Alpha coefficients were above 0.' (decimal cut by sentence split)."
+}

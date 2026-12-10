@@ -1,0 +1,167 @@
+Report_ID,Sample,Check,Gross,Detail_and_recomputation,Verification
+1007,S1,C2_AVE,False,"Relative advantage: reported 0.72, recomputed 0.749",confirmed
+1007,S1,C1_CR,False,"Complexity: reported 0.856, recomputed 0.814",confirmed
+1007,S1,C1_CR,False,"Computability [compatibility]: reported 0.92, recomputed 0.853",confirmed
+1007,S1,C2_AVE,False,"Computability [compatibility]: reported 0.742, recomputed 0.660",confirmed
+1007,S1,C1_CR,False,"Trialability: reported 0.865, recomputed 0.896",confirmed
+1007,S1,C2_AVE,False,"Trialability: reported 0.617, recomputed 0.742",confirmed
+1007,S1,C1_CR,False,"Generative AI adoption: reported 0.919, recomputed 0.816",confirmed
+1007,S1,C2_AVE,False,"Generative AI adoption: reported 0.655, recomputed 0.597",confirmed
+1007,S1,C2_AVE,False,"Supply chain resilience: reported 0.73, recomputed 0.667",confirmed
+1007,S1,C3_p_t,False,"H2: COMPLEX -> G-AI: t=2.26, p=0.036, p from t in [0.02351,0.03159]",confirmed
+1016,S1,C1_CR,False,"Behavioral Intention: reported 0.937, recomputed 0.959",confirmed
+1016,S1,C1_CR,False,"Facilitating Conditions: reported 0.78, recomputed 0.864",confirmed
+1016,S1,C2_AVE,False,"Facilitating Conditions: reported 0.555, recomputed 0.615",confirmed
+1016,S1,C1_CR,False,"Social Influence: reported 0.847, recomputed 0.889",confirmed
+1016,S1,C1_CR,False,"Constructivist Pedagogical Beliefs: reported 0.88, recomputed 0.906",confirmed
+146,S1,C1_CR,False,"AI literacy: reported 0.917, recomputed 0.868",confirmed
+146,S1,C2_AVE,False,"AI literacy: reported 0.787, recomputed 0.688",confirmed
+155,S1,C1_CR,False,"Perceived usefulness: reported 0.9, recomputed 0.861",confirmed
+155,S1,C2_AVE,False,"Perceived usefulness: reported 0.7, recomputed 0.608",confirmed
+155,S1,C1_CR,False,"Perceived ease of use: reported 0.82, recomputed 0.777",confirmed
+155,S1,C2_AVE,False,"Perceived ease of use: reported 0.6, recomputed 0.537",confirmed
+155,S1,C1_CR,False,"AI adoption intention: reported 0.85, recomputed 0.801",confirmed
+155,S1,C2_AVE,False,"AI adoption intention: reported 0.66, recomputed 0.573",confirmed
+155,S1,C1_CR,False,"Challenge technostress: reported 0.86, recomputed 0.817",confirmed
+155,S1,C2_AVE,False,"Challenge technostress: reported 0.6, recomputed 0.529",confirmed
+155,S1,C1_CR,False,"Hindrance technostress: reported 0.88, recomputed 0.847",confirmed
+155,S1,C2_AVE,False,"Hindrance technostress: reported 0.65, recomputed 0.582",confirmed
+155,S1,C1_CR,False,"Occupational well-being: reported 0.87, recomputed 0.835",confirmed
+155,S1,C2_AVE,False,"Occupational well-being: reported 0.62, recomputed 0.561",confirmed
+155,S1,C2_AVE,False,"Organizational support: reported 0.62, recomputed 0.600",confirmed
+155,S1,C1_CR,False,"Technology self-efficacy: reported 0.82, recomputed 0.751",confirmed
+155,S1,C2_AVE,False,"Technology self-efficacy: reported 0.61, recomputed 0.503",confirmed
+155,S1,C1_CR,False,"Workload: reported 0.8, recomputed 0.749",confirmed
+155,S1,C2_AVE,False,"Workload: reported 0.67, recomputed 0.599",confirmed
+172,S1,C9_impossible,False,insecurity rho_a=1.235,confirmed
+172,S1,C6_HTMT,False,"max HTMT 1.096; claim=""Most HTMT values remained below the recommended thresholds of 0.85 and 0.90, although a few values exceeded these thresholds. Therefore, discriminant validity was generally satisfactory, but the results should be interpreted with caution.""",confirmed
+241,S1,C3_p_t,False,"indirect: PU -> PEU -> AT: t=1.114, p=0.253, p from t in [0.2651,0.2743]",confirmed
+241,S1,C3_p_t,False,"indirect: PEU -> AT -> BI: t=1.104, p=0.117, p from t in [0.2694,0.2786]",confirmed
+241,S1,C3_p_t,False,"indirect: PEU -> AT -> BI -> AI use -> performance: t=0.902, p=0.322, p from t in [0.3668,0.3745]",confirmed
+306,S1 Malaysia,C2_AVE,False,"PANTH: reported 0.632, recomputed 0.611",confirmed
+306,S2 U.S,C2_AVE,False,"PANTH: reported 0.791, recomputed 0.754",confirmed
+306,S2 U.S,C3_p_t,False,"H1: PE -> USE: t=4.419, p=0.009, p from t in [9.893e-06,0.0001196]",confirmed
+306,S2 U.S,C3_p_t,False,"H2: EE -> USE: t=0.477, p=0.580, p from t in [0.633,0.6372]",confirmed
+306,S2 U.S,C3_p_t,True,"H4: FC -> USE: t=3.026, p=0.076, p from t in [0.002474,0.005055]",confirmed
+306,S2 U.S,C3_p_t,False,"H7a: PANTH -> EE: t=1.825, p=0.901, p from t in [0.06793,0.07805]",confirmed
+368,S1 China,C1_CR,False,"Behavioural intention: reported 0.87, recomputed 0.919",confirmed
+368,S1 China,C1_CR,False,"Effort expectancy: reported 0.797, recomputed 0.855",confirmed
+368,S1 China,C1_CR,False,"Facilitating conditions: reported 0.81, recomputed 0.864",confirmed
+368,S1 China,C1_CR,False,"Performance expectancy: reported 0.875, recomputed 0.910",confirmed
+368,S1 China,C1_CR,False,"Resistance bias: reported 0.834, recomputed 0.891",confirmed
+368,S1 China,C1_CR,False,"Social influence: reported 0.905, recomputed 0.940",confirmed
+368,S2 UK,C1_CR,False,"Behavioural intention: reported 0.895, recomputed 0.934",confirmed
+368,S2 UK,C1_CR,False,"Effort expectancy: reported 0.892, recomputed 0.918",confirmed
+368,S2 UK,C1_CR,False,"Facilitating conditions: reported 0.774, recomputed 0.840",confirmed
+368,S2 UK,C1_CR,False,"Organisational technology accessibility: reported 0.807, recomputed 0.872",confirmed
+368,S2 UK,C1_CR,False,"Performance expectancy: reported 0.872, recomputed 0.912",confirmed
+368,S2 UK,C1_CR,False,"Social influence: reported 0.907, recomputed 0.941",confirmed
+368,S2 UK,C1_CR,False,"Trust: reported 0.897, recomputed 0.922",confirmed
+368,S2 UK,C3_p_t,False,"H2:EE -> BI: t=0.489, p=0.489, p from t in [0.6245,0.6287]",confirmed
+388,S1 Gen Y,C1_CR,False,"AI Competency Capability: reported 0.86, recomputed 0.824",confirmed
+388,S1 Gen Y,C1_CR,False,"AI Utilisation Behaviour: reported 0.84, recomputed 0.807",confirmed
+388,S1 Gen Y,C1_CR,False,"Perceived Usability: reported 0.88, recomputed 0.848",confirmed
+388,S1 Gen Y,C1_CR,False,"Perceived Strategic Value: reported 0.87, recomputed 0.848",confirmed
+388,S1 Gen Y,C1_CR,False,"Academic Engagement: reported 0.86, recomputed 0.823",confirmed
+388,S1 Gen Y,C1_CR,False,"AI Self-Efficacy: reported 0.87, recomputed 0.836",confirmed
+388,S1 Gen Y,C1_CR,False,"Perceived Performance Outcomes: reported 0.85, recomputed 0.807",confirmed
+388,S1 Gen Y,C1_CR,False,"Responsible AI behaviour: reported 0.86, recomputed 0.827",confirmed
+388,S1 Gen Y,C1_CR,False,"AI Adoption Intention: reported 0.88, recomputed 0.848",confirmed
+388,S2 Gen Z,C2_AVE,False,"AI Competency Capability: reported 0.68, recomputed 0.717",confirmed
+388,S2 Gen Z,C2_AVE,False,"Perceived Usability: reported 0.74, recomputed 0.779",confirmed
+388,S2 Gen Z,C2_AVE,False,"Perceived Strategic Value: reported 0.76, recomputed 0.792",confirmed
+388,S2 Gen Z,C2_AVE,False,"AI ethical awareness: reported 0.7, recomputed 0.748",confirmed
+388,S2 Gen Z,C2_AVE,False,"Academic Engagement: reported 0.71, recomputed 0.757",confirmed
+388,S2 Gen Z,C2_AVE,False,"AI Self-Efficacy: reported 0.73, recomputed 0.780",confirmed
+388,S2 Gen Z,C2_AVE,False,"Perceived Performance Outcomes: reported 0.7, recomputed 0.745",confirmed
+388,S2 Gen Z,C2_AVE,False,"Responsible AI behaviour: reported 0.69, recomputed 0.728",confirmed
+388,S2 Gen Z,C2_AVE,False,"AI Adoption Intention: reported 0.78, recomputed 0.804",confirmed
+414,S1 Study 1,C2_AVE,False,"Attitude: reported 0.6, recomputed 0.633",confirmed
+414,S1 Study 1,C1_CR,False,"Subjective Norm: reported 0.82, recomputed 0.765",confirmed
+414,S1 Study 1,C2_AVE,False,"Subjective Norm: reported 0.55, recomputed 0.464",confirmed
+414,S1 Study 1,C2_AVE,False,"Intention: reported 0.73, recomputed 0.702",confirmed
+439,S1,C1_CR,False,"Performance expectancy: reported 0.896, recomputed 0.926",confirmed
+439,S1,C1_CR,False,"Effort expectancy: reported 0.896, recomputed 0.926",confirmed
+439,S1,C1_CR,False,"Social influence: reported 0.911, recomputed 0.944",confirmed
+439,S1,C1_CR,False,"Facilitating conditions: reported 0.82, recomputed 0.893",confirmed
+439,S1,C1_CR,False,"Perceived risk: reported 0.709, recomputed 0.856",confirmed
+439,S1,C1_CR,False,"Behavioral intention: reported 0.916, recomputed 0.945",confirmed
+501,S1,C3_p_t,False,"H2: SF -> PEU: t=2.98, p=0.027, p from t in [0.002836,0.005739]",confirmed
+501,S1,C3_p_t,False,"H3: SF -> PE: t=1.97, p=0.022, p from t in [0.04827,0.05873]",confirmed
+501,S1,C3_p_t,False,"H4: DE -> PU: t=2.52, p=0.022, p from t in [0.01157,0.01749]",confirmed
+501,S1,C3_p_t,False,"H5: DE -> PEU: t=3.18, p=0.039, p from t in [0.001448,0.003454]",confirmed
+501,S1,C3_p_t,False,"H6: DE -> PE: t=2.31, p=0.033, p from t in [0.02061,0.02826]",confirmed
+501,S1,C3_p_t,False,"H7: TE -> PU: t=2.69, p=0.032, p from t in [0.007039,0.0117]",confirmed
+501,S1,C3_p_t,False,"H8: TE -> PEU: t=2.01, p=0.031, p from t in [0.0439,0.05406]",confirmed
+501,S1,C3_p_t,False,"H10: SQ -> PU: t=2.78, p=0.013, p from t in [0.005353,0.00941]",confirmed
+501,S1,C3_p_t,False,"H11: SQ -> PEU: t=4.15, p=0.03, p from t in [3.253e-05,0.000256]",confirmed
+501,S1,C3_p_t,False,"H13: TS -> PU: t=2.29, p=0.044, p from t in [0.02173,0.02955]",confirmed
+501,S1,C3_p_t,False,"H14: TS -> PEU: t=3.65, p=0.019, p from t in [0.0002572,0.001003]",confirmed
+501,S1,C3_p_t,False,"H17: IC -> PE: t=2.09, p=0.022, p from t in [0.03617,0.04568]",confirmed
+501,S1,C3_p_t,False,"H18: A -> PU: t=2.37, p=0.026, p from t in [0.01755,0.02469]",confirmed
+501,S1,C3_p_t,False,"H19: A -> PEU: t=3.56, p=0.017, p from t in [0.0003639,0.001276]",confirmed
+501,S1,C3_p_t,False,"H20: A -> PE: t=2.11, p=0.019, p from t in [0.03443,0.04377]",confirmed
+501,S1,C3_p_t,False,"H22: PEU -> E: t=1.99, p=0.041, p from t in [0.04604,0.05635]",confirmed
+501,S1,C3_p_t,False,"H23: PE -> E: t=1.97, p=0.026, p from t in [0.04827,0.05873]",confirmed
+501,S1,C3_p_t,False,"H25: Gender (G) -> SI: t=0.789, p=0.636, p from t in [0.4298,0.4366]",confirmed
+501,S1,C3_p_t,False,"H26: Age (AG) -> SI: t=0.832, p=0.549, p from t in [0.4051,0.4123]",confirmed
+501,S1,C3_p_t,False,"H27: Working experience (WAE) -> SI: t=2.02, p=0.029, p from t in [0.04287,0.05294]",confirmed
+501,S1,C3_p_t,False,"H28: Educational level (EL) -> SI: t=1.412, p=0.625, p from t in [0.1578,0.1684]",confirmed
+528,S1,C4_PSD,False,fornell_larcker: min eigenvalue -0.0346,confirmed
+546,S1,C6_HTMT,False,"max HTMT 0.9; claim=""It is recommended to use the HTMT threshold of 0.90 when the constructs are conceptually comparable. A lower requirement of 0.85 is suggested by [65] for more distinct entities.""",confirmed
+561,S1,C1_CR,False,"Perceived usefulness: reported 0.92, recomputed 0.976",confirmed
+561,S1,C1_CR,False,"Perceived ease of use: reported 0.92, recomputed 0.975",confirmed
+748,S1,C1_CR,False,"Actual behavior to use AI: reported 0.747, recomputed 0.811",confirmed
+748,S1,C2_AVE,False,"Actual behavior to use AI: reported 0.501, recomputed 0.589",confirmed
+748,S1,C1_CR,False,"Social influence: reported 0.866, recomputed 0.892",confirmed
+748,S1,C2_AVE,False,"Social influence: reported 0.686, recomputed 0.735",confirmed
+777,S1,C1_CR,False,"Social Influence: reported 0.914, recomputed 0.954",confirmed
+777,S1,C2_AVE,False,"Social Influence: reported 0.515, recomputed 0.674",confirmed
+777,S1,C2_AVE,False,"Performance Expectancy: reported 0.606, recomputed 0.638",confirmed
+777,S1,C1_CR,False,"Facilitating Conditions: reported 0.9, recomputed 0.956",confirmed
+777,S1,C2_AVE,False,"Facilitating Conditions: reported 0.563, recomputed 0.755",confirmed
+777,S1,C1_CR,False,"Effort Expectancy: reported 0.826, recomputed 0.860",confirmed
+777,S1,C2_AVE,False,"Effort Expectancy: reported 0.546, recomputed 0.609",confirmed
+777,S1,C1_CR,False,"Behavioral Intention: reported 0.737, recomputed 0.816",confirmed
+777,S1,C2_AVE,False,"Behavioral Intention: reported 0.585, recomputed 0.690",confirmed
+777,S1,C1_CR,False,"Usage Behavior: reported 0.726, recomputed 0.866",confirmed
+777,S1,C2_AVE,False,"Usage Behavior: reported 0.572, recomputed 0.765",confirmed
+790,S1,C2_AVE,False,"Adoption of Generative AI: reported 0.585, recomputed 0.622",confirmed
+803,S1,C3_p_t,False,"TA -> BI: t=2.402, p=0.008, p from t in [0.01628,0.02273]",confirmed
+803,S1,C3_p_t,False,"YCC -> BI: t=2.228, p=0.013, p from t in [0.02585,0.03356]",confirmed
+803,S1,C3_p_t,True,"PEU -> BI: t=1.937, p=0.026, p from t in [0.05268,0.06228]",confirmed
+803,S1,C3_p_t,False,"TTC -> BI: t=1.561, p=0.059, p from t in [0.1184,0.1291]",confirmed
+803,S1,C3_p_t,False,"ATC -> BI: t=1.404, p=0.080, p from t in [0.1602,0.1707]",confirmed
+803,S1,C3_p_t,False,"PIU -> BI: t=0.905, p=0.183, p from t in [0.3652,0.3729]",confirmed
+821,S1,C1_CR,False,"Perceived Intelligence: reported 0.836, recomputed 0.933",confirmed
+821,S1,C1_CR,False,"Data Quality: reported 0.842, recomputed 0.949",confirmed
+821,S1,C1_CR,False,"Perceived Risk: reported 0.873, recomputed 0.940",confirmed
+821,S1,C2_AVE,False,"Perceived Risk: reported 0.728, recomputed 0.759",confirmed
+821,S1,C1_CR,False,"Absorptive Capacity: reported 0.862, recomputed 0.913",confirmed
+821,S1,C1_CR,False,"IT Infrastructure: reported 0.846, recomputed 0.933",confirmed
+821,S1,C1_CR,False,"Top MGT Commitment: reported 0.832, recomputed 0.919",confirmed
+821,S1,C1_CR,False,"Competitive Pressure: reported 0.838, recomputed 0.894",confirmed
+821,S1,C1_CR,False,"Support from Vendors: reported 0.848, recomputed 0.925",confirmed
+821,S1,C1_CR,False,"Govt. Support: reported 0.836, recomputed 0.896",confirmed
+821,S1,C1_CR,False,"Adoption Intention of Gen-AI in Manufacturing Organizations: reported 0.842, recomputed 0.903",confirmed
+821,S1,C1_CR,False,"Perceived Gen-AI Hallucination Potential: reported 0.822, recomputed 0.907",confirmed
+821,S1,C1_CR,False,"Potential use of Gen-AI: reported 0.832, recomputed 0.907",confirmed
+832,S1,C5_FL,False,"violations [('Training Support', 'Intention to Use GenAI'), ('Intention to Use GenAI', 'Training Support')] claim=""discriminant validity is established when the square root of AVE for each construct is greater than its correlations with other constructs. ... The results indicate that these conditions are satisfied for all constructs""",confirmed
+892,S1,C1_CR,False,"Performance: reported 0.86, recomputed 0.882",confirmed
+892,S1,C2_AVE,False,"Performance: reported 0.507, recomputed 0.556",confirmed
+892,S1,C2_AVE,False,"Relative Advantage: reported 0.704, recomputed 0.742",confirmed
+892,S1,C3_p_t,False,"H2: Complexity -> GenAI: t=1.482, p=0.070, p from t in [0.1382,0.1489]",confirmed
+892,S1,C3_p_t,False,"H3: Compatibility -> GenAI: t=1.641, p=0.051, p from t in [0.1007,0.1113]",confirmed
+892,S1,C3_p_t,False,"H8: Exploitative innovation -> Performance: t=1.037, p=0.150, p from t in [0.2995,0.3083]",confirmed
+899,S1,C1_CR,False,"Perceived trust: reported 0.93, recomputed 0.907",confirmed
+972,S1,C4_PSD,False,fornell_larcker: min eigenvalue -0.0423,confirmed
+972,S1,C5_FL,False,"violations [('PEU', 'PI'), ('PI', 'PEU')] claim=""As shown in Table 4, the square root of the AVE for each construct was greater than its correlations with all other constructs, indicating adequate discriminant validity""",confirmed
+997,S1,C1_CR,False,"Subjective norm: reported 0.7975, recomputed 0.697",confirmed
+997,S1,C2_AVE,False,"Subjective norm: reported 0.5012, recomputed 0.437",confirmed
+997,S1,C3_p_t,False,"H2a: FR -> TRU: t=2.781, p=0.047, p from t in [0.005411,0.009285]",confirmed
+1007,S1,C7_N,False,abstract 225 vs method 220 valid responses,manual
+287,S1,C7_N,False,method 305 analysed vs Table 16 N = 294 without explanation,manual
+414,S2 Study 2,C7_N,False,text 389 vs Table 6 note n = 365 without explanation,manual
+528,S1,C7_N,False,procedure 365 valid vs Table 2 N = 368,manual
+681,S1,C7_N,False,n = 193 (participants) vs 173 (abstract) vs df implying 153,manual
+997,S1,C7_N,False,184 valid responses vs 'final 92 valid samples' with gender counts summing to 184,manual

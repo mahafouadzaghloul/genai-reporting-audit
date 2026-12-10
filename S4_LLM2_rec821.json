@@ -1,0 +1,728 @@
+{
+ "rec": "821",
+ "status": "ok",
+ "source": "doi -> tandfonline.com full text; Annexure tables A1, A2, A4 opened via 'Display Table' popups (HTML)",
+ "samples": [
+  {
+   "label": "S1",
+   "n_statements": [],
+   "software": null,
+   "method": null,
+   "cmb_assessed": null,
+   "cmb_how": null,
+   "items_reported": true,
+   "constructs": [
+    {
+     "name": "Perceived Intelligence",
+     "abbr": "PNL",
+     "items": [
+      {
+       "code": "PNL1",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "PNL2",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "PNL3",
+       "wording": null,
+       "loading": "0.864"
+      },
+      {
+       "code": "PNL4",
+       "wording": null,
+       "loading": "0.876"
+      },
+      {
+       "code": "PNL5",
+       "wording": null,
+       "loading": "0.842"
+      }
+     ],
+     "alpha": "0.798",
+     "cr": "0.836",
+     "rho_a": null,
+     "ave": "0.735",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Data Quality",
+     "abbr": "DQU",
+     "items": [
+      {
+       "code": "DQU1",
+       "wording": null,
+       "loading": "0.878"
+      },
+      {
+       "code": "DQU2",
+       "wording": null,
+       "loading": "0.854"
+      },
+      {
+       "code": "DQU3",
+       "wording": null,
+       "loading": "0.892"
+      },
+      {
+       "code": "DQU4",
+       "wording": null,
+       "loading": "0.866"
+      },
+      {
+       "code": "DQU5",
+       "wording": null,
+       "loading": "0.854"
+      },
+      {
+       "code": "DQU6",
+       "wording": null,
+       "loading": "0.871"
+      }
+     ],
+     "alpha": "0.804",
+     "cr": "0.842",
+     "rho_a": null,
+     "ave": "0.761",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Perceived Risk",
+     "abbr": "PRS",
+     "items": [
+      {
+       "code": "PRS1",
+       "wording": null,
+       "loading": "0.859"
+      },
+      {
+       "code": "PRS2",
+       "wording": null,
+       "loading": "0.861"
+      },
+      {
+       "code": "PRS3",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "PRS4",
+       "wording": null,
+       "loading": "0.869"
+      },
+      {
+       "code": "PRS5",
+       "wording": null,
+       "loading": "0.892"
+      }
+     ],
+     "alpha": "0.818",
+     "cr": "0.873",
+     "rho_a": null,
+     "ave": "0.728",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Absorptive Capacity",
+     "abbr": "ACP",
+     "items": [
+      {
+       "code": "ACP1",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "ACP2",
+       "wording": null,
+       "loading": "0.884"
+      },
+      {
+       "code": "ACP3",
+       "wording": null,
+       "loading": "0.858"
+      },
+      {
+       "code": "ACP4",
+       "wording": null,
+       "loading": "0.832"
+      }
+     ],
+     "alpha": "0.814",
+     "cr": "0.862",
+     "rho_a": null,
+     "ave": "0.725",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "IT Infrastructure",
+     "abbr": "ITF",
+     "items": [
+      {
+       "code": "ITF1",
+       "wording": null,
+       "loading": "0.822"
+      },
+      {
+       "code": "ITF2",
+       "wording": null,
+       "loading": "0.839"
+      },
+      {
+       "code": "ITF3",
+       "wording": null,
+       "loading": "0.883"
+      },
+      {
+       "code": "ITF4",
+       "wording": null,
+       "loading": "0.861"
+      },
+      {
+       "code": "ITF5",
+       "wording": null,
+       "loading": "0.879"
+      }
+     ],
+     "alpha": "0.808",
+     "cr": "0.846",
+     "rho_a": null,
+     "ave": "0.734",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Top MGT Commitment",
+     "abbr": "TMC",
+     "items": [
+      {
+       "code": "TMC1",
+       "wording": null,
+       "loading": "0.858"
+      },
+      {
+       "code": "TMC2",
+       "wording": null,
+       "loading": "0.866"
+      },
+      {
+       "code": "TMC3",
+       "wording": null,
+       "loading": "0.844"
+      },
+      {
+       "code": "TMC4",
+       "wording": null,
+       "loading": "0.872"
+      }
+     ],
+     "alpha": "0.798",
+     "cr": "0.832",
+     "rho_a": null,
+     "ave": "0.739",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Competitive Pressure",
+     "abbr": "CPR",
+     "items": [
+      {
+       "code": "CPR1",
+       "wording": null,
+       "loading": "0.876"
+      },
+      {
+       "code": "CPR2",
+       "wording": null,
+       "loading": "0.872"
+      },
+      {
+       "code": "CPR3",
+       "wording": null,
+       "loading": "0.828"
+      }
+     ],
+     "alpha": "0.806",
+     "cr": "0.838",
+     "rho_a": null,
+     "ave": "0.726",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Support from Vendors",
+     "abbr": "SVN",
+     "items": [
+      {
+       "code": "SVN1",
+       "wording": null,
+       "loading": "0.882"
+      },
+      {
+       "code": "SVN2",
+       "wording": null,
+       "loading": "0.864"
+      },
+      {
+       "code": "SVN3",
+       "wording": null,
+       "loading": "0.898"
+      },
+      {
+       "code": "SVN4",
+       "wording": null,
+       "loading": "0.832"
+      }
+     ],
+     "alpha": "0.814",
+     "cr": "0.848",
+     "rho_a": null,
+     "ave": "0.755",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Govt. Support",
+     "abbr": "GSP",
+     "items": [
+      {
+       "code": "GSP1",
+       "wording": null,
+       "loading": "0.856"
+      },
+      {
+       "code": "GSP2",
+       "wording": null,
+       "loading": "0.866"
+      },
+      {
+       "code": "GSP3",
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.808",
+     "cr": "0.836",
+     "rho_a": null,
+     "ave": "0.751",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Adoption Intention of Gen-AI in Manufacturing Organizations",
+     "abbr": "AGN",
+     "items": [
+      {
+       "code": "AGN1",
+       "wording": null,
+       "loading": "0.885"
+      },
+      {
+       "code": "AGN2",
+       "wording": null,
+       "loading": "0.873"
+      },
+      {
+       "code": "AGN3",
+       "wording": null,
+       "loading": "0.849"
+      }
+     ],
+     "alpha": "0.810",
+     "cr": "0.842",
+     "rho_a": null,
+     "ave": "0.755",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Perceived Gen-AI Hallucination Potential",
+     "abbr": "HAL",
+     "items": [
+      {
+       "code": "HAL1",
+       "wording": null,
+       "loading": "0.818"
+      },
+      {
+       "code": "HAL2",
+       "wording": null,
+       "loading": "0.826"
+      },
+      {
+       "code": "HAL3",
+       "wording": null,
+       "loading": "0.846"
+      },
+      {
+       "code": "HAL4",
+       "wording": null,
+       "loading": "0.878"
+      }
+     ],
+     "alpha": "0.788",
+     "cr": "0.822",
+     "rho_a": null,
+     "ave": "0.709",
+     "where": "Table A1 (Annexure I)"
+    },
+    {
+     "name": "Potential use of Gen-AI",
+     "abbr": "PTU",
+     "items": [
+      {
+       "code": "PTU1",
+       "wording": null,
+       "loading": "0.874"
+      },
+      {
+       "code": "PTU2",
+       "wording": null,
+       "loading": "0.888"
+      },
+      {
+       "code": "PTU3",
+       "wording": null,
+       "loading": "0.862"
+      }
+     ],
+     "alpha": "0.804",
+     "cr": "0.832",
+     "rho_a": null,
+     "ave": "0.746",
+     "where": "Table A1 (Annexure I)"
+    }
+   ],
+   "fornell_larcker": {
+    "where": "Table A2 (Discriminant validity, Fornell and larker 1981), lower triangle incl. diagonal",
+    "labels": [
+     "TRE",
+     "PNL",
+     "DQU",
+     "PRS",
+     "ACP",
+     "ITF",
+     "TMC",
+     "CPR",
+     "SVN",
+     "GSP",
+     "AGN",
+     "HAL",
+     "PTU"
+    ],
+    "matrix": [
+     [
+      "0.858",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.459",
+      "0.846",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.452",
+      "0.455",
+      "0.856",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.456",
+      "0.651",
+      "0.567",
+      "0.853",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.567",
+      "0.562",
+      "0.621",
+      "0.642",
+      "0.847",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.424",
+      "0.481",
+      "0.656",
+      "0.683",
+      "0.679",
+      "0.868",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.567",
+      "0.642",
+      "0.535",
+      "0.569",
+      "0.431",
+      "0.678",
+      "0.854",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.434",
+      "0.656",
+      "0.672",
+      "0.684",
+      "0.581",
+      "0.632",
+      "0.641",
+      "0.863",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.435",
+      "0.632",
+      "0.562",
+      "0.691",
+      "0.613",
+      "0.453",
+      "0.578",
+      "0.651",
+      "0.839",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.562",
+      "0.357",
+      "0.465",
+      "0.487",
+      "0.724",
+      "0.678",
+      "0.711",
+      "0.578",
+      "0.672",
+      "0.860",
+      "",
+      "",
+      ""
+     ],
+     [
+      "0.411",
+      "0.524",
+      "0.673",
+      "0.584",
+      "0.342",
+      "0.456",
+      "0.524",
+      "0.641",
+      "0.601",
+      "0.734",
+      "0.849",
+      "",
+      ""
+     ],
+     [
+      "0.564",
+      "0.467",
+      "0.371",
+      "0.491",
+      "0.361",
+      "0.507",
+      "0.494",
+      "0.573",
+      "0.557",
+      "0.356",
+      "−0.326",
+      "0.859",
+      ""
+     ],
+     [
+      "0.425",
+      "0.245",
+      "0.356",
+      ".0458",
+      "0.678",
+      "0.671",
+      "0.441",
+      "0.641",
+      "−.461",
+      "0.568",
+      "0.491",
+      "0.405",
+      "0.860"
+     ]
+    ],
+    "diag_is": "unclear",
+    "claim": null
+   },
+   "htmt": null,
+   "correlations": null,
+   "paths": [
+    {
+     "path": "H1: PNL -> AGN",
+     "beta": "0.306***",
+     "se": null,
+     "t": "4.984",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H2: DQU -> AGN",
+     "beta": "0.341***",
+     "se": null,
+     "t": "5.317",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H3: PRS -> AGN",
+     "beta": "−0.286***",
+     "se": null,
+     "t": "3.466",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H4: ACP -> AGN",
+     "beta": "0.216***",
+     "se": null,
+     "t": "2.784",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H5: ITF -> AGN",
+     "beta": "0.233***",
+     "se": null,
+     "t": "2.973",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H6: TMC -> AGN",
+     "beta": "0.272***",
+     "se": null,
+     "t": "3.019",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H7: CPR -> AGN",
+     "beta": "0.346***",
+     "se": null,
+     "t": "5.898",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H8: SVN -> AGN",
+     "beta": "0.295***",
+     "se": null,
+     "t": "4.085",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H9: GSP -> AGN",
+     "beta": "0.189**",
+     "se": null,
+     "t": "2.368",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H10: AGN -> PTU",
+     "beta": "0.288***",
+     "se": null,
+     "t": "3.994",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    },
+    {
+     "path": "H11: AGN -> HAL -> PTU",
+     "beta": "−0.196**",
+     "se": null,
+     "t": "2.057",
+     "p": null,
+     "ci": null,
+     "supported": null,
+     "where": "Table A4 (Structural model assessments)"
+    }
+   ],
+   "r2": []
+  }
+ ],
+ "notes": "A1 columns: Construct | code | Factor Loading | AVE | CR | alpha | Item | Adapted from; AVE/CR/alpha printed on first item row of each construct; construct cell includes 'VIF = x.xxx' (VIF values: PNL 1.286, DQU 1.238, PRS 1.364, ACP 1.348, ITF 1.326, TMC 1.464, CPR 1.486, SVN 1.424, GSP 1.466, AGN 1.668, HAL 1.226; PTU no VIF printed). No rho_a. 12 constructs, 49 items. A2 (Fornell-Larcker) lists 13 labels including TRE, a construct absent from A1 and from the hypotheses; diagonal values 0.839-0.868 (not labelled whether sqrt AVE; sqrt of A1 AVEs e.g. sqrt(0.735)=0.857 does not match PNL diag 0.846, not checked for all). Printed oddities in A2: PTU row has '.0458' (PRS col) and '−.461' (SVN col, negative, rest positive); HAL row has '−0.326' (AGN col). A4 columns: Hypothesis | Path | beta (with stars attached, e.g. 0.306***) | t-statistics; no p, SE, CI, supported columns; H11 is an indirect path AGN->HAL->PTU. A3 (HTMT) not read. A4 star legend not read."
+}
